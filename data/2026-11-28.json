@@ -1,0 +1,84 @@
+{
+ "report": {
+  "arcgis:provo-current-projects": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:summit-county-2026": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:west-jordan": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:orem": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:riverton": {
+   "items": 0,
+   "ok": true
+  },
+  "accela:salt-lake-city": {
+   "items": 0,
+   "ok": true
+  },
+  "pmn": {
+   "items": 1,
+   "ok": true
+  }
+ },
+ "items": [
+  {
+   "id": "be0254e1f86b85c0",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "River Heights",
+   "title": "River Heights City Council Meeting",
+   "meetingDate": "2026-12-01",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1126723.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1523961.pdf",
+    "https://www.utah.gov/pmn/files/1523963.pdf",
+    "https://www.utah.gov/pmn/files/1523965.pdf",
+    "https://www.utah.gov/pmn/files/1523967.pdf"
+   ],
+   "score": 10,
+   "terms": [
+    "commercial",
+    "school",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "owner",
+     "name": "In the"
+    },
+    {
+     "role": "company",
+     "name": "CAPITAL ASSETS Capital"
+    },
+    {
+     "role": "company",
+     "name": "Operating Capital"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "In the",
+    "CAPITAL ASSETS Capital",
+    "Operating Capital"
+   ],
+   "snippets": [
+    "order of the administrative appeal officer. 5. Notice of Decision; Abatement by Owner: In the event the decision of the administrative appeal officer upholds the determination of the City’s designee, the notice originally given by the",
+    "f Resources The accompanying notes are an integral part of these financial statements. 12 Operating Capital Charges for Grants and Grants and Governmental Business-type Expenses Services Contributions Contributions Activities Activities To",
+    "qualified depositories and permitted negotiable depositories; repurchase and reverse repurchase agreements; commercial paper that is classified as “first tier” by two nationally recognized statistical rating organizat",
+    "ty of the funds to be invested. The Act further limits the remaining term to maturity on all investments in commercial paper, bankers’ acceptances, fixed rate negotiable deposits and fixed rate corporate obligations o",
+    "ance coverage. The Trust was created to be self-sustaining through member premiums and will reinsure through commercial companies for claims in excess of one million dollars for each insured event. There have been no"
+   ],
+   "foundAt": "2026-11-28"
+  }
+ ]
+}
