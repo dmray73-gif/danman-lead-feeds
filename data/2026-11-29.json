@@ -1,0 +1,70 @@
+{
+ "report": {
+  "arcgis:provo-current-projects": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:summit-county-2026": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:west-jordan": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:orem": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:riverton": {
+   "items": 0,
+   "ok": true
+  },
+  "accela:salt-lake-city": {
+   "items": 0,
+   "ok": true
+  },
+  "pmn": {
+   "items": 1,
+   "ok": true
+  }
+ },
+ "items": [
+  {
+   "id": "d9de9378c125f3bb",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Tooele County Council",
+   "entity": "Tooele County",
+   "title": "Tooele County County Council Meeting",
+   "meetingDate": "2026-12-01",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1126737.html",
+   "files": [],
+   "score": 11,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "data center",
+    "industrial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Tooele County Land"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Tooele County Land"
+   ],
+   "snippets": [
+    "f 7. Resolutions/Ordinances A. Ordinance 2026-16 - Amending Chapters 15 and 16 of the Tooele County Land Use Ordinance, Mili Pioquinto This ordinance amends Tables 15-5-3.6 and 16-4-3.6 to remove the Conditional Use Permit designation",
+    "Tooele County Land Use Ordinance, Mili Pioquinto This ordinance amends Section 2-2, Definitions, Chapter 17, Commercial, Industrial, and Hazardous Industries Zoning Districts, and Chapter 17A, Commercial Tourism, Recrea",
+    "Definitions, Chapter 17, Commercial, Industrial, and Hazardous Industries Zoning Districts, and Chapter 17A, Commercial Tourism, Recreation and Racing Sports, and Technology Industries Zoning Districts of the Tooele Cou",
+    "ns no longer applicable, removes the T-I and RRS zoning districts from Chapter 17A and renames the chapter to Commercial Tourism. Attachments 1. Ord 2026-17.pdf 2. Ord 2026-17 - Planning and Zoning Paperwork.pdf C.",
+    "and Technology Industries Zoning Districts of the Tooele County Land Use Ordinance. It adds the definition of Data Center, removes definitions no longer applicable, removes the T-I and RRS zoning districts from Chapter 1"
+   ],
+   "foundAt": "2026-11-29"
+  }
+ ]
+}
