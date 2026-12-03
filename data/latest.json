@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:14:58.108741Z",
+ "updated": "2026-12-03T12:53:08.795577Z",
  "report": {
   "arcgis:provo-current-projects": {
    "items": 0,
@@ -26,12 +26,1024 @@
    "ok": true
   },
   "pmn": {
-   "items": 26,
+   "items": 20,
    "ok": true
   }
  },
- "newToday": 26,
+ "newToday": 20,
  "items": [
+  {
+   "id": "e1f7a317c7b13979",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Heber City",
+   "title": "Notice of Ordinance Adoption",
+   "meetingDate": "2026-12-01",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127875.html",
+   "files": [],
+   "score": 4,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "R-3 Residential"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "R-3 Residential"
+   ],
+   "snippets": [
+    "rdock was absent. The Ordinance passed 4-0. Ordinance 2026-29 approved a zone change from R-3 Residential to C-2 Commercial for Karl Malone Powersports located at 90 West 300 North. Voting Yes: Council Members Barney, Cheatwood, Johnston, a",
+    "ck was absent. The Ordinance passed 4-0. Ordinance 2026-29 approved a zone change from R-3 Residential to C-2 Commercial for Karl Malone Powersports located at 90 West 300 North. Voting Yes: Council Members Barney, Cheat"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "502ce98517a1793b",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Virgin Town Planning and Zoning Commission",
+   "entity": "Virgin",
+   "title": "meeting and agenda",
+   "meetingDate": "2026-12-08",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127851.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1526313.pdf",
+    "https://www.utah.gov/pmn/files/1526315.pdf",
+    "https://www.utah.gov/pmn/files/1526317.pdf",
+    "https://www.utah.gov/pmn/files/1526319.pdf"
+   ],
+   "score": 9,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Sunrise Engineering"
+    }
+   ],
+   "sizes": [
+    "32 square feet"
+   ],
+   "companies": [
+    "Sunrise Engineering",
+    "Town Planner Sunrise Engineering"
+   ],
+   "snippets": [
+    "es To: Virgin Town Planning Commission / Town Council From: Ryker Steglich, Town Planner, Sunrise Engineering Date: November 24, 2026 Subject: Ordinance 2026-XX – Sponsorship Signs at Town Parks and Facilities AT A GLANCE Application Town i",
+    "ch zones. If the use is allowed, the Commission should identify the zone or zones where it fits, such as the Commercial zone and Highway Resort Zone. 3. Permitted or conditional. A permitted use with clear standards in",
+    "AND AN EFFECTIVE DATE. RECITALS WHEREAS Virgin Town (“Town”) is a Utah municipal corporation and political subdivision of the State of Utah, organized and existing under the provisions of Utah Code Annotated Title 1"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "6559b6f17f3a04ea",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Director",
+   "entity": "Millcreek",
+   "title": "Planning Director's Meeting",
+   "meetingDate": "2026-12-17",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127521.html",
+   "files": [],
+   "score": 3,
+   "terms": [
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [
+    "2 lot"
+   ],
+   "companies": [],
+   "snippets": [
+    "06, commencing at 4:00 p.m. MEETING: 1. Discussion and Consideration of SD-26-015, Request for a 2-Lot Subdivision at 4396 S Garden Drive by Applicant Sean Philipoom In accordance with the Americans with Disabi"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "912f6c5ea4aaedfe",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Spanish Fork",
+   "title": "Planning Commission Public Hearing Notice Larson Park Zone Change and Preliminary Plat",
+   "meetingDate": "2026-12-02",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127647.html",
+   "files": [],
+   "score": 10,
+   "terms": [
+    "commercial",
+    "lots",
+    "preliminary plat"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "R-R Rural Residential"
+    },
+    {
+     "role": "company",
+     "name": "Master Planned Development"
+    }
+   ],
+   "sizes": [
+    "82 townhomes"
+   ],
+   "companies": [
+    "R-R Rural Residential",
+    "Master Planned Development",
+    "Community Development"
+   ],
+   "snippets": [
+    "scription/Agenda This proposal involves a request to change the zoning of a property from R-R Rural Residential to C-2, R-3 & R-1-15 with the Master Planned Development Overlay and the approval of a Preliminary Plat consisting of 141 reside",
+    "change the zoning of a property from R-R Rural Residential to C-2, R-3 & R-1-15 with the Master Planned Development Overlay and the approval of a Preliminary Plat consisting of 141 residential lots, 82 townhomes and one commercial lot, loc",
+    "pment Overlay and the approval of a Preliminary Plat consisting of 141 residential lots, 82 townhomes and one commercial lot, located at approximately 1700 West 1900 So Notice of Special Accommodations (ADA) SPANISH FORK",
+    "7.html Spanish Fork Planning Commission Planning Commission Public Hearing Notice Larson Park Zone Change and Preliminary Plat Planning Commission Public Hearing Notice Larson Park Zone Change and Preliminary Plat Subscr",
+    "n Park Zone Change and Preliminary Plat Planning Commission Public Hearing Notice Larson Park Zone Change and Preliminary Plat Subscribe to Public Body General Information Government Type Municipality Entity Spanish Fork",
+    "ion Add Notice to Calendar Notice Title Planning Commission Public Hearing Notice Larson Park Zone Change and Preliminary Plat Notice Tags Official Notices, Public Meetings, Public Hearing Notice Type(s) Notice,"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "29575c8c690fc11d",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Spanish Fork",
+   "title": "Planning Commission Public Hearing Notice Jex Property Rezone",
+   "meetingDate": "2026-12-02",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127655.html",
+   "files": [],
+   "score": 4,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "R-1-8 Residential"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "R-1-8 Residential",
+    "Community Development"
+   ],
+   "snippets": [
+    "26 08:00 PM Description/Agenda This proposal requests rezoning a portion of property from R-1-8 Residential to C-2 General Commercial. The subject property is located at approximately 750 South 2000 East. Notice of Special Accommodations (A",
+    "escription/Agenda This proposal requests rezoning a portion of property from R-1-8 Residential to C-2 General Commercial. The subject property is located at approximately 750 South 2000 East. Notice of Special Accommodat"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "67bfe1df99a00703",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Spanish Fork",
+   "title": "Spanish Fork City - Planning Commission",
+   "meetingDate": "2026-12-02",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127723.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1526049.pdf"
+   ],
+   "score": 12,
+   "terms": [
+    "commercial",
+    "lots",
+    "preliminary plat"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "R-1-8 Residential"
+    },
+    {
+     "role": "company",
+     "name": "R-R Rural Residential"
+    },
+    {
+     "role": "company",
+     "name": "Master Planned Development"
+    }
+   ],
+   "sizes": [
+    "82 townhomes"
+   ],
+   "companies": [
+    "R-1-8 Residential",
+    "R-R Rural Residential",
+    "Master Planned Development",
+    "Community Development"
+   ],
+   "snippets": [
+    "operty Zone Change This proposal involves a request to rezone a portion of property from R-1-8 Residential to C-2 General Commercial. The subject property is located at approximately 750 South 2000 East. 4.2 Hollow Acres Text Amendment",
+    "reliminary Plat This proposal involves a request to change the zoning of a property from R-R Rural Residential to C-2, R-3 & R-1-15 with the Master Planned Development Overlay and the approval of a Preliminary Plat consisting of 141 reside",
+    "e, section 15.3.20.080 (B)(2)(a) to change the minimum contiguous acreage requirement for Master Planned Developments from five acres to four acres. 4.3 Larson Park Zone Change & Preliminary Plat This proposal involves a request to cha",
+    "hange This proposal involves a request to rezone a portion of property from R-1-8 Residential to C-2 General Commercial. The subject property is located at approximately 750 South 2000 East. 4.2 Hollow Acres Text Ame",
+    "pment Overlay and the approval of a Preliminary Plat consisting of 141 residential lots, 82 townhomes and one commercial lot, located at approximately 1700 West 1900 South. a. Zone Change b. Preliminary Plat 5.",
+    "requirement for Master Planned Developments from five acres to four acres. 4.3 Larson Park Zone Change & Preliminary Plat This proposal involves a request to change the zoning of a property from R-R Rural Residenti",
+    "R-R Rural Residential to C-2, R-3 & R-1-15 with the Master Planned Development Overlay and the approval of a Preliminary Plat consisting of 141 residential lots, 82 townhomes and one commercial lot, located at approxima"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "79c649557bc59f73",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Development Review Committee (DRC)",
+   "entity": "Spanish Fork",
+   "title": "Spanish Fork City - Development Review Committee",
+   "meetingDate": "2026-12-02",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127721.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1526039.pdf"
+   ],
+   "score": 16,
+   "terms": [
+    "commercial",
+    "lots",
+    "preliminary plat",
+    "school",
+    "site plan"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Spanish Fork Development"
+    },
+    {
+     "role": "company",
+     "name": "Entity Spanish Fork Public Body Development"
+    },
+    {
+     "role": "company",
+     "name": "Library Hall Development"
+    },
+    {
+     "role": "company",
+     "name": "Spanish Fork City Development"
+    },
+    {
+     "role": "company",
+     "name": "R-R Rural Residential"
+    },
+    {
+     "role": "company",
+     "name": "Master Planned Development"
+    }
+   ],
+   "sizes": [
+    "82 townhomes"
+   ],
+   "companies": [
+    "Spanish Fork Development",
+    "Entity Spanish Fork Public Body Development",
+    "Library Hall Development",
+    "Spanish Fork City Development",
+    "R-R Rural Residential",
+    "Master Planned Development",
+    "Municipality Entity Spanish Fork Public Body Development",
+    "Community Development",
+    "Agenda Development"
+   ],
+   "snippets": [
+    "Website Division of Archives and Records Service 7 /pmn/sitemap/noticeemail/1127721.html Spanish Fork Development Review Committee (DRC) Spanish Fork City - Development Review Committee Spanish Fork City - Development Review Committee Subs",
+    "eview Committee Subscribe to Public Body General Information Government Type Municipality Entity Spanish Fork Public Body Development Review Committee (DRC) Notice Information Add Notice to Calendar Notice Title Spanish Fork City - Developm",
+    "the employment or the provision of services. The public is invited to participate in all Spanish Fork City Development Review Committee. Meetings located at the City Council Chambers at Library Hall, 80 South Main Street, Spanish Fork. If",
+    "2.1 Larson Park This proposal involves a request to change the zoning of a property from R-R Rural Residential to C-2, R-3 & R-1-15 with the Master Planned Development Overlay and the approval of a Preliminary Plat consisting of 141 reside",
+    "change the zoning of a property from R-R Rural Residential to C-2, R-3 & R-1-15 with the Master Planned Development Overlay and the approval of a Preliminary Plat consisting of 141 residential lots, 82 townhomes and one commercial lot, loc",
+    "pment Overlay and the approval of a Preliminary Plat consisting of 141 residential lots, 82 townhomes and one commercial lot, located at approximately 1700 West 1900 South. a. Zone Change b. Preliminary Plat 2.2",
+    "R-R Rural Residential to C-2, R-3 & R-1-15 with the Master Planned Development Overlay and the approval of a Preliminary Plat consisting of 141 residential lots, 82 townhomes and one commercial lot, located at approxima",
+    ", 82 townhomes and one commercial lot, located at approximately 1700 West 1900 South. a. Zone Change b. Preliminary Plat 2.2 Spanish Fork Junior High Rebuild Site Plan This proposal involves the development of",
+    "mately 1700 West 1900 South. a. Zone Change b. Preliminary Plat 2.2 Spanish Fork Junior High Rebuild Site Plan This proposal involves the development of a Junior High School located at approximately 600 South 8"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "2b21c6e24dc80b93",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Iron County",
+   "title": "IRON COUNTY, UTAH--IRON COUNTY PLANNING COMMISSION MEETING--Public Hearings and Regular Meeting December 3, 2026",
+   "meetingDate": "2026-12-03",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127887.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1526341.pdf"
+   ],
+   "score": 8,
+   "terms": [
+    "conditional use",
+    "industrial"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Karman Space & Defense Property Owner"
+    },
+    {
+     "role": "property owner",
+     "name": "Sevy Land & Livestock"
+    }
+   ],
+   "sizes": [
+    "40 acres",
+    "20 acre"
+   ],
+   "companies": [
+    "Karman Space & Defense Property Owner",
+    "Sevy Land & Livestock"
+   ],
+   "snippets": [
+    "arowan Valley. APN: C-0753-0002-0000 Applicant: Karman Space & Defense Property Owner: Sevy Land & Livestock, LLC / Aaron Sevy Planning Commission Action: Approve, approve with modifications, deny, or continue the item 3. DEVELOPMEN",
+    "OUNTY PLANNING COMMISSION MEETING--Public Hearings and Regular Meeting December 3, 2026 Notice Tags LAND USE, CONDITIONAL USE PERMIT, DEVELOPMENT AGREEMENT Notice Type(s) Notice, Meeting, Hearing Ev",
+    "r Festival Hall, located at 105 North 100 East, Cedar City, Utah. 1. WELCOME AND PLEDGE OF ALLEGIANCE 2. CONDITIONAL USE PERMIT – Karman Space & Defense; - PUBLIC HEARING Consider a request for a Conditional Use Pe",
+    "OF ALLEGIANCE 2. CONDITIONAL USE PERMIT – Karman Space & Defense; - PUBLIC HEARING Consider a request for a Conditional Use Permit to allow the use of “chemical and explosives manufacture and storage” on approximately",
+    "onal requirements, project duration, and the future submission of an application to rezone the property from Industrial to Agriculture 20 Acre (A-20) upon expiration or termination of the use. The property is generally"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "215d41512629fe7c",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Town Council",
+   "entity": "Apple Valley",
+   "title": "Town Council - Hearing Notice",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127611.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1525827.pdf",
+    "https://www.utah.gov/pmn/files/1525829.pdf"
+   ],
+   "score": 31,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "dwelling",
+    "final plat",
+    "industrial",
+    "lots",
+    "multi-family",
+    "plat amendment",
+    "preliminary plat",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "mail"
+    },
+    {
+     "role": "applicant",
+     "name": "applicants"
+    },
+    {
+     "role": "company",
+     "name": "Professional Fees Engineering"
+    },
+    {
+     "role": "company",
+     "name": "Actual Cost Development"
+    },
+    {
+     "role": "company",
+     "name": "Tiny Homes"
+    },
+    {
+     "role": "company",
+     "name": "Storm Drainage Residential"
+    },
+    {
+     "role": "company",
+     "name": "Admin Fees Actual Cost Master Development"
+    },
+    {
+     "role": "company",
+     "name": "Master Development"
+    },
+    {
+     "role": "company",
+     "name": "Other Projects Construction"
+    },
+    {
+     "role": "company",
+     "name": "Building Permit Fee Plan Review Residential"
+    },
+    {
+     "role": "company",
+     "name": "Currently Adopted Uniform Building"
+    },
+    {
+     "role": "company",
+     "name": "Current ICC Building"
+    }
+   ],
+   "sizes": [
+    "1 unit",
+    "5 units",
+    "10 units",
+    "20 units",
+    "50 units",
+    "5 acres"
+   ],
+   "companies": [
+    "mail",
+    "applicants",
+    "Professional Fees Engineering",
+    "Actual Cost Development",
+    "Tiny Homes",
+    "Storm Drainage Residential",
+    "Admin Fees Actual Cost Master Development",
+    "Master Development",
+    "Other Projects Construction",
+    "Building Permit Fee Plan Review Residential",
+    "Currently Adopted Uniform Building",
+    "Current ICC Building",
+    "Public Works Improvement Construction"
+   ],
+   "snippets": [
+    "ov Public Notice Website Division of Archives and Records Service 206 /pmn/sitemap/noticeemail/1127611.html Apple Valley Town Council Town Council - Hearing Notice Town Council - Hearing Notice Subscribe to Public Body General Information G",
+    "inistrative processing of third-party professional service charges incurred on behalf of applicants, developers, or property owners in connection with development, land use applications, building permits, and related reviews, including en",
+    "nspection Fee: $150.00 Total: $600.00 Commercial: $250.00 Cabins, Tiny Homes, RV Park, Lodges, Etc.: 1 unit $300.00 2-5 units $500.00 6-10 units $800.00 11-20 units $1,200.00 21-50 units $",
+    "dditions to an existing development) Engineering/Legal/Admin Fees Actual Cost Master Development Agreements (MDAs), water agreements, reimbursement agreements, utility agreements, road agreements, development agreements, or oth",
+    "licable grading and grubbing permit fee TOTAL VALUATION Valuation = Square Feet x Current ICC Building Valuation FEE $1 to $500 $23.50 $501 to $2,000 $23.50 for the first $500 plus $3.05 for each additional $100 or fracti",
+    "nse: $300.00 Fire Inspection Fee: $150.00 Code Inspection Fee: $150.00 Total: $600.00 Commercial: $250.00 Cabins, Tiny Homes, RV Park, Lodges, Etc.: 1 unit $300.00 2-5 units $500",
+    "$800.00 11-20 units $1,200.00 21-50 units $1,500.00 50+ units $2,000.00 Additional Use, Commercial: $50.00 each use Home-Based: Non-Impact $0.00 Impact $150.00 Local Li",
+    "Local Licensed Non-Profit Organizations: $0.00 Single Event License: $200.00 Dog Kennel License: Non-Commercial: $50.00 Fire Inspection Fee $150.00 Code Inspection Fee $150.00 Business License Late fe",
+    "Solid Waste Monthly Fee $16.16 (As of July 1, 2026) Storm Drainage Residential $10/month Commercial $35/month Signs Free Standing Sign $100.00 Monument $100.00 Temporary Sign"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "235b24c7ab0905c1",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Brigham City",
+   "title": "Planning Commission",
+   "meetingDate": "2026-12-15",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127845.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1526273.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "lots",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Title Planning Commission Notice Tags Land"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Title Planning Commission Notice Tags Land"
+   ],
+   "snippets": [
+    "ham City Public Body Planning Commission Notice Information Add Notice to Calendar Notice Title Planning Commission Notice Tags Land Use Notice Type(s) Notice, Meeting Event Start Date & Time December 15, 2026 06:00 PM Descriptio",
+    "cil Chambers, 20 North Main Pledge of Allegiance Approval of Minutes Action Items 1.Application #26-113 / Subdivision Amendment / Amend Lots 8 and 9, Staker Parson - Brigham City Parcel Re-Alignment Subdivision / App",
+    "cation #26-113 / Subdivision Amendment / Amend Lots 8 and 9, Staker Parson - Brigham City Parcel Re-Alignment Subdivision / Approximately 200 South and Power Plant Road In compliance with the Americans with Disabilities",
+    "hambers, 20 North Main Pledge of Allegiance Approval of Minutes Action Items 1. Application #26-113 / Subdivision Amendment / Amend Lots 8 and 9, Staker Parson – Brigham City Parcel Re-Alignment Subdivision / Ap",
+    "ation #26-113 / Subdivision Amendment / Amend Lots 8 and 9, Staker Parson – Brigham City Parcel Re-Alignment Subdivision / Approximately 200 South and Power Plant Road"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "61425fc40961b327",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Clinton",
+   "title": "City Council Meeting",
+   "meetingDate": "2026-12-08",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127515.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1525531.pdf"
+   ],
+   "score": 54,
+   "terms": [
+    "apartment",
+    "assisted living",
+    "church",
+    "commercial",
+    "conditional use",
+    "dwelling",
+    "final plat",
+    "hotel",
+    "industrial",
+    "lots",
+    "medical",
+    "mixed-use",
+    "multi-family",
+    "multifamily",
+    "new construction",
+    "preliminary plat",
+    "school",
+    "site plan",
+    "subdivision",
+    "units",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Presenter Community Development"
+    },
+    {
+     "role": "company",
+     "name": "Re-Roof Residential"
+    },
+    {
+     "role": "company",
+     "name": "Contents Building"
+    },
+    {
+     "role": "company",
+     "name": "BUILDING FEES Building Valuation Building"
+    },
+    {
+     "role": "company",
+     "name": "Building Permit Fees Building"
+    },
+    {
+     "role": "company",
+     "name": "Plan Review Fee Residential"
+    },
+    {
+     "role": "company",
+     "name": "Bldg"
+    },
+    {
+     "role": "company",
+     "name": "Primary Building"
+    },
+    {
+     "role": "company",
+     "name": "Accessory Building"
+    },
+    {
+     "role": "company",
+     "name": "Single Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Building Official"
+    },
+    {
+     "role": "company",
+     "name": "New Construction"
+    }
+   ],
+   "sizes": [
+    "5 acres",
+    "10 acres",
+    "15 acres",
+    "20 acres",
+    "2,700 square feet",
+    "2 acres"
+   ],
+   "companies": [
+    "Presenter Community Development",
+    "Re-Roof Residential",
+    "Contents Building",
+    "BUILDING FEES Building Valuation Building",
+    "Building Permit Fees Building",
+    "Plan Review Fee Residential",
+    "Bldg",
+    "Primary Building",
+    "Accessory Building",
+    "Single Family Residential",
+    "Building Official",
+    "New Construction",
+    "IRC. Building",
+    "Commercial Development",
+    "Subdivision Development",
+    "JUB Engineering",
+    "Proposed Development",
+    "Weber County Canal Company",
+    "Collected With Each Building",
+    "FEE AMOUNT Residential Construction",
+    "Commercial Construction",
+    "EMERGENCY DISPATCH Water Construction",
+    "New Lot Development",
+    "Planned Development",
+    "Shell Only Building",
+    "See Building",
+    "Annual Building"
+   ],
+   "snippets": [
+    "8, 2026 Agenda Item / Subject Res 26-26 FY 2026–27 Fee Schedule Amendments Department / Presenter Community Development – Keaton Jones Agenda Type (Consent / Business / Public Hearing / Recognition) Business Previous Meeting Discussion",
+    "siness licenses. DISCUSSION / KEY CONSIDERATIONS Re-Siding, Fireplaces & Woodstoves and Re-Roof Residential — Each increases from $80 to $125 to cover two inspections. Decks — Keeps the $125 fee in a separate permit category. Patio Cov",
+    "following fees: Plan Review Fee Residential Dwelling – Single Family est. 2002 30% of the Bldg. Fee Residential Dwelling – Multi-Family est. 2001 65% of the Bldg. Fee Residential – Accessory Buildings and Detached Garages est. 2002 20% of t",
+    "al – Accessory Buildings and Detached Garages est. 2002 20% of the Bldg. Fee Commercial – Primary Building Structures est. 2001 65% of the Bldg. Fee Commercial – Accessory Building est. 2001 65% of the Bldg. Fee Investigation Fee est. 2001",
+    "ldg. Fee Residential Dwelling – Multi-Family est. 2001 65% of the Bldg. Fee Residential – Accessory Buildings and Detached Garages est. 2002 20% of the Bldg. Fee Commercial – Primary Building Structures est. 2001 65% of the Bldg. Fee Commer",
+    "m $101 to $160 $3 Other Permits from $161 to $999 $5 Other Permits greater than $1000 $15 Single Family Residential $30 Commercial Permits $45 Building Permit Fees est. 2001 Additions or Modifications to Existing Structures; Structural, Plu",
+    "cy Dispatch per ESU (Layton City; effective October 1, 2026) $3.50 per month ESU: Equivalent Service Unit, an apartment, separate residence, or separate business within or adjacent to a single building. ERU: Equivalent R",
+    "note c) C Transfer Fee $ 15.00 Multiple Dwelling Units Regulatory License Fee $ 207.00 Disproportionate Cost Apartment Fire $ 10.00 Disproportionate Cost Assisted Fire $ 34.00 Sexually Oriented Business est. 2013 SOB Ad",
+    "01 65% of the Bldg. Fee Residential – Accessory Buildings and Detached Garages est. 2002 20% of the Bldg. Fee Commercial – Primary Building Structures est. 2001 65% of the Bldg. Fee Commercial – Accessory Building est. 2",
+    "arages est. 2002 20% of the Bldg. Fee Commercial – Primary Building Structures est. 2001 65% of the Bldg. Fee Commercial – Accessory Building est. 2001 65% of the Bldg. Fee Investigation Fee est. 2001 100% of the Bldg. F"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "43c2deb22ccfeafa",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Clinton",
+   "title": "City Council Work Session",
+   "meetingDate": "2026-12-08",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127513.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1525529.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "JUB Engineering"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "JUB Engineering"
+   ],
+   "snippets": [
+    "Dec. 8, 2026 Agenda Item / Subject TUF discussion Department / Presenter Public Works, JUB Engineering Agenda Type Work Session Previous Meeting Discussion Dates June 23, 2026 vote to initiate TUF study July 14, 2026 work session",
+    "f a transportation facility under Subsection (5) (a) shall include, at a minimum: (i) residential users; (ii) commercial users; and (iii) other users. (c) A reasonable basis under Subsection (5)(a) may include: (i) diffe"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "f708459bc7b1576d",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "West Valley City",
+   "title": "December 9, 2026",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127669.html",
+   "files": [],
+   "score": 27,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "data center",
+    "dwelling",
+    "industrial",
+    "preliminary plat",
+    "pud",
+    "subdivision",
+    "units",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Junior Luna"
+    },
+    {
+     "role": "applicant",
+     "name": "West Valley City"
+    },
+    {
+     "role": "applicant",
+     "name": "Stuart Development"
+    },
+    {
+     "role": "applicant",
+     "name": "Trifoglio Investments LLC"
+    },
+    {
+     "role": "applicant",
+     "name": "Sage Hill Industrial Park"
+    },
+    {
+     "role": "company",
+     "name": "Williamson Development"
+    },
+    {
+     "role": "company",
+     "name": "Multiple Unit Dwelling Residential"
+    },
+    {
+     "role": "company",
+     "name": "Mountain High Real Estate"
+    },
+    {
+     "role": "company",
+     "name": "DataBank Holdings"
+    }
+   ],
+   "sizes": [
+    "0.6 acres",
+    "27 units",
+    "3.21 acres",
+    "1 lot",
+    "12.41 acres",
+    "2 lot"
+   ],
+   "companies": [
+    "Junior Luna",
+    "West Valley City",
+    "Stuart Development",
+    "Trifoglio Investments LLC",
+    "Sage Hill Industrial Park",
+    "Williamson Development",
+    "Multiple Unit Dwelling Residential",
+    "Mountain High Real Estate",
+    "DataBank Holdings"
+   ],
+   "snippets": [
+    "to properly consider the comments. ZONE CHANGE APPLICATIONS Z-6-2026 Petition by Junior Luna requesting a zone change from LI (Light Industrial) to M (Manufacturing). The property is located at 2342 South 5600 West on 0.6 acres. (S",
+    "ebsite Division of Archives and Records Service 402 /pmn/sitemap/noticeemail/1127669.html West Valley City Planning Commission December 9, 2026 December 9, 2026 Subscribe to Public Body General Information Government Type Municipality Entit",
+    "tinued from Public Hearing 11/18/2026 SMI-7-2026 Petition by Jeff Stuart, representing Stuart Development, requesting minor subdivision approval for the West Valley Trifoglio Subdivision. The proposal is for a 1-lot subdivision located",
+    "CONDITIONAL USE APPLICATIONS C-11-2026 Petition by Stuart Development representing Trifoglio Investments LLC requesting conditional use approval for two Office/Warehouse buildings in the Trifoglio WV-14 development. The property is l",
+    ". (Staff - Jody Knapp at 801-963-3497 or jody.knapp@wvc-ut.gov) C-12-2026 Petition by Sage Hill Industrial Park requesting conditional use approval for Outside Storage. The property is located at 6379 West 2501 South on 10 acres and is",
+    "SUBDIVISION APPLICATIONS PUD-5-2026 Petition by Ashley Atkinson, representing Williamson Development, LLC, requesting preliminary plat approval for the Lexington Park Townhomes. The PUD will consist of 27 units on 3.21 acres. T",
+    "l is for a 2-lot subdivision located at 3765 South Constitution Blvd. on 2.11 acres and is zoned C-2 (General Commercial). (Staff - Brock Anderson at 801-963-3361 or brock.anderson@wvc-ut.gov) CONDITIONAL USE APPLIC",
+    "y.knapp@wvc-ut.gov) C-8-2026 Petition by DataBank Holdings, Ltd. requesting conditional use approval for a data center. The property is located at 5801 South SR-111 on 56.6 acres and is zoned M (Manufacturing). (Staff",
+    "ON APPLICATIONS PUD-5-2026 Petition by Ashley Atkinson, representing Williamson Development, LLC, requesting preliminary plat approval for the Lexington Park Townhomes. The PUD will consist of 27 units on 3.21 acres. T",
+    "one, or agricultural zone. (Staff - Steve Pastorik at 801-963-3545 or steve.pastorik@wvc-ut.gov) SUBDIVISION APPLICATIONS PUD-5-2026 Petition by Ashley Atkinson, representing Williamson Development, LLC, re"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "30a31b0da6444662",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Centerville",
+   "title": "Public Hearing - Preliminary Subdivision Proposal",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127661.html",
+   "files": [],
+   "score": 7,
+   "terms": [
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Persons"
+    },
+    {
+     "role": "company",
+     "name": "Centerville City Community Development"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Persons",
+    "Centerville City Community Development",
+    "Community Development"
+   ],
+   "snippets": [
+    "ids and services for all those citizens in need of assistance, including hearing devices. Persons requesting these accommodations for City-sponsored public meetings, services, programs, or events should call Bryce King, Administrative Servi",
+    "T. If you have questions regarding this matter or would like further information, contact Centerville City Community Development, at 801.292.8232 or visit the City's website at https://centervilleutah.gov. Community Development Departmen",
+    "ervice 446 /pmn/sitemap/noticeemail/1127661.html Centerville Planning Commission Public Hearing - Preliminary Subdivision Proposal Public Hearing - Preliminary Subdivision Proposal Subscribe to Public Body General Inform",
+    "enterville Planning Commission Public Hearing - Preliminary Subdivision Proposal Public Hearing - Preliminary Subdivision Proposal Subscribe to Public Body General Information Government Type Municipality Entity Centervi",
+    "Body Planning Commission Notice Information Add Notice to Calendar Notice Title Public Hearing - Preliminary Subdivision Proposal Notice Type(s) Notice, Hearing Event Start Date & Time December 9, 2026 07:00",
+    "& Time December 9, 2026 09:00 PM Description/Agenda CENTERVILLE CITY NOTICE OF PUBLIC HEARING - PRELIMINARY SUBDIVISION PLAN/PLAT Notice is hereby given that the Centerville City Planning Commission will hold a pub"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "5b06e46ce303ee35",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Town Council",
+   "entity": "Garden City",
+   "title": "Public Hearing",
+   "meetingDate": "2026-12-10",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127893.html",
+   "files": [],
+   "score": 3,
+   "terms": [
+    "hotel"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "equirements, construction exemptions, and enforcement provisions. c. Ordinance #26-32, An Ordinance Amending Hotel/Motel Zone 3. Adjournment Notice of Special Accommodations (ADA) In compliance with the Americans wit",
+    "t 2026/12/02 06:15 PM #26-31 residential dumpsters.docx Public Information Handout 2026/12/02 06:15 PM #26-32 Hotel.Motel overlay zone.docx Public Information Handout 2026/12/02 06:15 PM TC PH 12.10.2026.docx Other 2026/"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "6068846a62c7bd7d",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Hyde Park",
+   "title": "City Council",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127699.html",
+   "files": [],
+   "score": 13,
+   "terms": [
+    "commercial",
+    "industrial",
+    "preliminary plat",
+    "site plan",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "Aspen Grove Subdivision. Parcels along Wolf Pack Way zones RT and MXD to be built as high density residential commercial. b. Public hearing to consider amendments to the Hyde Park City fee schedule to include water dedi",
+    "lution 2026-24) c. Consider an extension to the 60-day deadline for Aria Subdivision. d. Consider Riverbend Preliminary Plat e. Consider Coper Creek Preliminary Plat f. Consider Ordinance 2026-33 - An Ordinance amend",
+    "to the 60-day deadline for Aria Subdivision. d. Consider Riverbend Preliminary Plat e. Consider Coper Creek Preliminary Plat f. Consider Ordinance 2026-33 - An Ordinance amending Title 12, Chapter 5, regarding Plannin",
+    "meeting procedures. g. Consider Ordinance 2026-34 - An Ordinance amending Title 12, Chapter 10, to simplify Site Plan approval and procedure. h. Consider Ordinance 2026-35 - An Ordinance creating Title 12, Chapter 2"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "dee9d34b0e04927a",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Millville",
+   "title": "Millville Planning & Zoning",
+   "meetingDate": "2026-12-03",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127645.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1525933.pdf"
+   ],
+   "score": 13,
+   "terms": [
+    "lots",
+    "preliminary plat",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Introduction- Mike Hansen- Hansen Planning Group"
+    },
+    {
+     "role": "company",
+     "name": "A. Zoning Clearance- Accessory Building"
+    },
+    {
+     "role": "company",
+     "name": "Residential Current Land"
+    },
+    {
+     "role": "company",
+     "name": "Intended Land"
+    },
+    {
+     "role": "company",
+     "name": "SFR Residential"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Introduction- Mike Hansen- Hansen Planning Group",
+    "A. Zoning Clearance- Accessory Building",
+    "Residential Current Land",
+    "Intended Land",
+    "SFR Residential",
+    "Contractor Introduction- Mike Hansen- Hansen Planning Group",
+    "A Company"
+   ],
+   "snippets": [
+    "y Plat Review for Estrada Subdivision located at 204 N 100 E C. General Plan Contractor Introduction- Mike Hansen- Hansen Planning Group D. Other 6. Agenda items for next meeting 7. Calendaring for future Planning Commission Meeting",
+    "0024 Current Zoning of Property: Residential Current Land Use Property/Surrounding Areas: Intended Land Use Property: Residential - SFR Residential - SFR ESTABLISHED 1860 MILLVILLE CONTACT INFORMATION Applicant/Subdivider Information Applic",
+    "5. Agenda Items: A. Zoning Clearance- New Residence for Chad & Ashlee Pemberton located at 75 N 550 E B. Preliminary Plat Review for Estrada Subdivision located at 204 N 100 E C. General Plan Contractor Introducti",
+    "nce- New Residence for Chad & Ashlee Pemberton located at 75 N 550 E B. Preliminary Plat Review for Estrada Subdivision located at 204 N 100 E C. General Plan Contractor Introduction- Mike Hansen- Hansen Planning Gro",
+    "algh moved to adjourn the meeting at approximately 8:09 p.m. Page 2 of 2 Preliminary Subdivision Application Name of Proposed Subdivision: Estrada's Subdivision County Tax Parcel Number: 02-130-0",
+    "t approximately 8:09 p.m. Page 2 of 2 Preliminary Subdivision Application Name of Proposed Subdivision: Estrada's Subdivision County Tax Parcel Number: 02-130-0024 Current Zoning of Property: Residenti"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "b4f4a2b087f3d139",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "LaVerkin",
+   "title": "December 9, 2026 Agenda",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127573.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1525713.pdf",
+    "https://www.utah.gov/pmn/files/1525715.pdf",
+    "https://www.utah.gov/pmn/files/1525717.pdf"
+   ],
+   "score": 8,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "One-Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Planned Community Development"
+    },
+    {
+     "role": "company",
+     "name": "Zion Cliff Planned Community Development"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "One-Family Residential",
+    "Planned Community Development",
+    "Zion Cliff Planned Community Development"
+   ],
+   "snippets": [
+    "MM) Retail commercial to (PFZ) Public Facilities Zone. 3. Zone change from (R-1-8) One-Family Residential to (PFZ) Public Facilities Zone. 4. Zone change from (OMSU20) Open Space Multiple Use to (PCD) Planned Community",
+    "the La Verkin City code relating to the Sign Ordinance 2. Zone change from (RCOMM) Retail commercial to (PFZ) Public Facilities Zone. 3. Zone change from (R-1-8) One-Family Residential to (PFZ)",
+    "gn ordinance 2.Discussion and possible action to recommend approval for Zone change from Retail commercial to Public Facilities Zone, North Intersection of SR17 and 740 North Cottonwood Hollow."
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "4ec77e29390a9b55",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning and Zoning Commission",
+   "entity": "Murray",
+   "title": "Planning Commission Meeting and Agenda",
+   "meetingDate": "2026-12-03",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127557.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1525667.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "site plan",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "to vacate the 16 office condos through a Preliminary Subdivision originally approved on January 15th, 2026. SITE PLAN REVIEW(S)-ADMINISTRATIVE ACTION 5. 4500 South Access Project #26-101 308 East 4500 South Request",
+    "AN REVIEW(S)-ADMINISTRATIVE ACTION 5. 4500 South Access Project #26-101 308 East 4500 South Request for a Site Plan Amendment to include a new access to the property from Atwood Boulevard in the G-O zone. ANNOUNCEM",
+    "vacate the 16 office condos through a Preliminary Subdivision originally approved on January 15th, 2026. SITE PLAN REVIEW(S)-ADMINISTRATIVE ACTION 5. 4500 South Access Project #26-101 308 Eas",
+    "CTION 5. 4500 South Access Project #26-101 308 East 4500 South Request for a Site Plan Amendment to include a new access to the property from Atwood Boulevard in the G-O zone. ANNOU"
+   ],
+   "foundAt": "2026-12-03"
+  },
+  {
+   "id": "7dab4447f46c3785",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning and Zoning Commission",
+   "entity": "Spring City",
+   "title": "NOTICE OF PUBLIC HEARING",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1127741.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1526093.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Spring City Corp"
+    }
+   ],
+   "sizes": [
+    "1.38 acres"
+   ],
+   "companies": [
+    "Spring City Corp"
+   ],
+   "snippets": [
+    "n. Posted this 2nd day of December 2026. Whit Allred Planning & Zoning Treasurer, Spring City Corp Notice of Special Accommodations (ADA) If you would like to attend this meeting and due to a disability and need assistance in partic",
+    "th 80 West, owned by Eric Richardson, consisting of approximately 1.38 acres, from Residential (R-1) to Light Commercial (LC-1). The proposed ordinance and zoning map amendment will be available for public review at t",
+    "h 80 West, owned by Eric Richardson, consisting of approximately 1.38 acres, from Residential (R-1) to Light Commercial (LC-1). The proposed ordinance and zoning map amendment will be available for public review at the"
+   ],
+   "foundAt": "2026-12-03"
+  },
   {
    "id": "435e7863354b94c8",
    "source": "pmn",
