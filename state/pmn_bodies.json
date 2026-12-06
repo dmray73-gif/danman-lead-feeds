@@ -1,5 +1,5 @@
 {
- "next": 4501,
+ "next": 6001,
  "bodies": {
   "1": {
    "id": 1,
@@ -5639,7 +5639,7 @@
   "5029": {
    "id": 5029,
    "name": "Interlaken Town Council",
-   "entity": "Interlaken Town Entity Website town-of-interlaken"
+   "entity": "Interlaken Town Entity Website https://www.interlakenut.gov/"
   },
   "5039": {
    "id": 5039,
@@ -5824,7 +5824,7 @@
   "5523": {
    "id": 5523,
    "name": "Interlaken Town Planning Commission",
-   "entity": "Interlaken Town Entity Website town-of-interlaken"
+   "entity": "Interlaken Town Entity Website https://www.interlakenut.gov/"
   },
   "5533": {
    "id": 5533,
@@ -7468,6 +7468,6 @@
   }
  },
  "misses": 0,
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "complete": true
 }
