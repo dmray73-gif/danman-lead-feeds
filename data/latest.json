@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:08:03.455710Z",
+ "updated": "2026-12-06T19:00:42.161565Z",
  "report": {
   "arcgis:provo-current-projects": {
    "items": 0,
@@ -26,11 +26,11 @@
    "ok": true
   },
   "pmn": {
-   "items": 20,
+   "items": 0,
    "ok": true
   }
  },
- "newToday": 20,
+ "newToday": 0,
  "items": [
   {
    "id": "b8ff233b28b5e33a",
