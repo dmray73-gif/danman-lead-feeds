@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:09:05.929865Z",
+ "updated": "2026-12-08T22:15:29.881961Z",
  "report": {
   "arcgis:provo-current-projects": {
    "items": 0,
@@ -26,11 +26,11 @@
    "ok": true
   },
   "pmn": {
-   "items": 23,
+   "items": 16,
    "ok": true
   }
  },
- "newToday": 23,
+ "newToday": 16,
  "items": [
   {
    "id": "606128f534367911",
@@ -953,6 +953,828 @@
     "the Prime West Annexation Agreement - Rob Dotson 13. Discussion and Possible Approval of Daveco LLC Annexation 14. Discussion on Airport Operations and Budget 15. Discussion and Possible Action on Steps 3 of 4 (2027) Power Rate Increase",
     "-0001 for Appraised Value plus Applicable Closing Cost 11. Possible Approval of Zone Change - R-1 to General Commercial Morris #A-0505-0003-00000 12. Possible Approval of Gateway Peaks Addendum to the Prime West Annexa",
     "easurer 19. Discussion on Zone Change Request Parcel #A-1023-0001-0000 from Highway Services (HS) to General Commercial (GC) & Recommendation from P&Z - Carylie English, Property Owner Representative 20. Discussion on"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "9b8ad4ffff3b7961",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Hideout",
+   "title": "Public Hearing Notice",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129429.html",
+   "files": [],
+   "score": 9,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "site plan"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Hideout Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Hideout Building"
+   ],
+   "snippets": [
+    "evelopment Applications for an Administrative Conditional Use Permit (as necessary) and a Hideout Building Department building permit are required prior to the commencement of any construction in connection with the Project and shall be pro",
+    "drive-through uses shall be a permitted use for the Project at the site located at 1141 Lori Lane within the Commercial ('C') zoning district, in lieu of being subject to Conditional Use Permit approval as otherwise req",
+    "e current zoning regulations. Notwithstanding the rear yard setback requirements otherwise applicable to the Commercial ('C') zoning designation, the rear yard setback may be reduced from fifty feet (50'-0') to twenty-f",
+    "in town document) - Notwithstanding the minimum and maximum parking requirements otherwise applicable to the Commercial ('C') zoning designation, such requirements shall not apply to the Property. Instead, the number, l",
+    "nd configuration of parking spaces shall be subject to review and approval by the Town Planner as part of the site plan approval process. The proposed parking shall be adequate to accommodate the anticipated uses and ass"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "656b3f4aa3b07617",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Morgan County Planning Commission",
+   "entity": "Morgan County",
+   "title": "Public Hearing/Discussion/Recommendation - Conex Box Code Text Amendment",
+   "meetingDate": "2026-12-10",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129531.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529387.pdf"
+   ],
+   "score": 18,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "industrial",
+    "lots",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Recommendation Land"
+    },
+    {
+     "role": "company",
+     "name": "Rural Residential"
+    }
+   ],
+   "sizes": [
+    "350 square feet"
+   ],
+   "companies": [
+    "Recommendation Land",
+    "Rural Residential"
+   ],
+   "snippets": [
+    "tions governing building locations. In authorized R1 districts, MU- 160, F-1, A-20, and Rural Residential districts, permanent containers shall be located in the rear yard; permanent placement in a front or side yard is not allowed. Com",
+    "t containers shall be located in the rear yard; permanent placement in a front or side yard is not allowed. Commercial, Light Manufacturing, and Industrial district placement shall comply with applicable district set",
+    "ee E(2) for smaller parcels One 40 × 8 × 9.5, or up to two 20 × 8 × 9.5 each RR-2.5 and RR-1 1 20 × 8 × 8.5 Commercial districts Maximum 4; see E(3) for acreage calculation 40 × 8 × 9.5 Light Manufacturing and Indust",
+    "ne container if all other applicable requirements are met. The table maximum shall not be exceeded. (3) In Commercial districts, one container is allowed on a lot of one acre or less. One additional container is all",
+    "quirements rather than this numerical limit. (4) A container used only for shipping or receiving at a lawful commercial business may remain for up to 30 consecutive days and up to 90 days total in a calendar year. It"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "cf9a859b1ba117f5",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Redevelopment Agency Governing Board",
+   "entity": "Provo",
+   "title": "Notice of Public Hearing - Provo FrontRunner Station Housing and Transit Reinvestment Zone Pre-Increment Disclosure",
+   "meetingDate": "2026-12-15",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129469.html",
+   "files": [],
+   "score": 7,
+   "terms": [
+    "commercial",
+    "hotel",
+    "school",
+    "units"
+   ],
+   "parties": [],
+   "sizes": [
+    "113.68 acres",
+    "787,877 square feet",
+    "84 room"
+   ],
+   "companies": [],
+   "snippets": [
+    "It anticipates 2,899 housing units, at least 348 of them affordable (12%), plus about 787,877 square feet of commercial space and an 84-room hotel. Two projects anchor the zone: the redevelopment of Provo Towne Centre a",
+    "its, at least 348 of them affordable (12%), plus about 787,877 square feet of commercial space and an 84-room hotel. Two projects anchor the zone: the redevelopment of Provo Towne Centre and of the former City Center sit"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "84f21e42b47cab7e",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Utah Developmental Disabilities Council",
+   "entity": "Department of Health and Human Services (DHHS)",
+   "title": "UDDC Quarterly Meeting",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129553.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529433.pdf",
+    "https://www.utah.gov/pmn/files/1529435.pdf",
+    "https://www.utah.gov/pmn/files/1529437.pdf",
+    "https://www.utah.gov/pmn/files/1529439.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "phase",
+    "school"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Independent Living"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Independent Living"
+   ],
+   "snippets": [
+    "ling out priorities and focusing on tech and employment reports. Lisa mentioned that the Independent Living Center 4 conference will be coming up at the Davis Applied Technology Center on September 29th and 30th. Kristina Shoock: Ag",
+    "negativity. They are collecting stories from people but the project is still in the planning and organizing phase. James Steed: October 5th in two weeks James and Libby will be working on revamping the People First",
+    "up the materials in the fall because most of the materials are out of date. Eric Stoker: West Jordan High School won their first state championship in Boys Track and Field back in May. Eric mentioned that on Friday",
+    "iday September 4th he received his first state championship ring at halftime at one of the West Jordan High School Football Games. 12. Special Olympics Utah - Torrey Sasaki, Health and Wellness Coordinator Torrey"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "b61dec509928b742",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Board of Commissioners of Utah County",
+   "entity": "Utah County",
+   "title": "December 9, 2026 Board of Commissioners of Utah County, UT Notice of Public Meeting",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129517.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529333.pdf"
+   ],
+   "score": 11,
+   "terms": [
+    "data center",
+    "hotel",
+    "master plan",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "STORYTELLER CANYON OPERATING COMPANY LLC"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "STORYTELLER CANYON OPERATING COMPANY LLC",
+    "Community Development"
+   ],
+   "snippets": [
+    "THE SIGNING OF THE RENEWAL CLASS B RETAIL BEER LICENSE (HOTEL AND SUBLICENSES,) FOR 2027 STORYTELLER CANYON OPERATING COMPANY LLC LOCATED AT 8841 N ALPINE LOOP RD. IN THE SUNDANCE AREA OF UNINCORPORATED UTAH. -Kevin Stinson, Community De",
+    "DING REGULATIONS FOR DATA CENTERS, INCLUDING DEFINITIONS RELATED TO DATA CENTERS, AND THE IMPLEMENTATION OF A DATA CENTER OVERLAY ZONE, AND ANY ASSOCIATED ANCILLARY CHANGES. -Greg Robinson, Community Development 31.",
+    "NG REGULATIONS FOR DATA CENTERS, INCLUDING DEFINITIONS RELATED TO DATA CENTERS, AND THE IMPLEMENTATION OF A DATA CENTER OVERLAY ZONE, AND ANY ASSOCIATED ANCILLARY CHANGES. -Greg Robinson, Community Development 31.",
+    "IONS -Tim Taylor, Information Systems 16. APPROVE THE SIGNING OF THE RENEWAL CLASS B RETAIL BEER LICENSE (HOTEL AND SUBLICENSES,) FOR 2027 STORYTELLER CANYON OPERATING COMPANY LLC LOCATED AT 8841 N ALPINE LOOP RD. IN",
+    "IONS -Tim Taylor, Information Systems 16. APPROVE THE SIGNING OF THE RENEWAL CLASS B RETAIL BEER LICENSE (HOTEL AND SUBLICENSES,) FOR 2027 STORYTELLER CANYON OPERATING COMPANY LLC LOCATED AT 8841 N ALPINE LOOP RD."
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "5e77af94939d00f5",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Toquerville Planning Commission",
+   "entity": "Toquerville",
+   "title": "12.09.2026 Planning Commission Meeting",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129519.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529335.pdf"
+   ],
+   "score": 11,
+   "terms": [
+    "office building",
+    "site plan"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Firelight Development"
+    },
+    {
+     "role": "applicant",
+     "name": "Rainbow Sign on behalf of IME Automation"
+    },
+    {
+     "role": "applicant",
+     "name": "IME Automation"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Firelight Development",
+    "Rainbow Sign on behalf of IME Automation",
+    "IME Automation"
+   ],
+   "snippets": [
+    "ing Commission Meeting. D. BUSINESS: 1. MPDO Modification Application submitted by Firelight Development, Inc. for Final Site Plan Approval for Residential Planning Area 4 within the Firelight MPDO. A. Applicant/Staff Report B. Dis",
+    "and possible approval of lot widths and sizes 2. Sign Permit Application submitted by Rainbow Sign on behalf of IME Automation. A. Applicant/Staff Report B. Discussion and possible approval 3. Discussion and possible appointment of",
+    "lot widths and sizes 2. Sign Permit Application submitted by Rainbow Sign on behalf of IME Automation. A. Applicant/Staff Report B. Discussion and possible approval 3. Discussion and possible appointment of a Planning Commission Cha",
+    "ting. D. BUSINESS: 1. MPDO Modification Application submitted by Firelight Development, Inc. for Final Site Plan Approval for Residential Planning Area 4 within the Firelight MPDO. A. Applicant/Staff Report B. D"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "99a72edd3bd77313",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Weber County Planning Division",
+   "entity": "Weber County",
+   "title": "Administrative Review",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129475.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529245.pdf"
+   ],
+   "score": 15,
+   "terms": [
+    "dwelling",
+    "final plat",
+    "lots",
+    "phase",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Brock Loomis File Number"
+    },
+    {
+     "role": "company",
+     "name": "Hooper Irrigation Company"
+    },
+    {
+     "role": "company",
+     "name": "Existing Land"
+    },
+    {
+     "role": "company",
+     "name": "Agricultural Proposed Land"
+    },
+    {
+     "role": "company",
+     "name": "NW Adjacent Land"
+    },
+    {
+     "role": "company",
+     "name": "Weber County Land"
+    }
+   ],
+   "sizes": [
+    "31 lots",
+    "3.7 acre",
+    "2 lots",
+    "11.19 acres",
+    "12,899 square feet"
+   ],
+   "companies": [
+    "Brock Loomis File Number",
+    "Hooper Irrigation Company",
+    "Existing Land",
+    "Agricultural Proposed Land",
+    "NW Adjacent Land",
+    "Weber County Land",
+    "Zoning Development"
+   ],
+   "snippets": [
+    "ned outstanding. Mr. Lleverino stated that County Engineering required confirmation from Hooper Irrigation Company that the connections had been completed and that Taylor West Weber Water District had provided its final will-serve letter.",
+    "roximate Address: 3900 W 1800 S Project Area: 11.19 Acres Zoning: Residential (R1-15) Existing Land Use: Agricultural Proposed Land Use: Residential Parcel ID: 15-857-0029, 15-895-0033 Township, Range, Section: T6N, R2W, Section 28",
+    "evelopment agreement shall be shown in the final engineered plans and bonded for prior to recording of the final plat. The bond for the landscaping has already been received, and a separate Improvements Guarantee Ag",
+    "will-serve letter, with final letters of approval for culinary and secondary water to be submitted with the final plat. Central Weber Sewer will provide wastewater services for this project. 3 Review Agencies: Thi",
+    "by all County reviewing agencies. All review agency requirements shall bee addressed prior to recording the final plat. Tax clearance: Current property taxes have been paid in full. Planning Division Recommendation",
+    "ed on the following conditions: 1. Escrow for all improvements shall be submitted prior to recording the final plat. This recommendation is based on the following findings: 1. The proposed subdivision conforms to"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "7919dc545148edd9",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning and Zoning",
+   "entity": "Wayne County",
+   "title": "Planning & Zoning",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129503.html",
+   "files": [],
+   "score": 4,
+   "terms": [
+    "dwelling",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [
+    "1 lot"
+   ],
+   "companies": [],
+   "snippets": [
+    "NUTES d: DECLARATION OF CONFLICTS OF INTEREST 1: VARIANCE REQUEST SETBACKS - REX GRIFFITHS 2: MINOR SUBDIVISION REVIEW 1 LOT DIXIE BLACKBURN APPROX 600 N SR 72 FREMONT UTAH 3: FINALIZE ZONE CHANGE W/ CUP & A",
+    "OR APPROVED WELL PERMIT & REVISION SINGLE RV SPOT TO CABIN SUITE 4: PACE & SUSAN ELLETT - MINOR & DEDICATED SUBDIVISION ORDINANCE QUESTIONS OTHER BUSINESS EXPIRING MEMBER TERMS DISCUSSION ITEMS NOTE If you canno"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "a1bf9a2a0a32cf12",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Riverton",
+   "title": "Riverton City Planning Commission Meeting",
+   "meetingDate": "2026-12-10",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129555.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529553.pdf"
+   ],
+   "score": 16,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "site plan",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Aaron Hurst 2.b"
+    },
+    {
+     "role": "applicant",
+     "name": "Randy Smith"
+    },
+    {
+     "role": "applicant",
+     "name": "Brandon Harris of Altus Development 2.d"
+    },
+    {
+     "role": "applicant",
+     "name": "Brandon Harris of Altus Development 2.e"
+    },
+    {
+     "role": "applicant",
+     "name": "Steve Marx 3"
+    },
+    {
+     "role": "applicant",
+     "name": "Aaron Hurst 1. 26-2056 MITR Woodcraft CUHO"
+    },
+    {
+     "role": "applicant",
+     "name": "Brandon Harris of Altus Development 3. 26-8026"
+    },
+    {
+     "role": "applicant",
+     "name": "Brandon Harris of Altus Development 4. 26-8027"
+    },
+    {
+     "role": "applicant",
+     "name": "Steve Marx 5. 26-5011 PCC Wall Sigh"
+    },
+    {
+     "role": "company",
+     "name": "Specific Development Overlay"
+    },
+    {
+     "role": "company",
+     "name": "Fieldstone Homes"
+    },
+    {
+     "role": "company",
+     "name": "Altus Development"
+    }
+   ],
+   "sizes": [
+    "4.24 acres",
+    "0.69 acres",
+    "2.03 acres"
+   ],
+   "companies": [
+    "Aaron Hurst 2.b",
+    "Randy Smith",
+    "Brandon Harris of Altus Development 2.d",
+    "Brandon Harris of Altus Development 2.e",
+    "Steve Marx 3",
+    "Aaron Hurst 1. 26-2056 MITR Woodcraft CUHO",
+    "Brandon Harris of Altus Development 3. 26-8026",
+    "Brandon Harris of Altus Development 4. 26-8027",
+    "Steve Marx 5. 26-5011 PCC Wall Sigh",
+    "Specific Development Overlay",
+    "Fieldstone Homes",
+    "Altus Development",
+    "Specific Development Overlay. The Specific Development"
+   ],
+   "snippets": [
+    "code related to lot width and private road configuration for this development. Applicant- Randy Smith with Fieldstone Homes. 2.c 'Rock Ridge Lot 6,' PLZ-26-8026, final site plans for Lot 6 of Rock Ridge Commercial Subdivision, comprising",
+    "cres located at 13506 and 13518 South Redwood Road from RR-22 and C-N to RM-6 Zone with a Specific Development Overlay. The Specific Development Overlay, as requested by the developer, would create specific modifications to the City's zonin",
+    "ot width and private road configuration for this development. Applicant- Randy Smith with Fieldstone Homes. 2.c 'Rock Ridge Lot 6,' PLZ-26-8026, final site plans for Lot 6 of Rock Ridge Commercial Subdivision, comprising approximately 0.",
+    "roximately 0.69-acres and located at 12661 South 3600 West. Applicant - Brandon Harris of Altus Development 2.d 'Rock Ridge Lot 7,' PLZ-26-8027, final site plan for Lot 7 of Rock Ridge Commercial Subdivision, comprising approximately 2.0",
+    "Smith with Fieldstone Homes. 2.c 'Rock Ridge Lot 6,' PLZ-26-8026, final site plans for Lot 6 of Rock Ridge Commercial Subdivision, comprising approximately 0.69-acres and located at 12661 South 3600 West. Applicant -",
+    "n Harris of Altus Development 2.d 'Rock Ridge Lot 7,' PLZ-26-8027, final site plan for Lot 7 of Rock Ridge Commercial Subdivision, comprising approximately 2.03-acres and located at 3547 West 12600 South. Applicant -",
+    "with SD PC Staff Report.pdf 2.c “Rock Ridge Lot 6,\" PLZ-26-8026, final site plans for Lot 6 of Rock Ridge Commercial Subdivision, comprising approximately 0.69-acres and located at 12661 South 3600 West. Applicant –",
+    "ock Ridge Lot 6 PC Report.pdf 2.d “Rock Ridge Lot 7,\" PLZ-26-8027, final site plan for Lot 7 of Rock Ridge Commercial Subdivision, comprising approximately 2.03-acres and located at 3547 West 12600 South. Applicant –"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "45c465c37e730827",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Copperton Council",
+   "entity": "Copperton",
+   "title": "Ordinance 2026-O-10",
+   "meetingDate": "2026-11-18",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129585.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529511.pdf"
+   ],
+   "score": 22,
+   "terms": [
+    "church",
+    "commercial",
+    "condominium",
+    "dwelling",
+    "hotel",
+    "lots",
+    "school",
+    "site plan",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Copperton"
+    },
+    {
+     "role": "company",
+     "name": "Chief Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Copperton",
+    "Chief Building"
+   ],
+   "snippets": [
+    "bsite Division of Archives and Records Service 5831 /pmn/sitemap/noticeemail/1129585.html Copperton Copperton Council Ordinance 2026-O-10 Ordinance 2026-O-10 Subscribe to Public Body General Information Government Type Municipality Entity C",
+    "Copperton, including the Director, the chief of the Police Department or designee, the Chief Building Official, or the Code Enforcement Official. 5. “Completion date” means the date by which the responsible person shall abate a nuisanc",
+    "torboats, manufactured homes, motor vehicles, motorcycles, off highway vehicles, farm trucks, farm tractors, commercial vehicles, campers, all terrain Type i and Type ii vehicles, reconstructed vehicles, sailboats, sp",
+    "co smoke that drifts into a residential unit that a person rents, lease or owns, from another residential or commercial unit and the smoke drifts in more than once in each of two or more consecutive seven- day periods",
+    "er, debris, plant trimmings or trash, visible from the street or an adjoining property; 17. accumulation of commercial goods or materials in areas not approved or zoned for such storage; 18. accumulation of used or d",
+    "to be landscaped by Town ordinance or by a site plan, subdivision, or condominium approval; 29. parking of commercial vehicles if prohibited by Town ordinance; 30. hazardous or dangerous conditions, including any wal"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "9c15dd4cb2feeb95",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Erda City Council",
+   "entity": "Erda",
+   "title": "Erda City Council Meeting",
+   "meetingDate": "2026-12-10",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129415.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529111.pdf",
+    "https://www.utah.gov/pmn/files/1529113.pdf",
+    "https://www.utah.gov/pmn/files/1529117.pdf",
+    "https://www.utah.gov/pmn/files/1529121.pdf"
+   ],
+   "score": 15,
+   "terms": [
+    "dwelling",
+    "lots",
+    "phase",
+    "pud",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Salt"
+    },
+    {
+     "role": "applicant",
+     "name": "4 Other Matters We"
+    },
+    {
+     "role": "company",
+     "name": "Rural Residential"
+    },
+    {
+     "role": "company",
+     "name": "AQUA Engineering"
+    },
+    {
+     "role": "company",
+     "name": "Ensign Engineering"
+    },
+    {
+     "role": "company",
+     "name": "Sanitary Sewer Service Development"
+    },
+    {
+     "role": "company",
+     "name": "Ward Engineering Group"
+    }
+   ],
+   "sizes": [
+    "5 acre",
+    "1 acre",
+    "5 acres",
+    "1.25 acre",
+    "43,560 sq. ft",
+    "1.25 acres"
+   ],
+   "companies": [
+    "Salt",
+    "4 Other Matters We",
+    "Rural Residential",
+    "AQUA Engineering",
+    "Ensign Engineering",
+    "Sanitary Sewer Service Development",
+    "Ward Engineering Group",
+    "Community Development"
+   ],
+   "snippets": [
+    "mber 26 Financial Report _Redacted (1).pdf Public Information Handout 2026/12/07 09:08 PM Salt rezone staff report 12-10-26.pdf Public Information Handout 2026/12/07 09:08 PM Ordinance 26-13 Rezone 704 EAST BATES CANYON ROAD (1).docx Publi",
+    "of Erda to Rezone Property Located at Approximately 704 East Bates Canyon Road from RR-5 (Rural Residential 5 Acre) to RR-1 (Rural Residential 1 Acre) Discussion of Amendments to Copper Cove DA (Derald Anderson) Council Representative Rep",
+    "1/25/2026 1696 CVE Technologies 10-4000 · CITY COU... 521.32 X 166,086.64 11/25/2026 1697 AQUA Engineering ... 10-4000 · CITY COU... 4,749.00 161,337.64 11/25/2026 1698 Ensign Engineering 10-4000 · CITY COU... 20,078.75 X 141,258.89 City of",
+    "/2026 1697 AQUA Engineering ... 10-4000 · CITY COU... 4,749.00 161,337.64 11/25/2026 1698 Ensign Engineering 10-4000 · CITY COU... 20,078.75 X 141,258.89 City of Erda 12/3/2026 9:36 PM Page 1 Register: 10-1111 · Zions Bank From 11/01/2026",
+    "ubject to and in strict conformance with the terms and conditions of a Culinary Water and Sanitary Sewer Service Development Agreement (\"Development Agreement\"), that must first be executed by and between Salt and the District. The District",
+    "Griffith, Trustee; Jacob Clegg, Trustee; Brett Palmer, District Manager; Brendan Thorpe, Ward Engineering Group; Joe White, Ironwood; Cami Thorpe, Minutes; Residents, Scott Cluff, Randy Salt. RANDY SALT - BATES CANYON ROAD PARCELS - REQUES",
+    "OVERNMENTAL REVENUE 133,925.82 567,730.00 -433,804.18 23.6% 10-3400 · CHARGES FOR SERVICES 10-3410 · Zoning & Subdivision Fees 0.00 15,000.00 -15,000.00 0.0% 10-3450 · Community Development Plan 0.00 125,000.00 -125,000.",
+    ", to ensure completion of the road. The cumulative square footage reduction in minimum lot size within the subdivision development shall be equal to the square footage of the dedicated portion of the collector class",
+    "Lake Bonneville locustrine (lake deposit and alluvial sediments. (b) Legal Description: Lot 2, Bob Salt Minor Subdivision, a subdivision of Tooele County, out of 5-43-2 & 5-43-4 for 2000 year 5.00 AC (c) Currently zoned",
+    "locustrine (lake deposit and alluvial sediments. (b) Legal Description: Lot 2, Bob Salt Minor Subdivision, a subdivision of Tooele County, out of 5-43-2 & 5-43-4 for 2000 year 5.00 AC (c) Currently zoned RR-5 (d) Access"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "1d3d028622e9e06a",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Development Review Committee (DRC)",
+   "entity": "Spanish Fork",
+   "title": "Spanish Fork City - Development Review Committee",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129461.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529217.pdf"
+   ],
+   "score": 18,
+   "terms": [
+    "final plat",
+    "industrial",
+    "lots",
+    "preliminary plat",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Spanish Fork Development"
+    },
+    {
+     "role": "company",
+     "name": "Entity Spanish Fork Public Body Development"
+    },
+    {
+     "role": "company",
+     "name": "Library Hall Development"
+    },
+    {
+     "role": "company",
+     "name": "Spanish Fork City Development"
+    },
+    {
+     "role": "company",
+     "name": "Other Development"
+    },
+    {
+     "role": "company",
+     "name": "File Name Category Date Added Development"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Spanish Fork Development",
+    "Entity Spanish Fork Public Body Development",
+    "Library Hall Development",
+    "Spanish Fork City Development",
+    "Other Development",
+    "File Name Category Date Added Development",
+    "Municipality Entity Spanish Fork Public Body Development",
+    "Community Development",
+    "Agenda Development",
+    "Attachments File Name Category Date Added Development"
+   ],
+   "snippets": [
+    "Website Division of Archives and Records Service 7 /pmn/sitemap/noticeemail/1129461.html Spanish Fork Development Review Committee (DRC) Spanish Fork City - Development Review Committee Spanish Fork City - Development Review Committee Subs",
+    "eview Committee Subscribe to Public Body General Information Government Type Municipality Entity Spanish Fork Public Body Development Review Committee (DRC) Notice Information Add Notice to Calendar Notice Title Spanish Fork City - Developm",
+    "the employment or the provision of services. The public is invited to participate in all Spanish Fork City Development Review Committee. Meetings located at the City Council Chambers at Library Hall, 80 South Main Street, Spanish Fork. If",
+    "al Plat for one industrial lot located at 1730 West SR-77. 3. Discussion Items 3.1 Other Development Related Items 4. ADJOURN Notice of Special Accommodations (ADA) NA Notice of Electronic or Telephone Participation NA Other Info",
+    "otice Last Edited On December 08, 2026 09:14 AM Download Attachments Download Attachments File Name Category Date Added Development Review Committee - Dec 09 2026 - Agenda.pdf Public Information Handout 2026/12/08 09:14 AM Subscribe Subscri",
+    "al involves the development of two industrial lots located at 2040 West 3800 North. 2.2 Swenson Industrial Final Plat This proposal involves approval of a Final Plat for one industrial lot located at 1730 West SR-77.",
+    "s located at 2040 West 3800 North. 2.2 Swenson Industrial Final Plat This proposal involves approval of a Final Plat for one industrial lot located at 1730 West SR-77. 3. Discussion Items 3.1 Other Development",
+    "t 2040 West 3800 North. report.drc.halesindustrialpreliminary.12-9-2026.pdf 2.2 Swenson Industrial Final Plat This proposal involves approval of a Final Plat for one industrial lot located at 1730 West SR-77",
+    "ialpreliminary.12-9-2026.pdf 2.2 Swenson Industrial Final Plat This proposal involves approval of a Final Plat for one industrial lot located at 1730 West SR-77. report.drc.swensonindustrialfinal.12-9-2026.pd"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "e98ea254f3477c9d",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Farr West",
+   "title": "Planning Commission Meeting",
+   "meetingDate": "2026-12-10",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129615.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529591.pdf"
+   ],
+   "score": 21,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "dwelling",
+    "lots",
+    "mixed-use",
+    "site plan",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Golden Land"
+    },
+    {
+     "role": "company",
+     "name": "Weber Fire District Training Building"
+    },
+    {
+     "role": "company",
+     "name": "Site Development"
+    },
+    {
+     "role": "company",
+     "name": "C. Additional Accessory Building"
+    }
+   ],
+   "sizes": [
+    "43,560 sq. ft",
+    "15,000 sq. ft",
+    "900 square feet",
+    "1,200 square feet",
+    "500 square feet",
+    "1 acre"
+   ],
+   "companies": [
+    "Golden Land",
+    "Weber Fire District Training Building",
+    "Site Development",
+    "C. Additional Accessory Building"
+   ],
+   "snippets": [
+    "he Park Plaza Court Mixed-Use Subdivision located at approximately 2575 West 4000 North - Golden Land Management f. Recommendation to the City Council approval or denial of the Park Plaza Court Commercial Site Plan located at approximately",
+    "at 2738 North 1900 West h. Recommendation to the City Council approval or denial of the Weber Fire District Training Building Site Plan located at 2023 West 1300 North i. Public Hearing as advertised to consider proposed amendments to th",
+    "3 West 1300 North i. Public Hearing as advertised to consider proposed amendments to the Site Development standards, as recommended by the City Building Official, incorporating revised language reviews and approved by the City Attorney j.",
+    "ght (exterior walls) 15 ft. on lots less than 1 acre 18 ft. on lots 1 acre and larger C. Additional Accessory Building Requirements: In no case may an accessory building or group of accessory buildings on the same lot cover more than t",
+    "th - Golden Land Management f. Recommendation to the City Council approval or denial of the Park Plaza Court Commercial Site Plan located at approximately 2575 West 4000 North - Golden Land Management g. Recommendation",
+    "– Golden Land Management f. Recommendation to the City Council approval or denial of the Park Plaza Court Commercial Site Plan located at approximately 2575 West 4000 North – Golden Land Management g. Recommendatio",
+    "Land Management f. Recommendation to the City Council approval or denial of the Park Plaza Court Commercial Site Plan located at approximately 2575 West 4000 North - Golden Land Management g. Recommendation to the Cit",
+    "Management g. Recommendation to the City Council approval or denial of the Woodsonia Midbox Retail building site plan located at 2738 North 1900 West h. Recommendation to the City Council approval or denial of the Web"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "250a6664e54546f1",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Plain City",
+   "title": "Planning Commission Meeting",
+   "meetingDate": "2026-12-10",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129521.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529355.pdf"
+   ],
+   "score": 13,
+   "terms": [
+    "commercial",
+    "lots",
+    "phase",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Persons"
+    },
+    {
+     "role": "company",
+     "name": "Plain City Land"
+    },
+    {
+     "role": "company",
+     "name": "Grow Development"
+    },
+    {
+     "role": "company",
+     "name": "Ophir Mountain Land"
+    },
+    {
+     "role": "company",
+     "name": "Plain City Business Park Development"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Persons",
+    "Plain City Land",
+    "Grow Development",
+    "Ophir Mountain Land",
+    "Plain City Business Park Development"
+   ],
+   "snippets": [
+    "auxiliary communicative aids and services for all those citizens in need of assistance. Persons requesting these accommodations for City-sponsored public meetings, services, programs, or events should call Diane Hirschi at 801-731-4908 gi",
+    "transportation, housing, parks, and public services. The proposed adoption of an updated Plain City Land Use Code (Title 10). The Land Use Code contains the City's zoning, subdivision, and development regulations, and replaces the current",
+    "Cove subdivision application approx. 2200 N near 4650 W RE-15/20 Senior Overlay lots 14 (Grow Development) Discussion: Storm Water Requirements for Winegar's Meadow approx. 2500 N 5100 W (Ophir Mountain Land David Pitcher & Kent Hogg",
+    "t) Discussion: Storm Water Requirements for Winegar's Meadow approx. 2500 N 5100 W (Ophir Mountain Land David Pitcher & Kent Hoggan) Motion: Set a public hearing on January 14, 2027 for the Plain City Business Park Development A",
+    "vid Pitcher & Kent Hoggan) Motion: Set a public hearing on January 14, 2027 for the Plain City Business Park Development Agreement approx. 3182 W 2600 N (Perry Commercial) Discussion/Motion: Final for Stillcreek Village Phase 4A",
+    "aring on January 14, 2027 for the Plain City Business Park Development Agreement approx. 3182 W 2600 N (Perry Commercial) Discussion/Motion: Final for Stillcreek Village Phase 4A approx. 3375 N 3420 W RE-15 PRUD (J",
+    "sed adoption of an updated Plain City Land Use Code (Title 10). The Land Use Code contains the City's zoning, subdivision, and development regulations, and replaces the current Title 10 in its entirety. Discussion",
+    "nt regulations, and replaces the current Title 10 in its entirety. Discussion/Motion: for Kelly's Cove subdivision application approx. 2200 N near 4650 W RE-15/20 Senior Overlay lots 14 (Grow Development) Di"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "ea6f1482a16360c5",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Cedar City Entity Website www.cedarcity.org",
+   "title": "NOTICE OF ORDINANCE",
+   "meetingDate": "2026-12-08",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129489.html",
+   "files": [],
+   "score": 5,
+   "terms": [
+    "mixed use"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Cedar City Corporation"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Cedar City Corporation"
+   ],
+   "snippets": [
+    "Main Street, Cedar City, Utah. Posted 12/08/26 Notice of Special Accommodations (ADA) Cedar City Corporation does not discriminate on the basis of race, color, national origin, sex, religion, age or disability in employment or the provi",
+    "e: 1. Ordinance No. 1118-26 amending Cedar City's zoning designation from Residential Agricultural (RA) to Mixed Use (MU) for a property located at approximately 2300 West Cross Hollow Road (Iron Horse). 2. Ordinance"
+   ],
+   "foundAt": "2026-12-08"
+  },
+  {
+   "id": "83a04f5da31ddced",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning and Zoning Commission",
+   "entity": "Delta",
+   "title": "Planning & Zoning Commission Meeting",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129391.html",
+   "files": [],
+   "score": 6,
+   "terms": [
+    "data center",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "t; P&Z Commission Rules & Procedures Action: Discussion/Consideration for Approval 5. Chair Tamara Stewart; Data Center Zone Overlay Action: Discussion/Consideration for Approval 6. Chair Tamara Stewart; Energy Zone",
+    "nutes 11/18/2026 BUSINESS - Any such business as may come before the Commission. 3. Rob Droubay; Notch Peak Subdivision Action: Discussion/Consideration for Approval 4. Chair Tamara Stewart; P&Z Commission Rules & Pr"
    ],
    "foundAt": "2026-12-08"
   },
