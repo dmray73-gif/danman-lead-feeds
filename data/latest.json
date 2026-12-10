@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:15:29.881961Z",
+ "updated": "2026-12-10T01:10:06.045523Z",
  "report": {
   "arcgis:provo-current-projects": {
    "items": 0,
@@ -26,12 +26,1591 @@
    "ok": true
   },
   "pmn": {
-   "items": 16,
+   "items": 26,
    "ok": true
   }
  },
- "newToday": 16,
+ "newToday": 26,
  "items": [
+  {
+   "id": "860160777a106cad",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Santa Clara",
+   "title": "Amended Notice of Public Meeting Agenda",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129687.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529769.pdf"
+   ],
+   "score": 29,
+   "terms": [
+    "clinic",
+    "commercial",
+    "final plat",
+    "lots",
+    "medical",
+    "mixed use",
+    "phase",
+    "plat amendment",
+    "school",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Santa Clara City Requested"
+    },
+    {
+     "role": "applicant",
+     "name": "Jim McNulty"
+    },
+    {
+     "role": "applicant",
+     "name": "Dan Cazier"
+    },
+    {
+     "role": "applicant",
+     "name": "Selena Nez"
+    },
+    {
+     "role": "applicant",
+     "name": "Brooke Ence and Lainee Frei. 5"
+    },
+    {
+     "role": "applicant",
+     "name": "Ryan VonCannon"
+    },
+    {
+     "role": "applicant",
+     "name": "Casey Stratton"
+    },
+    {
+     "role": "applicant",
+     "name": "Joelle Jacobsen"
+    },
+    {
+     "role": "applicant",
+     "name": "Gary Hall"
+    },
+    {
+     "role": "applicant",
+     "name": "counsel"
+    },
+    {
+     "role": "applicant",
+     "name": "Brooke Ence and Lainee Frei"
+    },
+    {
+     "role": "applicant",
+     "name": "Brandon Anderson"
+    }
+   ],
+   "sizes": [
+    "34,000 square feet",
+    "24,000 square feet",
+    "1.33 acres",
+    "14,817 square feet",
+    "10,000 square feet",
+    "1,566 square feet"
+   ],
+   "companies": [
+    "Santa Clara City Requested",
+    "Jim McNulty",
+    "Dan Cazier",
+    "Selena Nez",
+    "Brooke Ence and Lainee Frei. 5",
+    "Ryan VonCannon",
+    "Casey Stratton",
+    "Joelle Jacobsen",
+    "Gary Hall",
+    "counsel",
+    "Brooke Ence and Lainee Frei",
+    "Brandon Anderson",
+    "Community Development",
+    "SALES LLC",
+    "NOVELTY HOMES LLC",
+    "December Economic Development",
+    "I CROSS L CATTLE LLC"
+   ],
+   "snippets": [
+    "0 $74,243.01 CITY COUNCIL Meeting Date: December 9, 2026 Agenda Item: 4.C.1 Applicant: Santa Clara City Requested by: Jim McNulty Subject: Action to consider approval of City Code, Chapter 5.04.100, Revocation or Denial of Business Lic",
+    "0, Revocation or Denial of Business License and adopt Ordinance No. 2026-24. Presented by Jim McNulty, Planning Director. 2. Swearing-In two Fire Department Engineers. Presented by Dan Cazier, Fire Chief. 3. Action to consider appro",
+    "cNulty, Planning Director. 2. Swearing-In two Fire Department Engineers. Presented by Dan Cazier, Fire Chief. 3. Action to consider approval of the 2027 Santa Clara Meeting Schedule. Presented by Selena Nez, City Recorder. 4. Sw",
+    "3. Action to consider approval of the 2027 Santa Clara Meeting Schedule. Presented by Selena Nez, City Recorder. 4. Swiss Days Recap. Presented by Brooke Ence and Lainee Frei. 5. Discussion and action to consider Changes to Cott",
+    "ell, Building Official Gary Hall, Power Director Casey Stratton, Public Works Director Ryan VonCannon, Parks Director Jaron Studley, Police Chief Others Present: Rick Rosenberg 1. Call to Order Mayor Jarett Waite called the reg",
+    "McNulty, Planning Director Cody Mitchell, Building Official Gary Hall, Power Director Casey Stratton, Public Works Director Ryan VonCannon, Parks Director Jaron Studley, Police Chief Others Present: Rick Rosenberg 1. Call to Ord",
+    "lot of about 10,018 square feet. The applicant proposed to build a new craftsman-style bungalow with a small commercial use and requested rezoning from Historic District/R-1-10 to Historic District/Mixed Use. The Herit",
+    "e property was posted, with no responses received. Staff found the proposal consistent with the Neighborhood Commercial classification in the general plan and with Utah state code. The Planning Commission forwarded a",
+    "n, along with wide cracks on the main floor and an unused wood-burning fireplace, made the house unsafe. The commercial space is intended for her granddaughter, a newly licensed esthetician, who would otherwise face co",
+    "rcial space is intended for her granddaughter, a newly licensed esthetician, who would otherwise face costly commercial rent in St. George. Councilman Caplin recalled her remark at the Planning Commission that she hope"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "766eba375cf100ad",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Morgan County Commission",
+   "entity": "Morgan County",
+   "title": "Morgan County Commission Meeting 12.15.2026",
+   "meetingDate": "2026-12-15",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130007.html",
+   "files": [],
+   "score": 6,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Flagship Homes"
+    },
+    {
+     "role": "company",
+     "name": "Ranch Residential"
+    }
+   ],
+   "sizes": [
+    "156.17 acres"
+   ],
+   "companies": [
+    "Flagship Homes",
+    "Ranch Residential"
+   ],
+   "snippets": [
+    "y Attorney - Discussion/PUBLIC HEARING/Decision on Application #26.019 Eagle Vista Villas/Flagship Homes FLUMA & Rezone and Development Agreement, 4428 W Old Hwy Road (tabled from 12.1.2026 County Commission Meeting) Note: this item will n",
+    "ig Hollow Canyon). Request change future land use from Natural Resources & Recreation to Ranch Residential 5 and to change the zoning from MU-160 to RR-5 of approximately 156.17 acres of land near 1968 Orchard Way, Morgan, Utah (G)",
+    "m Airport Advisory Board for a text amendment concerning permitted and limitations for aviator lodging in the commercial area of the airport. 6:00 PUBLIC HEARINGS - NOT BEFORE 6:00 P.M. Each public hearing will be"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "ad82d682f35cf95c",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Box Elder County",
+   "title": "Public Hearing Notice",
+   "meetingDate": "2026-12-17",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129879.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530155.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Rural Residential"
+    },
+    {
+     "role": "company",
+     "name": "Box Elder County Community Development"
+    }
+   ],
+   "sizes": [
+    "28.06 acres",
+    "20 acres",
+    "2 acres"
+   ],
+   "companies": [
+    "Rural Residential",
+    "Box Elder County Community Development",
+    "Community Development"
+   ],
+   "snippets": [
+    "ange of approximately 28.06 acres from the A-20 (Agriculture 20 acres) zone and the RR-2 (Rural Residential 2 acres) zone to the C-N (Neighborhood Commercial) zone located in the Collinston area of unincorporated Box Elder County. Any in",
+    "n to attend. Copies of these petitions may be reviewed prior to the public hearing in the Box Elder County Community Development office, Room 34 in the Box Elder County Historic Courthouse. Any questions should be directed to Scott Lyons, C",
+    "m the A-20 (Agriculture 20 acres) zone and the RR-2 (Rural Residential 2 acres) zone to the C-N (Neighborhood Commercial) zone located in the Collinston area of unincorporated Box Elder County. Any interested parties",
+    "res) zone and the RR-2 (Rural Residential 2 acres) zone to the C- N (Neighborhood Commercial) zone located in the Collinston area of unincorporated Box Elder County. An"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "ddf543a6b068bb0d",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Castle Dale",
+   "title": "CITY COUNCIL MEETING",
+   "meetingDate": "2026-12-10",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130023.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530527.pdf",
+    "https://www.utah.gov/pmn/files/1530529.pdf",
+    "https://www.utah.gov/pmn/files/1530531.pdf",
+    "https://www.utah.gov/pmn/files/1530533.pdf"
+   ],
+   "score": 13,
+   "terms": [
+    "church",
+    "hotel",
+    "industrial",
+    "medical",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "DENY Land"
+    },
+    {
+     "role": "company",
+     "name": "Ignacio Arrien Land"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "DENY Land",
+    "Ignacio Arrien Land"
+   ],
+   "snippets": [
+    "BLPY 131796 10/19/2026 11/13/2026 73.56 LED TAPE LT MLT 18'; ETC 1050-610 - CHRISTMAS LIGHTING LITTLE AMERICA HOTEL XXX9 11052026 11/05/2026 11/13/2026 263.35 HOTEL RESERVATION 1041-200 - LEGISLATIVE EXPENSE LITTLE AMERI",
+    "LT MLT 18'; ETC 1050-610 - CHRISTMAS LIGHTING LITTLE AMERICA HOTEL XXX9 11052026 11/05/2026 11/13/2026 263.35 HOTEL RESERVATION 1041-200 - LEGISLATIVE EXPENSE LITTLE AMERICA HOTEL XXX9 11052026A 11/05/2026 11/13/2026 54.",
+    "EL XXX9 11052026 11/05/2026 11/13/2026 263.35 HOTEL RESERVATION 1041-200 - LEGISLATIVE EXPENSE LITTLE AMERICA HOTEL XXX9 11052026A 11/05/2026 11/13/2026 54.00 HOTEL PARKING 1041-200 - LEGISLATIVE EXPENSE PATH POINT MERCH",
+    "EL RESERVATION 1041-200 - LEGISLATIVE EXPENSE LITTLE AMERICA HOTEL XXX9 11052026A 11/05/2026 11/13/2026 54.00 HOTEL PARKING 1041-200 - LEGISLATIVE EXPENSE PATH POINT MERCHANT SERVICE EFT 11132026GS 11/13/2026 11/13/2026"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "f5344327c9a9d110",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Virgin Town Council",
+   "entity": "Virgin",
+   "title": "meeting and agenda",
+   "meetingDate": "2026-12-15",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129673.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529735.pdf",
+    "https://www.utah.gov/pmn/files/1529737.pdf",
+    "https://www.utah.gov/pmn/files/1529739.pdf",
+    "https://www.utah.gov/pmn/files/1529741.pdf"
+   ],
+   "score": 3,
+   "terms": [
+    "multi-family"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "rgin, Utah, Establishing the 2027 Regular Meeting Schedule for the Virgin Town Council. Discussion Items: 1. Multi-Family Zoning Ordinance Close Public Meeting and Open Closed Meeting (If Needed) Adjourn Meeting Motion",
+    "Edited On December 08, 2026 04:47 PM Download Attachments Download Attachments File Name Category Date Added Multi-Family Zoning Ordinance.pdf Public Information Handout 2026/12/08 04:44 PM PTIF.pdf Public Information H"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "e036a82404f15ca0",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning and Zoning Commission",
+   "entity": "San Juan County",
+   "title": "Planning Commission Meeting",
+   "meetingDate": "2026-12-10",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129903.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530211.pdf"
+   ],
+   "score": 14,
+   "terms": [
+    "commercial",
+    "lots",
+    "phase",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "2026"
+    },
+    {
+     "role": "company",
+     "name": "BUILDING PERMITS Building"
+    },
+    {
+     "role": "company",
+     "name": "San Juan County Land"
+    },
+    {
+     "role": "company",
+     "name": "Permit Date Residential"
+    },
+    {
+     "role": "company",
+     "name": "Commercial Building Address Building"
+    },
+    {
+     "role": "company",
+     "name": "Permit Date Building"
+    }
+   ],
+   "sizes": [
+    "10 acres"
+   ],
+   "companies": [
+    "2026",
+    "BUILDING PERMITS Building",
+    "San Juan County Land",
+    "Permit Date Residential",
+    "Commercial Building Address Building",
+    "Permit Date Building"
+   ],
+   "snippets": [
+    "pe(s) Notice, Meeting, Hearing Event Start Date & Time December 10, 2026 06:00 PM Event End Date & Time December 10, 2026 07:30 PM Event Deadline Date & Time 12/10/26 07:30 PM Description/Agenda Google Meet - Joining I",
+    "mit Report 11/01/2026 - 11/30/2026 12/03/2026 Showing 1 to 4 of 4 entries Permit # Permit Date Residential or Commercial Building Address Building CityStateZip Description Main Status 26173 11/10/2026 760 S Eastland Rd M",
+    "Dave and Laura Closser, two San Juan Estates residents, expressed concerns regarding continued subdivision activity and short-term rentals in their neighborhood. Residents raised concerns",
+    "properties. They requested that the Planning Commission deny Brandon Daly's proposed subdivision amendment and that the County enforce its 2024 restrictions on new short-t",
+    "orrections. Second: T.C. Garcia Result: Motion passed unanimously. LEGISLATIVE Connor Simmons – Subdivision Amendment, Spanish Valley The Commission reconsidered Connor Simmons' subdivision amend"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "dce7f793fd94b746",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Fairfield Planning Commission",
+   "entity": "Fairfield",
+   "title": "Regular Session",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129623.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529627.pdf",
+    "https://www.utah.gov/pmn/files/1529631.pdf"
+   ],
+   "score": 36,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "data center",
+    "dwelling",
+    "final plat",
+    "industrial",
+    "lots",
+    "mixed-use",
+    "preliminary plat",
+    "school",
+    "site plan",
+    "subdivision",
+    "units",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Land Development"
+    },
+    {
+     "role": "company",
+     "name": "AGRICULTURAL AREA"
+    },
+    {
+     "role": "company",
+     "name": "APPROVED PLANS"
+    },
+    {
+     "role": "company",
+     "name": "Sunrise Engineering"
+    },
+    {
+     "role": "company",
+     "name": "International Building"
+    },
+    {
+     "role": "company",
+     "name": "Uniform Building"
+    },
+    {
+     "role": "company",
+     "name": "ENTRY POWERS"
+    },
+    {
+     "role": "company",
+     "name": "CONSTRUCTION MITIGATION"
+    },
+    {
+     "role": "company",
+     "name": "International Residential"
+    },
+    {
+     "role": "company",
+     "name": "Airport Land"
+    },
+    {
+     "role": "company",
+     "name": "Administration"
+    }
+   ],
+   "sizes": [
+    "154.138 lot",
+    "5,000 square feet",
+    "10,000 square feet"
+   ],
+   "companies": [
+    "Land Development",
+    "AGRICULTURAL AREA",
+    "APPROVED PLANS",
+    "Sunrise Engineering",
+    "International Building",
+    "Uniform Building",
+    "ENTRY POWERS",
+    "CONSTRUCTION MITIGATION",
+    "International Residential",
+    "Airport Land",
+    "Administration",
+    "APPROVED PLANS. Building",
+    "ENTRY POWERS. The Building",
+    "CONSTRUCTION MITIGATION. The Building",
+    "Town Building",
+    "Administration. The Town Building",
+    "Establishment. A Development"
+   ],
+   "snippets": [
+    "el Weber Tyler Thomas RL Panek Richard Cameron City of Taylorsville, UT – Land Development Code Installment 2 – Zoning Districts & Uses i TABLE OF CONTENTS Chapter 11: General Provisions ................................",
+    "tions shall apply unless the context clearly indicates or requires a different meaning. AGRICULTURAL AREA. Land actively used or zoned for the cultivation of crops, raising of livestock, orchards, pastures or other agricultural productio",
+    "nt who submits an application for a permit, certificate or approval under this chapter. APPROVED PLANS. Building or site plans reviewed and accepted by the Building Department or Planning Commission for compliance with applicable codes a",
+    "4, passed 5-21-2025) § 151.004 DESIGNATION OF OFFICIALS. (A) The town hereby designates Sunrise Engineering (or its designee) as the Building Official for the town, authorized to administer, interpret and enforce the adopted construction",
+    "n and as amended from time to time by the state, including, but not limited to: (A) The International Building Code (IBC); (B) The International Residential Code (IRC); (C) The International Plumbing Code (IPC); Title 15: Land Usage",
+    "olution is adopted as to building permit fees, the building permit fees set forth in the Uniform Building Code shall remain applicable. The administrative and enforcement provisions of the Uniform Building Code relating to building permit",
+    "NE. ........................................................................................... 85 § 154.108 COMMERCIAL OVERLAY ZONE. .....................................................................................",
+    "S CENTERS. ................................................................................... 181 § 154.160 COMMERCIAL GREENHOUSES AND HYDROPONIC GREENHOUSES. .............................. 181 § 154.161 WELDING, FABR",
+    "..................................................................... 182 § 154.165 WAREHOUSE STORAGE UNITS (COMMERCIAL). ............................................................... 182 § 154.166 INDOOR SHOOTING RA",
+    "ed by the residents of the town; (2) To promote farming, ranching, tourism and the development of compatible commercial and home occupations; (3) To preserve the natural beauty, open space, dark skies, clean air and w"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "c1aae703fd14413d",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Town Council",
+   "entity": "Dutch John",
+   "title": "Dutch John Town Council",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129693.html",
+   "files": [],
+   "score": 8,
+   "terms": [
+    "clinic"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Clinic Building"
+    },
+    {
+     "role": "company",
+     "name": "JOMAC Development"
+    },
+    {
+     "role": "company",
+     "name": "Sunrise Engineering"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Clinic Building",
+    "JOMAC Development",
+    "Sunrise Engineering"
+   ],
+   "snippets": [
+    "usiness a. Union Wireless Franchise Agreement - Discussion and Possible Action b. Clinic Building Contract Amendment - Discussion and Possible Action c. Cattle Grazing - Discussion and Possible Action d. DJ57 Request for Dis",
+    "Cetrulo b. 2027 Town Council Meeting Schedule - Discussion and Possible Action c. JOMAC Development Agreement - Discussion and Possible Action d. Sunrise Engineering Contract for Health Clinic - Discussion and Possible Action",
+    "ossible Action c. JOMAC Development Agreement - Discussion and Possible Action d. Sunrise Engineering Contract for Health Clinic - Discussion and Possible Action e. Ambulance Bids - Discussion and Possible Action 8. Closed Se",
+    "ecorded. 6. Old Business a. Union Wireless Franchise Agreement - Discussion and Possible Action b. Clinic Building Contract Amendment - Discussion and Possible Action c. Cattle Grazing - Discussion and Pos",
+    ". JOMAC Development Agreement - Discussion and Possible Action d. Sunrise Engineering Contract for Health Clinic - Discussion and Possible Action e. Ambulance Bids - Discussion and Possible Action 8. Closed Se"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "542e53e61a4cb423",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Millcreek",
+   "title": "Planning Commission Regular Meeting",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129993.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530393.pdf"
+   ],
+   "score": 42,
+   "terms": [
+    "apartment",
+    "assisted living",
+    "commercial",
+    "conditional use",
+    "condominium",
+    "industrial",
+    "master plan",
+    "medical",
+    "mixed use",
+    "mixed-use",
+    "office building",
+    "senior living",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Adam Watts Planner"
+    },
+    {
+     "role": "applicant",
+     "name": "Adam Watts Re"
+    },
+    {
+     "role": "applicant",
+     "name": "Salt Lake County Planner"
+    },
+    {
+     "role": "applicant",
+     "name": "Larry & Paige Stepp Planner"
+    },
+    {
+     "role": "applicant",
+     "name": "Chris Bick Planner"
+    },
+    {
+     "role": "applicant",
+     "name": "Preston Reading Planner"
+    },
+    {
+     "role": "company",
+     "name": "Single-Household Residential"
+    },
+    {
+     "role": "company",
+     "name": "Millcreek Engineering"
+    },
+    {
+     "role": "company",
+     "name": "Millcreek Building"
+    }
+   ],
+   "sizes": [
+    "6 lot",
+    "21,000 square feet",
+    "6 units",
+    "43,554 sq. ft",
+    "1.00 acres",
+    "156 sq ft"
+   ],
+   "companies": [
+    "Adam Watts Planner",
+    "Adam Watts Re",
+    "Salt Lake County Planner",
+    "Larry & Paige Stepp Planner",
+    "Chris Bick Planner",
+    "Preston Reading Planner",
+    "Single-Household Residential",
+    "Millcreek Engineering",
+    "Millcreek Building"
+   ],
+   "snippets": [
+    "on of SD-26-016, Request for 6-Lot Subdivision Location: 3719 S Highland Drive Applicant: Adam Watts Planner: Zack Wendel 2. Commission Business 2.1 Approval of November 18, 2026 Regular Meeting Minutes 2.2 Housing Subcommittee Report",
+    "of GP-26-002, Request for Adoption of the Central Jordan River Reconnect Plan Applicant: Salt Lake County Planner: Sean Murray Sean Murray presented application GP-26-002, a proposed amendment to the General Plan submitted by Salt Lake C",
+    "ional Use Permit to Construct an Employee Parking Lot Location: 3946 S 1100 E Applicant: Chris Bick Planner: Sean Murray Sean Murray presented conditional use permit CU-26-009 for a proposed parking lot located at approximately 3946 Sou",
+    "miting Facility Residents to 62 Years of Age or Older Location: 777 E 3900 S Applicant: Preston Reading Planner: Zack Wendel Zack Wendel presented rezone application ZM-25-006 for the residential facility located at 777 East 3900 South.",
+    ", and other commercial opportunities. 3. The subject property was rezoned in 2023 from Single-Household Residential to Commercial. 4. The property contains an office building with approximately 21,000 square feet spread over three leve",
+    "WITH STAMPS HAVE BEEN REVIEWED These plans have been reviewed for code compliance by the Millcreek Engineering Department. Reviewed by: rbagshaw on 03/20/2024 Permit Number: 240278 Plans THIS REVIEW SHALL NOT RELIEVE THE CONTRACTOR AND/OR",
+    "n assisted living facility and had experienced no significant issues until its conversion to a senior living apartment complex. Cook expressed concern that the change in use occurred without the necessary approvals or",
+    "essed concern that removing the restriction could ultimately allow the facility to operate as a conventional apartment complex without age limitations. Cook also highlighted ongoing parking issues, including vehicles o",
+    "026 Applicant: Adam Watts Re: Major Subdivision Property Address: 3179 S Highland Dr Zone: Commercial Zone (C) & City Center Overlay Zone (CCOZ) Prepared By: Zack Wendel Scope of Decision: Admini",
+    "are proposed as part of this application. FINDINGS: 1. The subject property is located in Millcreek’s Commercial Zone The purpose of the Commercial (C) Zone is to provide areas for larger-scale community commerc"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "f6279ca4bfbee3d7",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Town Council",
+   "entity": "Apple Valley",
+   "title": "Town Council Hearing and Meeting",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129891.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530187.pdf",
+    "https://www.utah.gov/pmn/files/1530189.pdf"
+   ],
+   "score": 31,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "dwelling",
+    "final plat",
+    "industrial",
+    "lots",
+    "multi-family",
+    "plat amendment",
+    "preliminary plat",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "mail"
+    },
+    {
+     "role": "applicant",
+     "name": "applicants"
+    },
+    {
+     "role": "company",
+     "name": "Professional Fees Engineering"
+    },
+    {
+     "role": "company",
+     "name": "Actual Cost Development"
+    },
+    {
+     "role": "company",
+     "name": "Tiny Homes"
+    },
+    {
+     "role": "company",
+     "name": "Storm Drainage Residential"
+    },
+    {
+     "role": "company",
+     "name": "Admin Fees Actual Cost Master Development"
+    },
+    {
+     "role": "company",
+     "name": "Master Development"
+    },
+    {
+     "role": "company",
+     "name": "Other Projects Construction"
+    },
+    {
+     "role": "company",
+     "name": "Building Permit Fee Plan Review Residential"
+    },
+    {
+     "role": "company",
+     "name": "Currently Adopted Uniform Building"
+    },
+    {
+     "role": "company",
+     "name": "Current ICC Building"
+    }
+   ],
+   "sizes": [
+    "1.0 acre",
+    "1 unit",
+    "5 units",
+    "10 units",
+    "20 units",
+    "50 units"
+   ],
+   "companies": [
+    "mail",
+    "applicants",
+    "Professional Fees Engineering",
+    "Actual Cost Development",
+    "Tiny Homes",
+    "Storm Drainage Residential",
+    "Admin Fees Actual Cost Master Development",
+    "Master Development",
+    "Other Projects Construction",
+    "Building Permit Fee Plan Review Residential",
+    "Currently Adopted Uniform Building",
+    "Current ICC Building",
+    "Public Works Improvement Construction"
+   ],
+   "snippets": [
+    "ov Public Notice Website Division of Archives and Records Service 206 /pmn/sitemap/noticeemail/1129891.html Apple Valley Town Council Town Council Hearing and Meeting Town Council Hearing and Meeting Subscribe to Public Body General Informa",
+    "inistrative processing of third-party professional service charges incurred on behalf of applicants, developers, or property owners in connection with development, land use applications, building permits, and related reviews, including en",
+    "nspection Fee: $150.00 Total: $600.00 Commercial: $250.00 Cabins, Tiny Homes, RV Park, Lodges, Etc.: 1 unit $300.00 2-5 units $500.00 6-10 units $800.00 11-20 units $1,200.00 21-50 units $",
+    "dditions to an existing development) Engineering/Legal/Admin Fees Actual Cost Master Development Agreements (MDAs), water agreements, reimbursement agreements, utility agreements, road agreements, development agreements, or oth",
+    "licable grading and grubbing permit fee TOTAL VALUATION Valuation = Square Feet x Current ICC Building Valuation FEE $1 to $500 $23.50 $501 to $2,000 $23.50 for the first $500 plus $3.05 for each additional $100 or fracti",
+    "nse: $300.00 Fire Inspection Fee: $150.00 Code Inspection Fee: $150.00 Total: $600.00 Commercial: $250.00 Cabins, Tiny Homes, RV Park, Lodges, Etc.: 1 unit $300.00 2-5 units $500",
+    "$800.00 11-20 units $1,200.00 21-50 units $1,500.00 50+ units $2,000.00 Additional Use, Commercial: $50.00 each use Home-Based: Non-Impact $0.00 Impact $150.00 Local Li",
+    "Local Licensed Non-Profit Organizations: $0.00 Single Event License: $200.00 Dog Kennel License: Non-Commercial: $50.00 Fire Inspection Fee $150.00 Code Inspection Fee $150.00 Business License Late fe",
+    "Solid Waste Monthly Fee $16.16 (As of July 1, 2026) Storm Drainage Residential $10/month Commercial $35/month Signs Free Standing Sign $100.00 Monument $100.00 Temporary Sign"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "367aef9a06ba085c",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Hurricane",
+   "title": "Hurricane City Planning Commission Meeting",
+   "meetingDate": "2026-12-10",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129999.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530403.pdf"
+   ],
+   "score": 27,
+   "terms": [
+    "commercial",
+    "hotel",
+    "industrial",
+    "mixed use",
+    "phase",
+    "preliminary plat",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "builder",
+     "name": "Josh Lyon"
+    },
+    {
+     "role": "company",
+     "name": "Rlington Parkway"
+    },
+    {
+     "role": "company",
+     "name": "Applicant"
+    },
+    {
+     "role": "company",
+     "name": "Knight West Builders"
+    }
+   ],
+   "sizes": [
+    "30 acres",
+    "10,000 square feet",
+    "83 townhomes",
+    "28 lot"
+   ],
+   "companies": [
+    "Josh Lyon",
+    "Rlington Parkway",
+    "Applicant",
+    "Knight West Builders",
+    "Rlington Parkway. Wasatch Commercial Builders",
+    "Applicant. Focus Engineering"
+   ],
+   "snippets": [
+    "mmunity, located south of 840 S and east of Rlington Parkway. Wasatch Commercial Builders-Josh Lyon, Applicant. Focus Engineering-Matthew Christensen, Agent. 2. PSP24-36: Discussion and consideration of a possible approval of a prelimina",
+    "units, and 83 townhomes as a nightly rental community, located south of 840 S and east of Rlington Parkway. Wasatch Commercial Builders-Josh Lyon, Applicant. Focus Engineering-Matthew Christensen, Agent. 2. PSP24-36: Discussion and consi",
+    "cated south of 840 S and east of Rlington Parkway. Wasatch Commercial Builders-Josh Lyon, Applicant. Focus Engineering-Matthew Christensen, Agent. 2. PSP24-36: Discussion and consideration of a possible approval of a preliminary site pla",
+    "an for Quail Creek Commercial, an industrial development located at 578 N Old Highway 91. Knight West Builders, Applicant. Kim Young, Agent. 6. Approval of 2027 Meeting Schedule. Adjournment REASONABLE ACCOMMODATION: Hurricane Ci",
+    "and 83 townhomes as a nightly rental community, located south of 840 S and east of Rlington Parkway. Wasatch Commercial Builders-Josh Lyon, Applicant. Focus Engineering-Matthew Christensen, Agent. 2. PSP24-36: Discus",
+    "ent. 5. FSP26-29: Discussion and consideration of a possible approval of a final site plan for Quail Creek Commercial, an industrial development located at 578 N Old Highway 91. Knight West Builders, Applicant. Kim Yo",
+    "2. PSP24-36: Discussion and consideration of a possible approval of a preliminary site plan for BASH Boutqiue Hotel, a mixed use development consisting of a hotel, 34 residential units, and office/retail space located we",
+    "possible approval of a preliminary site plan for BASH Boutqiue Hotel, a mixed use development consisting of a hotel, 34 residential units, and office/retail space located west of Marla at Elim Valley. Western Mortgage an"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "5156f9ad19fe99b1",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "South Weber",
+   "title": "South Weber Council Meeting",
+   "meetingDate": "2026-12-15",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129775.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530035.pdf"
+   ],
+   "score": 29,
+   "terms": [
+    "commercial",
+    "data center",
+    "dwelling",
+    "industrial",
+    "medical",
+    "mixed-use",
+    "office building",
+    "phase",
+    "school",
+    "subdivision",
+    "units",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "engineer",
+     "name": "Brandon Jones CO MMUNITY DEV MGR"
+    },
+    {
+     "role": "company",
+     "name": "Riverside RV Park Development"
+    },
+    {
+     "role": "company",
+     "name": "Davis Economic Development"
+    },
+    {
+     "role": "company",
+     "name": "AIRGAS USA LLC"
+    },
+    {
+     "role": "company",
+     "name": "Beazley Security LLC"
+    },
+    {
+     "role": "company",
+     "name": "Bound Tree Medical LLC"
+    },
+    {
+     "role": "company",
+     "name": "Century Equipment Company"
+    },
+    {
+     "role": "company",
+     "name": "Cintas Corporation"
+    },
+    {
+     "role": "company",
+     "name": "Colonial Flag Specialty Co Inc"
+    },
+    {
+     "role": "company",
+     "name": "Commerical Tire Inc"
+    },
+    {
+     "role": "company",
+     "name": "Crazy Color Inc"
+    },
+    {
+     "role": "company",
+     "name": "Custom Lighting Services LLC"
+    }
+   ],
+   "sizes": [
+    "25 acres",
+    "1500 square feet",
+    "28 acres",
+    "43,450 square feet",
+    "3.915 acres",
+    "0.45 acres"
+   ],
+   "companies": [
+    "Brandon Jones CO MMUNITY DEV MGR",
+    "Riverside RV Park Development",
+    "Davis Economic Development",
+    "AIRGAS USA LLC",
+    "Beazley Security LLC",
+    "Bound Tree Medical LLC",
+    "Century Equipment Company",
+    "Cintas Corporation",
+    "Colonial Flag Specialty Co Inc",
+    "Commerical Tire Inc",
+    "Crazy Color Inc",
+    "Custom Lighting Services LLC",
+    "Economic Development",
+    "Farr Built Homes",
+    "Freedom Mailing Services Inc",
+    "General Engineering",
+    "Site Construction",
+    "General Building",
+    "Kap Legacy Development",
+    "Kirk Mobile Repair Inc",
+    "Nilson Homes",
+    "P3 Cost Analysts Franchise LLC",
+    "Fire Monitoring PW Building",
+    "Rosenbauer SD LLC",
+    "SavATree LLC",
+    "Stake Center Locating Inc",
+    "SUMMER GRACE LLC"
+   ],
+   "snippets": [
+    "square feet and a minimum livable floor area of 400 square feet. 9. Resolution 26-36: Riverside RV Park Development Agreement Third Amendment Councilman Davis asked if Council had any concerns or received any reports since the tempor",
+    "at approximately 1900 E South Weber Drive (S Curve). Northern Utah Economic Alliance and Davis Economic Development offered to bring forward prospective buyers with direction from the Council. Also, Hill Air Force Base east gate is in th",
+    "Date Check # Payee Inv. Date Description GL Account G/L Amt Merchant Name 11/30/26 50768 AIRGAS USA LLC 10/31/26 Oxygen Cylinder Rental (11) Oct '26 1057450 69.30 AIRGAS USA LLC 11/30/26 50768 AIRGAS USA LLC 10/31/26 Oxygen Cylinder Rental",
+    "6 1058326 4,545.00 Beacon Code Consultants Total 50689: 4,545.00 11/06/26 50690 Beazley Security LLC 09/23/26 IT Project 1043308 10,000.00 Beazley Security LLC M = Manual Check, V = Void Check 7b Nov Checks 10 of 43 10 of 43 SOUTH",
+    "- Oct '26 5140250 186.25 BLUE STAKES OF UTAH Total 50712: 186.25 11/06/26 50691 Bound Tree Medical LLC 10/13/26 Stat Pads 1057450 127.98 Bound Tree Medical LLC Total 50691: 127.98 11/30/26 50770 Bound Tree Medical LLC 10",
+    "Propane Gas 5140490 77.90 C-A-L Ranch Stores Total 50713: 77.90 11/12/26 50714 Century Equipment Company 10/22/26 Antifreeze 1060250 60.63 Century Equipment Company Total 50714: 60.63 11/30/26 50771 Century Equipment Co",
+    "torm drain are in place on the bench. Sewer need would depend on the intensity of development. He noted many commercial developments have a lower demand for water. Storm drain detention at top of hill would need to co",
+    "c development. The City has experienced significant residential growth over the past several years; however, commercial development has not kept pace with population growth. As a result, the City continues to rely hea",
+    "s to rely heavily on residential property taxes while missing opportunities to generate sales tax and other commercial revenues. There have been several discussions suggesting the City focus on creating a stronger bal",
+    "ve been several discussions suggesting the City focus on creating a stronger balance between residential and commercial development, increasing the City's revenue base, providing services closer to residents, and creat"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "a40465036a9f10b8",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Uintah",
+   "title": "City Council Agenda 12/15/2026",
+   "meetingDate": "2026-12-15",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130047.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530613.pdf",
+    "https://www.utah.gov/pmn/files/1530615.pdf"
+   ],
+   "score": 16,
+   "terms": [
+    "conditional use",
+    "dwelling",
+    "industrial",
+    "lots",
+    "plat amendment",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "counsel at their own expense"
+    },
+    {
+     "role": "company",
+     "name": "Aaron Stuart Building"
+    },
+    {
+     "role": "company",
+     "name": "Les Olson Company"
+    },
+    {
+     "role": "company",
+     "name": "Mountailand Supply Company"
+    },
+    {
+     "role": "company",
+     "name": "Chemtech-Ford LLC"
+    },
+    {
+     "role": "company",
+     "name": "B. Land"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "counsel at their own expense",
+    "Aaron Stuart Building",
+    "Les Olson Company",
+    "Mountailand Supply Company",
+    "Chemtech-Ford LLC",
+    "B. Land"
+   ],
+   "snippets": [
+    "-250 1942 Legacy Pest Control 14288 Pest Control 11/24/2026 178.00 178.00 11/30/2026 1594 Les Olson Company SC310681 PRINTER REPAIR 10/28/2026 123.75 123.75 11/02/2026 Total 10-43-250: 301.75 301.75 10-43-270 390 Enbridge Gas 3650",
+    "ard Center OCT2026 home depot paint for bluestakes 11/01/2026 29.94 29.94 11/16/2026 2173 Mountailand Supply Company S108346339.0 SPRINKLER FLAG 11/19/2026 31.59 31.59 11/30/2026 Total 51-40-250: 61.53 61.53 51-40-270 390 Enbridge",
+    "1,112.00 1,112.00 11/30/2026 Total 51-40-310: 1,514.75 1,514.75 51-40-630 1802 Chemtech-Ford LLC 26J2013 4 oil and grease stormwater test 10/30/2026 252.00 252.00 11/09/2026 200 Weber Basin Water 0085783 Water Samples 11/11/2026",
+    "n None 6. New Business — Discussion, consideration, and possible action A. Uintah Springs Business Park Subdivision Plat Amendment Presenter: Council Member Patterson • Council Member Patterson explained that t",
+    "to be developed. • Motion was made by Council Member Patterson to approve the Uintah Springs Business Park Subdivision Plat Amendment. • Motion was seconded by Council Member Combe. • Council Member Combe, aye; Coun"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "0e713170a28a0837",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Enoch",
+   "title": "Enoch City Notice of Public Hearing",
+   "meetingDate": "2027-01-13",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129923.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530241.pdf"
+   ],
+   "score": 11,
+   "terms": [
+    "phase",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Velocity Development"
+    },
+    {
+     "role": "company",
+     "name": "Pinnacle Cluster Development"
+    },
+    {
+     "role": "company",
+     "name": "Way Signatures Enoch City Velocity Development"
+    },
+    {
+     "role": "company",
+     "name": "LLC Pinnacle Cluster Development"
+    }
+   ],
+   "sizes": [
+    "3 lot"
+   ],
+   "companies": [
+    "Velocity Development",
+    "Pinnacle Cluster Development",
+    "Way Signatures Enoch City Velocity Development",
+    "LLC Pinnacle Cluster Development",
+    "Pinnacle Way Signatures Enoch City Velocity Development"
+   ],
+   "snippets": [
+    "e Ridge Phases 2 through 8 comprise the Pinnacle Cluster under the City’s clustering subdivision ordinance (“Cluster”). Phase 1 was developed separately. A home is under c",
+    "half acre in size in Cluster phases may be improved and placed into use prior to the subdivision of their applicable phase and the installation of subdivision improvements.",
+    "to use prior to the subdivision of their applicable phase and the installation of subdivision improvements. 4. Regional stormwater basin reimbursement Developer shall convey Phase",
+    "oper shall construct Enoch Boulevard in the phases labeled on Exhibit D (“Boulevard Phases”). Subdivision phase numbers refer to the Cluster phases on Exhibit A. Boulevard Phase 1."
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "252dafa109835cc5",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Cedar City Entity Website www.cedarcity.org",
+   "title": "NOTICE OF ORDINANCE",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129727.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1529881.pdf"
+   ],
+   "score": 27,
+   "terms": [
+    "apartment",
+    "church",
+    "commercial",
+    "conditional use",
+    "dwelling",
+    "hotel",
+    "industrial",
+    "lots",
+    "medical",
+    "mixed use",
+    "units",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Cedar City Corporation"
+    },
+    {
+     "role": "company",
+     "name": "Cedar City Land"
+    }
+   ],
+   "sizes": [
+    "5,000 sq ft",
+    "2400 sq. ft",
+    "2000 sq. ft",
+    "1.5 acre",
+    "1.5 acres"
+   ],
+   "companies": [
+    "Cedar City Corporation",
+    "Cedar City Land",
+    "P P N P P N Building",
+    "N N N N P P Building",
+    "N N N N C P Construction"
+   ],
+   "snippets": [
+    "Main Street, Cedar City, Utah. Posted 12/09/26 Notice of Special Accommodations (ADA) Cedar City Corporation does not discriminate on the basis of race, color, national origin, sex, religion, age or disability in employment or the provi",
+    "7-18-1, amended by 1209-20, 0210-21-1, and 0414-21-3. A . B . Classification Request: The Cedar City Land Use Authority shall have the authority and jurisdiction to interpret and to render a written determination as to whether a proposed us",
+    "imal hospitals N P N N P N Animals, under 20 head N N N N P 1 P Antique, import or souvenir shops P P P P P N Apartment houses P * P * P P * N N Apparel altering & repairing P P P P N N Appliance and/or electronic instru",
+    "-21 Permitted And Conditional Uses A . The following list itemizes the various uses permitted in each type of commercial and industrial zone. Uses designated as \"P\" are permitted in that zone and those designated \"N\" are",
+    "gulations section of each zone for use with an Asterisk (*). Zones included here are: Mixed Use (MU); Central Commercial (CC); Downtown Commercial (DC); Highway Service (HS); Industrial & Manufacturing-1 (I&M-1); and Ind",
+    "zone for use with an Asterisk (*). Zones included here are: Mixed Use (MU); Central Commercial (CC); Downtown Commercial (DC); Highway Service (HS); Industrial & Manufacturing-1 (I&M-1); and Industrial & Manufacturing- 2"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "b0441c4b65a68515",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Midway",
+   "title": "Midway City Council Regular Meeting",
+   "meetingDate": "2026-12-15",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130037.html",
+   "files": [],
+   "score": 15,
+   "terms": [
+    "church",
+    "conditional use",
+    "master plan",
+    "office building",
+    "pud",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Midway Irrigation Company"
+    },
+    {
+     "role": "company",
+     "name": "Midway City Office Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Midway Irrigation Company",
+    "Midway City Office Building",
+    "Town Square Development",
+    "Community Development"
+   ],
+   "snippets": [
+    "nd Town Square Development (Kevin Payne, Council Member) b. Midway Water Advisory Board, Midway Irrigation Company, Water, Audit Committee, and Ice Rink (Andy Garland, Council Member) c. Planning Commission Liaison (Andrew Osborne, Counci",
+    "n accordance with the Americans with Disabilities Act, please contact Brad Wilson at the Midway City Office Building, at 75 North 100 West, Midway, UT 84049, 1-435-654-3223 x118, or by email at: bwilson@midwaycityut.gov. The order of in",
+    "utes of the November 17, 2026, City Council Meeting d. One year extension of final approval for Kastle Court Subdivision located at 800 North Pine Canyon Road e. Conclude the warranty period and release the remainder o",
+    "800 North Pine Canyon Road e. Conclude the warranty period and release the remainder of the bond for Malinka Subdivision, located at 150 North 100 East, subject to the payment of all fees due to Midway City. f. Conclud",
+    "due to Midway City. f. Conclude the warranty period and release the remainder of the bond for Whitaker Farm Subdivision located at 455 North River Road subject to the payment of all fees due to Midway City. g. Release",
+    "ity. g. Release the construction bond minus 10% and begin the one-year warranty period for Burgi Lane Church Subdivision located at 156 West Burgi Lane. 3. Public Comment (At the discretion of the Mayor) All public"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "1ce923c0d5a1364a",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Sandy",
+   "title": "Public Notice - Pearson Barn Addition",
+   "meetingDate": "2026-12-17",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130015.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530479.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "conditional use"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Drew Pearson"
+    }
+   ],
+   "sizes": [
+    "2,247 square feet"
+   ],
+   "companies": [
+    "Drew Pearson"
+   ],
+   "snippets": [
+    "ing Commission will hold a public meeting regarding a Conditional Use Permit submitted by Drew Pearson, on the property located at 1850 E. 10980 S. The request is to build a 672 square foot addition onto an existing 1,536 square foot barn,",
+    "7, 2026 at approximately 6:15 p.m., the Sandy City Planning Commission will hold a public meeting regarding a Conditional Use Permit submitted by Drew Pearson, on the property located at 1850 E. 10980 S. The request is t",
+    "2026 at approximately 6:15 p.m. , the Sandy City Planning Commission will hold a public meeting regarding a Conditional Use Permit submitted by Drew Pearson, on the property located at 1850 E. 10980 S. The request is"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "5b35237b161bcc17",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Sandy",
+   "title": "Notice of Public Meeting - Carter Detached Garage",
+   "meetingDate": "2026-12-17",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130011.html",
+   "files": [],
+   "score": 4,
+   "terms": [
+    "conditional use"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Wayne Carter"
+    }
+   ],
+   "sizes": [
+    "2,164 square feet"
+   ],
+   "companies": [
+    "Wayne Carter"
+   ],
+   "snippets": [
+    "ing Commission will hold a public meeting regarding a Conditional Use Permit submitted by Wayne Carter, on the property located at 10701 S. 455 E. The request is to build a 1,500 square foot detached garage, 18 feet 2 inches high, for a com",
+    "7, 2026 at approximately 6:15 p.m., the Sandy City Planning Commission will hold a public meeting regarding a Conditional Use Permit submitted by Wayne Carter, on the property located at 10701 S. 455 E. The request is to"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "d45db9bc28c51ee5",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Sandy",
+   "title": "Public Notice - Blessed Little Hearts Childcare",
+   "meetingDate": "2026-12-17",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130013.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530459.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "conditional use"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Sara Ismael"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Sara Ismael"
+   ],
+   "snippets": [
+    "ing Commission will hold a public meeting regarding a Conditional Use Permit submitted by Sara Ismael, on the property located at 1036 E. Cobalt Ln. The request is to operate a Category II home occupation child day care (Blessed Little Hear",
+    "7, 2026 at approximately 6:15 p.m., the Sandy City Planning Commission will hold a public meeting regarding a Conditional Use Permit submitted by Sara Ismael, on the property located at 1036 E. Cobalt Ln. The request is",
+    "2026 at approximately 6:15 p.m. , the Sandy City Planning Commission will hold a public meeting regarding a Conditional Use Permit submitted by Sara Ismael, on the property located at 1036 E. Cobalt Ln. The request is"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "f2bf5ec42e1b19a2",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning and Zoning Commission",
+   "entity": "Clarkston",
+   "title": "Planning Commission Public Hearing/Meeting",
+   "meetingDate": "2026-12-10",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129865.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530121.pdf"
+   ],
+   "score": 11,
+   "terms": [
+    "apartment",
+    "dwelling",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Outstanding Building"
+    },
+    {
+     "role": "company",
+     "name": "International Residential"
+    },
+    {
+     "role": "company",
+     "name": "Clarkston Town Building"
+    }
+   ],
+   "sizes": [
+    "1,500 square feet",
+    "70 square feet"
+   ],
+   "companies": [
+    "Outstanding Building",
+    "International Residential",
+    "Clarkston Town Building"
+   ],
+   "snippets": [
+    "rom November 20, 2026 3. Permits/Business Licenses - Business Licenses: none - Outstanding Building/Zoning Permits: none 4. Business - ADU Discussion - Code Changes Discussion o Water Dedication Change - Righ",
+    "a minimum of a fully functioning kitchen, bathroom, and bedroom per requirements set by International Residential Code and Clarkston Town Municipal Code. E. An ADU may not be in a mobile home or the like. F . Owner occupancy of the prim",
+    "se read and initial each of the below requirement. 1. _____A building inspection by the Clarkston Town Building Inspector, scheduled and paid for by the owner. Required changes must be made prior to obtaining a Business License/Rental P",
+    "uires one off street parking space in addition to the primary dwelling parking spaces. 5. _____An accessory apartment is not allowed in a mobile home or the like. 6. _____An ADU may not be placed or created on a lot w",
+    ". 11. ____Landlords renting to immediate family/relatives are not subject to licensing/permit. 12. ____ The apartment must have a separate exit (means of egress) to the outside (opens directly into a public way, or ya"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "4be70e90194b8874",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Hyde Park",
+   "title": "Regular Meeting of the Hyde Park City Planning Commission",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130055.html",
+   "files": [],
+   "score": 3,
+   "terms": [
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "Planning Staff Report: City Planner, Machael Layton 6. Administrative Items: a. Reeder Subdivision Amendment 7. Legislative Items: a. Public Hearing to consider Ordinance 2026-28 Subdivision R",
+    ": a. Reeder Subdivision Amendment 7. Legislative Items: a. Public Hearing to consider Ordinance 2026-28 Subdivision Revisions b. Public Hearing to consider Ordinance 2026-37 Temporary Use Permits 8. Discussion"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "77c0ac10cd451bce",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Huntington",
+   "title": "Planning and Zoning Commission",
+   "meetingDate": "2026-12-10",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129967.html",
+   "files": [],
+   "score": 5,
+   "terms": [
+    "multi-family",
+    "office building"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "s/approve/deny: Wynne Ann Cowley - Short-Term/Vacation Rental 4. Discuss/approve/deny: Colten Christiansen - Multi-family Housing 5. GDPA Training Video 6. Jessica Lee - Updates to Title 9 7. Agenda items for January"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "a8b75ad5fbebab61",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council/RDA",
+   "entity": "Tremonton",
+   "title": "Public Hearing Notice: Hirschi Farms Annexation",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129875.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530149.pdf"
+   ],
+   "score": 3,
+   "terms": [
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [
+    "0.41 acres",
+    "413 acres",
+    "0.413 acres"
+   ],
+   "companies": [],
+   "snippets": [
+    "ERIDIAN. BEGINNING AT A POINT ON THE NORTHWEST CORNER OF A 30.00 FOOT WIDE EASEMENT SHOWN ON THE MARK HIRSCHI SUBDIVISION ENTRY NO. 361396, POINT ALSO BEING AT THE NORTHEAST CORNER OF A 60.00 FOOT WIDE EASEMENT SHOWN ON",
+    "RY NO. 361396, POINT ALSO BEING AT THE NORTHEAST CORNER OF A 60.00 FOOT WIDE EASEMENT SHOWN ON THE RILEY BUCK SUBDIVISION, ENTRY NO. 399294, POINT ALSO ON THE SOUTH RIGHT-OF-WAY LINE OF 12000 NORTH STREET LOCATED 964.29",
+    "FEET; AND (3) SOUTH 01°10'14' EAST (SOUTH BY RECORD) 55.00 FEET TO THE NORTHEAST CORNER OF SAID MARK HIRSCHI SUBDIVISION, POINT ALSO BEING ON THE TREMONTON CITY CORPORATE LIMIT LINE; THENCE SOUTH 88°49'46' WEST (WEST BY",
+    "IMIT LINE; THENCE SOUTH 88°49'46' WEST (WEST BY RECORD) 286.30 FEET ALONG THE NORTH LINE OF SAID MARK HIRSCHI SUBDIVISION AND SAID TREMONTON CITY CORPORATE LIMIT LINE TO SOUTHWEST CORNER OF SAID 30.00 FOOT WIDE EASEMENT;"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "b1e777dea5f4f7b9",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Pleasant Grove",
+   "title": "Annual Meeting Scheduled for 2027",
+   "meetingDate": "2026-12-09",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129899.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530205.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "design review"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Contact Community Development"
+    },
+    {
+     "role": "company",
+     "name": "Local Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Contact Community Development",
+    "Local Building",
+    "Economic Development",
+    "Community Development"
+   ],
+   "snippets": [
+    ". These meetings will be held in the Community Room at 108 S 100 E, Pleasant Grove, Utah. Contact Community Development to get on the agenda. 801-785-6057. Development Review Committee (DRC) Meeting: Pleasant Grove City hereby gives not",
+    "will be held in the Community Room, 108 S. 100 E., Pleasant Grove, Utah at 5:00 p.m. Local Building Authority Meetings: Pleasant Grove City hereby gives notice that the Local Building Authority meetings will be held on the first and t",
+    ", 2027 Tuesday, April 6, 2027 Tuesday, August 3, 2027 Tuesday, April 20, 2027 Tuesday, August 17, 2027 Design Review Board (DRB) Meetings: Pleasant Grove City hereby gives notice that the Design Review Board of",
+    "y, August 17, 2027 Design Review Board (DRB) Meetings: Pleasant Grove City hereby gives notice that the Design Review Board of Pleasant Grove will hold meetings, as needed. These meetings will be held in the Commun",
+    "y, August 17, 2027 Design Review Board (DRB) Meetings: Pleasant Grove City hereby gives notice that the Design Review Board of Pleasant Grove will hold meetings, as needed. These meetings will be held in the Commu"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "30d77261ff650d34",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Riverton",
+   "title": "Riverton City Council Meeting",
+   "meetingDate": "2026-12-15",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130009.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530455.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "church",
+    "school"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "noon on the date of the meeting"
+    },
+    {
+     "role": "applicant",
+     "name": "Councilmember Pierucci 12"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "noon on the date of the meeting",
+    "Councilmember Pierucci 12",
+    "Economic Development"
+   ],
+   "snippets": [
+    "to recorder@rivertonutah.gov or at e-comments at City Meetings. All comments submitted by noon on the date of the meeting will be relayed to the City Council. 1. WORK SESSION - 4:30 PM 2. Call to Order 3. Presentations/Discussion",
+    "7. COUNCIL MEETING - 7:00 PM 8. Call to Order 9. Prayer: Anthony Jacketta, St. Thomas More Catholic Church of Cottonwood Heights 10. Pledge of Allegiance: Chief Taylor 11. Presentations/Recognitions 1",
+    "6:15 PM 7. COUNCIL MEETING - 7:00 PM 8. Call to Order 9. Prayer: Anthony Jacketta, St. Thomas More Catholic Church of Cottonwood Heights 10. Pledge of Allegiance: Chief Taylor CITY COUNCIL MEETING AGENDA December",
+    ". Presentations/Recognitions 11.a Riverton Choice Awards for Excellence in Education, Foothills Elementary School - presented by Councilmember Pierucci 12. Citizen Comment All comments shall be directed to the M",
+    "1. Presentations/Recognitions 11.a Riverton Choice Awards for Excellence in Education, Foothills Elementary School - presented by Councilmember Pierucci 12. Citizen Comment All comments shall be directed to the Mayor a"
+   ],
+   "foundAt": "2026-12-10"
+  },
+  {
+   "id": "d339f5333c64e04b",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Grand County Entity Website https://www.grandcountyutah.net/",
+   "title": "Planning Commission Regular Meeting, December 14, 2026",
+   "meetingDate": "2026-12-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129861.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1530099.pdf"
+   ],
+   "score": 46,
+   "terms": [
+    "assisted living",
+    "commercial",
+    "conditional use",
+    "data center",
+    "dwelling",
+    "final plat",
+    "industrial",
+    "lots",
+    "master plan",
+    "multi-family",
+    "multifamily",
+    "new construction",
+    "planned unit development",
+    "preliminary plat",
+    "school",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "himself and his successors"
+    },
+    {
+     "role": "company",
+     "name": "Grand County Land"
+    },
+    {
+     "role": "company",
+     "name": "General Development"
+    },
+    {
+     "role": "company",
+     "name": "Hazard Areas A. Land"
+    },
+    {
+     "role": "company",
+     "name": "Hazard Areas Land"
+    },
+    {
+     "role": "company",
+     "name": "Horrocks Engineers"
+    },
+    {
+     "role": "company",
+     "name": "Rural Residential"
+    },
+    {
+     "role": "company",
+     "name": "Small Lot Residential"
+    },
+    {
+     "role": "company",
+     "name": "Large Lot Residential"
+    },
+    {
+     "role": "company",
+     "name": "Lot Design"
+    },
+    {
+     "role": "company",
+     "name": "H. Development"
+    },
+    {
+     "role": "company",
+     "name": "I. Construction"
+    }
+   ],
+   "sizes": [
+    "5.3 lot",
+    "10 acres",
+    "3.5 lot",
+    "5 acres",
+    "34.6 dwelling unit",
+    "7,500 square feet"
+   ],
+   "companies": [
+    "himself and his successors",
+    "Grand County Land",
+    "General Development",
+    "Hazard Areas A. Land",
+    "Hazard Areas Land",
+    "Horrocks Engineers",
+    "Rural Residential",
+    "Small Lot Residential",
+    "Large Lot Residential",
+    "Lot Design",
+    "H. Development",
+    "I. Construction",
+    "DH. Construction",
+    "Lot Design Standards Development",
+    "F. Architecture",
+    "Development Standards A. Property Development",
+    "Physical Development",
+    "SRPD Development",
+    "B. SRPD Development",
+    "Sunrise Engineering",
+    "Economic Development",
+    "Building Site A Building",
+    "Grand County Construction",
+    "Grand Ccounty Construction",
+    "Road Superintendent. D. Construction",
+    "Grand Construction"
+   ],
+   "snippets": [
+    "ter facilityies shall be upheld. 2. AEach subdivider shall must agree e on behalf of himself and his successors, assigns to pay his a pro rataproportional share of the costs for theto protection and upgradeing of the Storm Water Manag",
+    "chments: 1. Grand County LUC Article 7 with markup for review 12-9-2026 Page 4 of 143 Grand County Land Use Code Article 6 General Development Standards Page 278/392 The Grand County Land Use Code is current through Ordinance 687,",
+    "with markup for review 12-9-2026 Page 4 of 143 Grand County Land Use Code Article 6 General Development Standards Page 278/392 The Grand County Land Use Code is current through Ordinance 687, passed November 7, 2023. Article 7 Si",
+    "r Historic Drainage Ways Map The area of natural or historic drainage ways identified by Horrocks Engineers on the Spanish Valley Master Storm Water Management Plan, dated December 2011, is hereby adopted by referenced and declared to be",
+    "tion of the proposed structure. 6.9.87.5.3 Ridgeline Standards A. Within the RR, Rural Residential and the RG, Range and Grazing Zone Districts, new structures, buildings, fences, or walls located within 2 miles of the centerline",
+    "and nonresidential development located within 50 feet of the lot line of property in the Small Lot Residential (SLR), Large Lot Residential (LLR), or Rural Residential (RR) zoning district, or property developed with a single-family or du",
+    "ah Code §17-79-619. Accessory computing equipment is allowed as an accessory use. Section 3.3.1.A.2 Retail, Commercial and Office Accessory Uses (3.3 Accessory and Temporary Uses and Structures) Retail, commercial an",
+    ".A.2 Retail, Commercial and Office Accessory Uses (3.3 Accessory and Temporary Uses and Structures) Retail, commercial and office accessory uses shall include but not be limited to the following accessory uses, activi",
+    "tegory covering both minor and major utilities.] Uses not included: Data centers (See Section 3.1.1C) 3.4.9 Commercial Use Categories, C. Office Examples: Data processing Data entry and processing services Uses not i",
+    "es, traffic signals, hydrants and similar equipment, and sewage pump stations. For the purpose of this LUC, commercial wireless telecommunication service facilities shall not be considered “essential services”, and ar"
+   ],
+   "foundAt": "2026-12-10"
+  },
   {
    "id": "606128f534367911",
    "source": "pmn",
