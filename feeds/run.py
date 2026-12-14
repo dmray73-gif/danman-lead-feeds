@@ -2,7 +2,7 @@
 The DanMan Leads routines (Lead Finder, Permit Watch) read data/latest.json instead of spending web searches."""
 import sys, json, datetime, traceback
 from .common import load, save, log, today, left
-from . import pmn, arcgis, pdfreports, accela
+from . import pmn, arcgis, pdfreports, accela, candidates
 
 def main(mode="daily"):
     src = load("sources.json", {})
@@ -26,6 +26,22 @@ def main(mode="daily"):
     save("data/latest.json", {"updated": datetime.datetime.utcnow().isoformat() + "Z", "report": report, "newToday": len(fresh),
                               "items": sorted(byid.values(), key=lambda x: x.get("foundAt", ""), reverse=True)})
     save(f"data/{today()}.json", {"report": report, "items": fresh})
+    health = load("state/health.json", {})
+    for name, r in report.items():
+        h = health.setdefault(name, {})
+        if r.get("ok") and r.get("items"): h["lastItems"] = today(); h["lastCount"] = r["items"]
+        if not r.get("ok"): h["lastError"] = today(); h["error"] = r.get("error", "")
+        h["lastRun"] = today()
+    stale = []
+    for name, h in health.items():
+        limit = 40 if name.startswith("pdf:") else 10   # monthly reports get 40 days, daily sources 10
+        last = h.get("lastItems") or "2026-11-01"
+        if (datetime.date.today() - datetime.date.fromisoformat(last)).days > limit: stale.append({"source": name, "lastItems": h.get("lastItems", "never"), "error": h.get("error", "")})
+    save("state/health.json", health)
+    save("data/health.json", {"updated": today(), "stale": stale, "sources": health})
+    if stale: log("STALE SOURCES:", json.dumps(stale))
+    try: candidates.build()
+    except Exception: traceback.print_exc()
     log("done", json.dumps(report), "new:", len(fresh))
 
 if __name__ == "__main__": main(sys.argv[1] if len(sys.argv) > 1 else "daily")
