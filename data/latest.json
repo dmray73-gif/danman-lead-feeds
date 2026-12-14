@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:17:31.331415Z",
+ "updated": "2026-12-14T02:06:55.825949Z",
  "report": {
   "arcgis:provo-current-projects": {
    "items": 0,
@@ -26,12 +26,72 @@
    "ok": true
   },
   "pmn": {
-   "items": 0,
+   "items": 2,
    "ok": true
   }
  },
- "newToday": 0,
+ "newToday": 2,
  "items": [
+  {
+   "id": "e12cfc0bdb9691ae",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Eureka",
+   "title": "City Council Meeting Agenda",
+   "meetingDate": "2026-12-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130749.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1532603.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "church",
+    "data center"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "cil Meeting Agenda Notice Tags Community Advisor, City Engineer, Fire Hydrant Repairs, Fraud Risk Assessment, Data Center Update, Historic Preservation Ord , Vehicle Trade in and Purchase, Annual Meeting Schedules, Conse"
+   ],
+   "foundAt": "2026-12-14"
+  },
+  {
+   "id": "a03759ea47514b5b",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Eureka",
+   "title": "Work Meeting Agenda",
+   "meetingDate": "2026-12-04",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130747.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1532601.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "church",
+    "data center"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Eureka City Corporation"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Eureka City Corporation"
+   ],
+   "snippets": [
+    "ms may be changed to accommodate the needs of the City Council, staff, and the public. Eureka City Corporation",
+    "ork Meeting Agenda Notice Tags Community Advisor, City Engineer, Fire Hydrant Repairs, Fraud Risk Assessment, Data Center Update, Historic Preservation Ord , Vehicle Trade in and Purchase, Annual Meeting Schedules, Conse",
+    "sion on Fire Hydrant Repairs/Previous Quotes. 4. Discussion of Fraud Risk Assessment, Audit Information. 5. Data Center Update - Utah County Ordinance. 6. Discussion of Establishing Library Board of Directors. 7. Dis",
+    "sion on Fire Hydrant Repairs/Previous Quotes. 4. Discussion of Fraud Risk Assessment, Audit Information. 5. Data Center Update – Utah County Ordinance. 6. Discussion of Establishing Library Board of Directors. 7. Dis"
+   ],
+   "foundAt": "2026-12-14"
+  },
   {
    "id": "8a4819c62f4b4073",
    "source": "pmn",
