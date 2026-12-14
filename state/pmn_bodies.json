@@ -1,5 +1,5 @@
 {
- "next": 6001,
+ "next": 7501,
  "bodies": {
   "1": {
    "id": 1,
@@ -6794,7 +6794,7 @@
   "7453": {
    "id": 7453,
    "name": "Interlaken Town Appeal Authority",
-   "entity": "Interlaken Town Entity Website town-of-interlaken"
+   "entity": "Interlaken Town Entity Website https://www.interlakenut.gov/"
   },
   "7460": {
    "id": 7460,
@@ -7468,6 +7468,6 @@
   }
  },
  "misses": 0,
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "complete": true
 }
