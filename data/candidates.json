@@ -1,0 +1,1309 @@
+{
+ "updated": "2026-12-15T07:55:50.201138Z",
+ "windowDays": 21,
+ "count": 60,
+ "about": "Real company names from the last 21 days of Utah planning agendas and permits. Public records only.",
+ "staleSources": [
+  {
+   "source": "arcgis:provo-current-projects",
+   "lastItems": "never",
+   "error": ""
+  },
+  {
+   "source": "pdf:summit-county-2026",
+   "lastItems": "never",
+   "error": ""
+  },
+  {
+   "source": "accela:salt-lake-city",
+   "lastItems": "never",
+   "error": ""
+  }
+ ],
+ "candidates": [
+  {
+   "key": "ivory homes",
+   "company": "Ivory Homes",
+   "roles": [
+    "applicant",
+    "company"
+   ],
+   "units": 659,
+   "score": 90,
+   "projects": [
+    {
+     "what": "Magna City Council Meeting",
+     "where": "Magna City",
+     "date": "2026-12-08",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129369.html"
+    },
+    {
+     "what": "Planning Commission Agenda",
+     "where": "Draper",
+     "date": "2026-12-10",
+     "size": "0.24 acres, 8.75 acres, 13.10 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128823.html"
+    },
+    {
+     "what": "City Council Meeting",
+     "where": "Highland",
+     "date": "2026-12-01",
+     "size": "1,700 square feet, 3,500 square feet, 0.117 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126533.html"
+    }
+   ]
+  },
+  {
+   "key": "nilson homes",
+   "company": "Nilson Homes",
+   "roles": [
+    "company",
+    "developer"
+   ],
+   "units": 454,
+   "score": 90,
+   "projects": [
+    {
+     "what": "Weber County Planning Commission - December 10, 2026",
+     "where": "Weber County",
+     "date": "2026-12-10",
+     "size": "454 lots, 83 units, 29.6 acre",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128393.html"
+    },
+    {
+     "what": "December 12, 2026 Planning Commission Packet",
+     "where": "West Point",
+     "date": "2026-12-10",
+     "size": "30 units, 28 townhomes, 13 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128533.html"
+    },
+    {
+     "what": "December 1, 2026 City Council Meeting Notice & Agenda",
+     "where": "West Point",
+     "date": "2026-12-01",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126635.html"
+    },
+    {
+     "what": "City Council Meeting",
+     "where": "Clinton",
+     "date": "2026-11-24",
+     "size": "0.88 acres, 9,000 square feet, 5,000 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1124417.html"
+    }
+   ]
+  },
+  {
+   "key": "oakwood homes",
+   "company": "Oakwood Homes",
+   "roles": [
+    "applicant"
+   ],
+   "units": 178,
+   "score": 90,
+   "projects": [
+    {
+     "what": "Committee of the Whole Meeting",
+     "where": "West Jordan Entity Website https://www.westjordan.utah.gov/",
+     "date": "2026-12-15",
+     "size": "178 unit, 9.84 acre, 18 dwelling units",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130409.html"
+    }
+   ]
+  },
+  {
+   "key": "fieldstone homes",
+   "company": "Fieldstone Homes",
+   "roles": [
+    "applicant",
+    "company"
+   ],
+   "units": 101,
+   "score": 90,
+   "projects": [
+    {
+     "what": "Riverton City Planning Commission Meeting",
+     "where": "Riverton",
+     "date": "2026-12-10",
+     "size": "4.24 acres, 0.69 acres, 2.03 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129555.html"
+    },
+    {
+     "what": "Committee of the Whole Meeting",
+     "where": "West Jordan Entity Website https://www.westjordan.utah.gov/",
+     "date": "2026-12-01",
+     "size": "101 unit, 6.23 acres, 5.51 acre",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126184.html"
+    }
+   ]
+  },
+  {
+   "key": "rural housing development",
+   "company": "Rural Housing Development Corporation",
+   "roles": [
+    "applicant"
+   ],
+   "units": 53,
+   "score": 90,
+   "projects": [
+    {
+     "what": "Payson City Planning Commission Meeting",
+     "where": "Payson",
+     "date": "2026-12-09",
+     "size": "53 lot, 15.21 acres, 7,500 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128311.html"
+    },
+    {
+     "what": "Payson City Planning Commission Public Hearing",
+     "where": "Payson",
+     "date": "2026-12-09",
+     "size": "53 lot, 15.21 acres, 7,500 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1125109.html"
+    }
+   ]
+  },
+  {
+   "key": "stuart development",
+   "company": "Stuart Development",
+   "roles": [
+    "applicant"
+   ],
+   "units": 27,
+   "score": 82,
+   "projects": [
+    {
+     "what": "December 9, 2026",
+     "where": "West Valley City",
+     "date": "2026-12-09",
+     "size": "0.6 acres, 27 units, 3.21 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127669.html"
+    }
+   ]
+  },
+  {
+   "key": "altus development",
+   "company": "Altus Development",
+   "roles": [
+    "applicant",
+    "company"
+   ],
+   "units": 25,
+   "score": 82,
+   "projects": [
+    {
+     "what": "Riverton City Planning Commission Meeting",
+     "where": "Riverton",
+     "date": "2026-12-10",
+     "size": "4.24 acres, 0.69 acres, 2.03 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129555.html"
+    },
+    {
+     "what": "Salt Lake city Council Formal Meeting Agenda",
+     "where": "Salt Lake City",
+     "date": "2026-12-08",
+     "size": "25 bed",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128181.html"
+    },
+    {
+     "what": "RIVERTON CITY PUBLIC NOTICE",
+     "where": "Riverton",
+     "date": "2026-12-10",
+     "size": "2.72 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126134.html"
+    },
+    {
+     "what": "Salt Lake City Council Work Session Meeting Agenda",
+     "where": "Salt Lake City",
+     "date": "2026-12-01",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1125998.html"
+    }
+   ]
+  },
+  {
+   "key": "of work description sinda development",
+   "company": "OF WORK DESCRIPTION Sinda Development",
+   "roles": [
+    "company"
+   ],
+   "units": 2026,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Town Council Meeting",
+     "where": "Brian Head",
+     "date": "2026-12-08",
+     "size": "21 townhomes, 5 lot, 3 lots",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128661.html"
+    }
+   ]
+  },
+  {
+   "key": "hadco construction",
+   "company": "Hadco Construction",
+   "roles": [
+    "company"
+   ],
+   "units": 659,
+   "score": 75,
+   "projects": [
+    {
+     "what": "City Council Meeting",
+     "where": "Highland",
+     "date": "2026-12-01",
+     "size": "1,700 square feet, 3,500 square feet, 0.117 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126533.html"
+    }
+   ]
+  },
+  {
+   "key": "development solutions group",
+   "company": "Development Solutions Group",
+   "roles": [
+    "company"
+   ],
+   "units": 410,
+   "score": 75,
+   "projects": [
+    {
+     "what": "PLANNING COMMISSION AGENDA 11.24.2026",
+     "where": "St. George",
+     "date": "2026-11-24",
+     "size": "12.49 acres, 47.5 acres, 2.32 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1125371.html"
+    }
+   ]
+  },
+  {
+   "key": "crown homes",
+   "company": "CROWN Homes",
+   "roles": [
+    "company"
+   ],
+   "units": 371,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Regular City Council Meeting December 2, 2026",
+     "where": "Vernal",
+     "date": "2026-12-02",
+     "size": "257 units, 258 homes, 371 townhomes",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127193.html"
+    }
+   ]
+  },
+  {
+   "key": "tower construction",
+   "company": "Tower Construction",
+   "roles": [
+    "company"
+   ],
+   "units": 371,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Regular City Council Meeting December 2, 2026",
+     "where": "Vernal",
+     "date": "2026-12-02",
+     "size": "257 units, 258 homes, 371 townhomes",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127193.html"
+    }
+   ]
+  },
+  {
+   "key": "clyde capital",
+   "company": "Clyde Capital",
+   "roles": [
+    "applicant"
+   ],
+   "units": 159,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Planning Commission",
+     "where": "Springville",
+     "date": "2026-12-08",
+     "size": "70,000 square feet, 1.36 acres, 10.5 units",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
+    },
+    {
+     "what": "Planning Commission",
+     "where": "Springville",
+     "date": "2026-11-24",
+     "size": "10.5 units, 142 dwelling units, 159 homes",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1125445.html"
+    }
+   ]
+  },
+  {
+   "key": "purpose local government entities community development",
+   "company": "Purpose Local Government Entities Community Development",
+   "roles": [
+    "company"
+   ],
+   "units": 100,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Provo Municipal Council- Notice of Work Meeting",
+     "where": "Provo",
+     "date": "2026-12-15",
+     "size": "100 beds, 21 units, 12 units",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130769.html"
+    }
+   ]
+  },
+  {
+   "key": "knight west builders",
+   "company": "Knight West Builders",
+   "roles": [
+    "company"
+   ],
+   "units": 83,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Hurricane City Planning Commission Meeting",
+     "where": "Hurricane",
+     "date": "2026-12-10",
+     "size": "30 acres, 10,000 square feet, 83 townhomes",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129999.html"
+    }
+   ]
+  },
+  {
+   "key": "lihai",
+   "company": "LIHAI LLC",
+   "roles": [
+    "applicant"
+   ],
+   "units": 75,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Public Hearing",
+     "where": "Highland",
+     "date": "2026-12-01",
+     "size": "75 units",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1123737.html"
+    }
+   ]
+  },
+  {
+   "key": "woodmere homes",
+   "company": "Woodmere Homes",
+   "roles": [
+    "company"
+   ],
+   "units": 71,
+   "score": 75,
+   "projects": [
+    {
+     "what": "December 12, 2026 Planning Commission Packet",
+     "where": "West Point",
+     "date": "2026-12-10",
+     "size": "30 units, 28 townhomes, 13 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128533.html"
+    }
+   ]
+  },
+  {
+   "key": "ammil development",
+   "company": "Ammil Development LLC",
+   "roles": [
+    "applicant",
+    "company"
+   ],
+   "units": 9,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Planning Commission Meeting",
+     "where": "Brian Head",
+     "date": "2026-12-01",
+     "size": "400 sq. ft, 600 sq. ft, 800 sq. ft",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126186.html"
+    },
+    {
+     "what": "Town Council Meeting - Acting as the governing body for the Redevelopment Agency",
+     "where": "Brian Head",
+     "date": "2924-06-25",
+     "size": "15,778 sq. ft, 3156 sq. ft, 4850 sq. ft",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/923219.html"
+    }
+   ]
+  },
+  {
+   "key": "firelight development",
+   "company": "Firelight Development",
+   "roles": [
+    "applicant",
+    "developer"
+   ],
+   "units": 0,
+   "score": 70,
+   "projects": [
+    {
+     "what": "12.09.2026 Planning Commission Meeting",
+     "where": "Toquerville",
+     "date": "2026-12-09",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129519.html"
+    },
+    {
+     "what": "12.02.2026 City Council Meeting",
+     "where": "Toquerville",
+     "date": "2026-12-02",
+     "size": "200.07 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127279.html"
+    }
+   ]
+  },
+  {
+   "key": "fisher development",
+   "company": "Fisher Development",
+   "roles": [
+    "company",
+    "developer"
+   ],
+   "units": 0,
+   "score": 70,
+   "projects": [
+    {
+     "what": "Public Hearing, January 14, 2027",
+     "where": "Farr West",
+     "date": "2027-01-14",
+     "size": "9.118 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128675.html"
+    }
+   ]
+  },
+  {
+   "key": "hoopes construction",
+   "company": "Hoopes Construction",
+   "roles": [
+    "applicant",
+    "company"
+   ],
+   "units": 0,
+   "score": 70,
+   "projects": [
+    {
+     "what": "Regular Meeting Agenda",
+     "where": "Washington City",
+     "date": "2026-12-09",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128129.html"
+    },
+    {
+     "what": "Regular Meeting Agenda",
+     "where": "Washington City",
+     "date": "2026-12-02",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126112.html"
+    },
+    {
+     "what": "Public Hearing - Conditional Use Permit C-26-11 - 743 E Hayfield Way, #1",
+     "where": "Washington City",
+     "date": "2026-12-09",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1125801.html"
+    }
+   ]
+  },
+  {
+   "key": "landex development",
+   "company": "Landex Development",
+   "roles": [
+    "applicant"
+   ],
+   "units": 0,
+   "score": 70,
+   "projects": [
+    {
+     "what": "Planning Commission Agenda",
+     "where": "Draper",
+     "date": "2026-12-10",
+     "size": "0.24 acres, 8.75 acres, 13.10 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128823.html"
+    }
+   ]
+  },
+  {
+   "key": "development agreement everbuilt residential",
+   "company": "DEVELOPMENT AGREEMENT Everbuilt Residential",
+   "roles": [
+    "company"
+   ],
+   "units": 40,
+   "score": 67,
+   "projects": [
+    {
+     "what": "Regular City Council Meeting December 16, 2026",
+     "where": "Vernal",
+     "date": "2026-12-16",
+     "size": "9.0 acres, 40 unit",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130921.html"
+    }
+   ]
+  },
+  {
+   "key": "everbuilt",
+   "company": "Everbuilt LLC",
+   "roles": [
+    "developer"
+   ],
+   "units": 40,
+   "score": 67,
+   "projects": [
+    {
+     "what": "Regular City Council Meeting December 16, 2026",
+     "where": "Vernal",
+     "date": "2026-12-16",
+     "size": "9.0 acres, 40 unit",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130921.html"
+    }
+   ]
+  },
+  {
+   "key": "wasatch living communities",
+   "company": "Wasatch Living Communities",
+   "roles": [
+    "company"
+   ],
+   "units": 39,
+   "score": 67,
+   "projects": [
+    {
+     "what": "12.08.2026 Planning Commission Meeting",
+     "where": "Heber City",
+     "date": "2026-12-08",
+     "size": "39 units, 56.36 acres, 1.19 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128399.html"
+    }
+   ]
+  },
+  {
+   "key": "desert canyons development",
+   "company": "Desert Canyons Development Inc",
+   "roles": [
+    "company"
+   ],
+   "units": 37,
+   "score": 67,
+   "projects": [
+    {
+     "what": "PLANNING COMMISSION AGENDA 12.08.2026",
+     "where": "St. George",
+     "date": "2026-12-08",
+     "size": "81 acres, 37 unit, 232 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128783.html"
+    },
+    {
+     "what": "PUBLIC HEARING: Zone Change & Development Agreement Amendment Desert Canyons",
+     "where": "St. George",
+     "date": "2026-12-08",
+     "size": "232 acres, 40 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126569.html"
+    }
+   ]
+  },
+  {
+   "key": "wave development",
+   "company": "Wave Development",
+   "roles": [
+    "company"
+   ],
+   "units": 28,
+   "score": 67,
+   "projects": [
+    {
+     "what": "Agenda",
+     "where": "Kanab",
+     "date": "2026-12-01",
+     "size": "15 apartment, 1800 sq.ft, 50 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127099.html"
+    }
+   ]
+  },
+  {
+   "key": "z7 development",
+   "company": "Z7 DEVELOPMENT LLC",
+   "roles": [
+    "owner"
+   ],
+   "units": 28,
+   "score": 67,
+   "projects": [
+    {
+     "what": "Agenda",
+     "where": "Kanab",
+     "date": "2026-12-01",
+     "size": "15 apartment, 1800 sq.ft, 50 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127099.html"
+    }
+   ]
+  },
+  {
+   "key": "trifoglio investments",
+   "company": "Trifoglio Investments LLC",
+   "roles": [
+    "applicant"
+   ],
+   "units": 27,
+   "score": 67,
+   "projects": [
+    {
+     "what": "December 9, 2026",
+     "where": "West Valley City",
+     "date": "2026-12-09",
+     "size": "0.6 acres, 27 units, 3.21 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127669.html"
+    }
+   ]
+  },
+  {
+   "key": "williamson development",
+   "company": "Williamson Development",
+   "roles": [
+    "company"
+   ],
+   "units": 27,
+   "score": 67,
+   "projects": [
+    {
+     "what": "December 9, 2026",
+     "where": "West Valley City",
+     "date": "2026-12-09",
+     "size": "0.6 acres, 27 units, 3.21 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127669.html"
+    }
+   ]
+  },
+  {
+   "key": "am trail construction",
+   "company": "AM Trail Construction",
+   "roles": [
+    "company"
+   ],
+   "units": 20,
+   "score": 67,
+   "projects": [
+    {
+     "what": "Notice of Public Hearing",
+     "where": "Elk Ridge",
+     "date": "2026-12-03",
+     "size": "80 acres, 20 lot",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126268.html"
+    }
+   ]
+  },
+  {
+   "key": "millhaven development",
+   "company": "Millhaven Development",
+   "roles": [
+    "company"
+   ],
+   "units": 20,
+   "score": 67,
+   "projects": [
+    {
+     "what": "Notice of Public Hearing",
+     "where": "Elk Ridge",
+     "date": "2026-12-03",
+     "size": "80 acres, 20 lot",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126268.html"
+    }
+   ]
+  },
+  {
+   "key": "kmw development",
+   "company": "KMW Development",
+   "roles": [
+    "company"
+   ],
+   "units": 18,
+   "score": 67,
+   "projects": [
+    {
+     "what": "Planning Commission Public Hearings",
+     "where": "Holladay",
+     "date": "2026-12-01",
+     "size": "18 unit, 1.24 acres, 3 lot",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1125307.html"
+    }
+   ]
+  },
+  {
+   "key": "mike platt development",
+   "company": "Mike Platt Development",
+   "roles": [
+    "company"
+   ],
+   "units": 18,
+   "score": 67,
+   "projects": [
+    {
+     "what": "CITY COUNCIL WORK MEETING",
+     "where": "Cedar City Entity Website www.cedarcity.org",
+     "date": "2026-12-09",
+     "size": "18 lots, 20 acres, 7.61 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129227.html"
+    }
+   ]
+  },
+  {
+   "key": "sirq construction",
+   "company": "SIRQ Construction",
+   "roles": [
+    "company"
+   ],
+   "units": 12,
+   "score": 67,
+   "projects": [
+    {
+     "what": "City Council & Planning Commission Special Work Session 12-8-26",
+     "where": "Alpine",
+     "date": "2026-12-08",
+     "size": "760 acre, 12 lots, 117.61 sq ft",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128735.html"
+    }
+   ]
+  },
+  {
+   "key": "symphony homes",
+   "company": "Symphony Homes",
+   "roles": [
+    "company"
+   ],
+   "units": 12,
+   "score": 67,
+   "projects": [
+    {
+     "what": "PC 2026-12-10 Meeting",
+     "where": "South Weber",
+     "date": "2026-12-10",
+     "size": "12 units, 5.935 acres, 0.0065 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128607.html"
+    }
+   ]
+  },
+  {
+   "key": "cfp capital",
+   "company": "CFP Capital",
+   "roles": [
+    "company"
+   ],
+   "units": 800,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Planning Commission Meeting",
+     "where": "Gunnison",
+     "date": "2026-12-09",
+     "size": "800 bed, 1 acre",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130261.html"
+    }
+   ]
+  },
+  {
+   "key": "outback fencing",
+   "company": "Outback Fencing Inc",
+   "roles": [
+    "company"
+   ],
+   "units": 659,
+   "score": 60,
+   "projects": [
+    {
+     "what": "City Council Meeting",
+     "where": "Highland",
+     "date": "2026-12-01",
+     "size": "1,700 square feet, 3,500 square feet, 0.117 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126533.html"
+    }
+   ]
+  },
+  {
+   "key": "mhtn architects",
+   "company": "MHTN Architects",
+   "roles": [
+    "company"
+   ],
+   "units": 371,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Regular City Council Meeting December 2, 2026",
+     "where": "Vernal",
+     "date": "2026-12-02",
+     "size": "257 units, 258 homes, 371 townhomes",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127193.html"
+    }
+   ]
+  },
+  {
+   "key": "think architecture",
+   "company": "Think Architecture",
+   "roles": [
+    "company"
+   ],
+   "units": 288,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Planning Commission Meeting",
+     "where": "Vineyard",
+     "date": "2026-12-02",
+     "size": "288 units, 114 units, 91 homes",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127469.html"
+    }
+   ]
+  },
+  {
+   "key": "microsoft",
+   "company": "Microsoft Corporation",
+   "roles": [
+    "company"
+   ],
+   "units": 74,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Public Notice-Ordinance for 21 South Master Development Agreement 2nd Amendment",
+     "where": "West Haven City",
+     "date": "2026-12-16",
+     "size": "17 units, 74 units, 4.52 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130781.html"
+    }
+   ]
+  },
+  {
+   "key": "ag stoddard family",
+   "company": "AG Stoddard Family LLC",
+   "roles": [
+    "company"
+   ],
+   "units": 71,
+   "score": 60,
+   "projects": [
+    {
+     "what": "December 12, 2026 Planning Commission Packet",
+     "where": "West Point",
+     "date": "2026-12-10",
+     "size": "30 units, 28 townhomes, 13 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128533.html"
+    }
+   ]
+  },
+  {
+   "key": "edm partners",
+   "company": "EDM Partners",
+   "roles": [
+    "company"
+   ],
+   "units": 71,
+   "score": 60,
+   "projects": [
+    {
+     "what": "December 12, 2026 Planning Commission Packet",
+     "where": "West Point",
+     "date": "2026-12-10",
+     "size": "30 units, 28 townhomes, 13 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128533.html"
+    }
+   ]
+  },
+  {
+   "key": "lawrence garner",
+   "company": "Lawrence Garner LLC",
+   "roles": [
+    "company"
+   ],
+   "units": 71,
+   "score": 60,
+   "projects": [
+    {
+     "what": "December 12, 2026 Planning Commission Packet",
+     "where": "West Point",
+     "date": "2026-12-10",
+     "size": "30 units, 28 townhomes, 13 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128533.html"
+    }
+   ]
+  },
+  {
+   "key": "brian head development",
+   "company": "Brian Head Development",
+   "roles": [
+    "company"
+   ],
+   "units": 9,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Planning Commission Meeting",
+     "where": "Brian Head",
+     "date": "2026-12-01",
+     "size": "400 sq. ft, 600 sq. ft, 800 sq. ft",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126186.html"
+    }
+   ]
+  },
+  {
+   "key": "condie construction",
+   "company": "Condie Construction",
+   "roles": [
+    "company"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "City Council Meeting Agenda",
+     "where": "Pleasant Grove",
+     "date": "2026-12-08",
+     "size": "5 lot, 1.98 acres, 61,020 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128495.html"
+    }
+   ]
+  },
+  {
+   "key": "grove business park development",
+   "company": "Grove Business Park Development",
+   "roles": [
+    "company"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "City Council Meeting Agenda",
+     "where": "Pleasant Grove",
+     "date": "2026-12-08",
+     "size": "5 lot, 1.98 acres, 61,020 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128495.html"
+    }
+   ]
+  },
+  {
+   "key": "grove iv development",
+   "company": "Grove IV Development",
+   "roles": [
+    "company"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "City Council Meeting Agenda",
+     "where": "Pleasant Grove",
+     "date": "2026-12-08",
+     "size": "5 lot, 1.98 acres, 61,020 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128495.html"
+    }
+   ]
+  },
+  {
+   "key": "springville community development",
+   "company": "Springville Community Development",
+   "roles": [
+    "company"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Planning Commission",
+     "where": "Springville",
+     "date": "2026-12-08",
+     "size": "70,000 square feet, 1.36 acres, 10.5 units",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
+    }
+   ]
+  },
+  {
+   "key": "wood springs cottages development",
+   "company": "Wood Springs Cottages Development",
+   "roles": [
+    "company"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Planning Commission",
+     "where": "Springville",
+     "date": "2026-12-08",
+     "size": "70,000 square feet, 1.36 acres, 10.5 units",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
+    }
+   ]
+  },
+  {
+   "key": "albion development",
+   "company": "Albion Development",
+   "roles": [
+    "company"
+   ],
+   "units": 4,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Lehi City Planning Commission Agenda",
+     "where": "Lehi",
+     "date": "2026-12-10",
+     "size": "4 lot, 37 acres, 1.099 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127047.html"
+    }
+   ]
+  },
+  {
+   "key": "grow development",
+   "company": "Grow Development",
+   "roles": [
+    "company"
+   ],
+   "units": 4,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Planning Commission Meeting",
+     "where": "Plain City",
+     "date": "2026-12-10",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129521.html"
+    },
+    {
+     "what": "Lehi City Planning Commission Agenda",
+     "where": "Lehi",
+     "date": "2026-12-10",
+     "size": "4 lot, 37 acres, 1.099 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127047.html"
+    }
+   ]
+  },
+  {
+   "key": "pinnacle cluster development",
+   "company": "Pinnacle Cluster Development",
+   "roles": [
+    "company"
+   ],
+   "units": 3,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Enoch City Notice of Public Hearing",
+     "where": "Enoch",
+     "date": "2027-01-13",
+     "size": "3 lot",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129923.html"
+    }
+   ]
+  },
+  {
+   "key": "velocity development",
+   "company": "Velocity Development",
+   "roles": [
+    "company"
+   ],
+   "units": 3,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Enoch City Notice of Public Hearing",
+     "where": "Enoch",
+     "date": "2027-01-13",
+     "size": "3 lot",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1129923.html"
+    }
+   ]
+  },
+  {
+   "key": "am trail construction development",
+   "company": "AM Trail Construction Development",
+   "roles": [
+    "company"
+   ],
+   "units": 0,
+   "score": 55,
+   "projects": [
+    {
+     "what": "City Council Meeting",
+     "where": "Elk Ridge",
+     "date": "2026-12-08",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128545.html"
+    }
+   ]
+  },
+  {
+   "key": "apex general contractors",
+   "company": "Apex General Contractors Inc",
+   "roles": [
+    "company"
+   ],
+   "units": 0,
+   "score": 55,
+   "projects": [
+    {
+     "what": "December 1, 2026 City Council Meeting",
+     "where": "South Ogden",
+     "date": "2026-12-01",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126547.html"
+    }
+   ]
+  },
+  {
+   "key": "applicant flagship homes",
+   "company": "Applicant Flagship Homes",
+   "roles": [
+    "company"
+   ],
+   "units": 0,
+   "score": 55,
+   "projects": [
+    {
+     "what": "Eagle Vista Rezone / Future Land Use Map Amendment, and Development Agreement",
+     "where": "Morgan County",
+     "date": "2026-12-01",
+     "size": "6.29 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1125093.html"
+    }
+   ]
+  },
+  {
+   "key": "approved budget development",
+   "company": "Approved Budget Development",
+   "roles": [
+    "company"
+   ],
+   "units": 0,
+   "score": 55,
+   "projects": [
+    {
+     "what": "Wasatch County",
+     "where": "Wasatch County",
+     "date": "2026-12-16",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1131065.html"
+    }
+   ]
+  },
+  {
+   "key": "aspen construction",
+   "company": "Aspen Construction",
+   "roles": [
+    "company"
+   ],
+   "units": 0,
+   "score": 55,
+   "projects": [
+    {
+     "what": "Regular Meeting Agenda",
+     "where": "Springville",
+     "date": "2026-12-01",
+     "size": "941 square feet, 3,839 square feet, 32,307 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1126022.html"
+    }
+   ]
+  },
+  {
+   "key": "associated general contractors",
+   "company": "Associated General Contractors",
+   "roles": [
+    "company"
+   ],
+   "units": 0,
+   "score": 55,
+   "projects": [
+    {
+     "what": "Brighton Town Council Adoption of Ordinance 2026-O-12-1, 2026-O-12-2, 2026-O-12-3, 2026-O-12-4, 2026-O-12-5",
+     "where": "Brighton",
+     "date": "2026-12-11",
+     "size": "5 acres, 90 acres, 1.0 acre",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130513.html"
+    }
+   ]
+  }
+ ]
+}
