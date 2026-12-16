@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:55:50.201138Z",
+ "updated": "2026-12-16T05:06:18.600032Z",
  "windowDays": 21,
  "count": 60,
  "about": "Real company names from the last 21 days of Utah planning agendas and permits. Public records only.",
@@ -90,14 +90,6 @@
      "size": "",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1126635.html"
-    },
-    {
-     "what": "City Council Meeting",
-     "where": "Clinton",
-     "date": "2026-11-24",
-     "size": "0.88 acres, 9,000 square feet, 5,000 square feet",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1124417.html"
     }
    ]
   },
@@ -277,25 +269,6 @@
    ]
   },
   {
-   "key": "development solutions group",
-   "company": "Development Solutions Group",
-   "roles": [
-    "company"
-   ],
-   "units": 410,
-   "score": 75,
-   "projects": [
-    {
-     "what": "PLANNING COMMISSION AGENDA 11.24.2026",
-     "where": "St. George",
-     "date": "2026-11-24",
-     "size": "12.49 acres, 47.5 acres, 2.32 acres",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1125371.html"
-    }
-   ]
-  },
-  {
    "key": "crown homes",
    "company": "CROWN Homes",
    "roles": [
@@ -330,33 +303,6 @@
      "size": "257 units, 258 homes, 371 townhomes",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1127193.html"
-    }
-   ]
-  },
-  {
-   "key": "clyde capital",
-   "company": "Clyde Capital",
-   "roles": [
-    "applicant"
-   ],
-   "units": 159,
-   "score": 75,
-   "projects": [
-    {
-     "what": "Planning Commission",
-     "where": "Springville",
-     "date": "2026-12-08",
-     "size": "70,000 square feet, 1.36 acres, 10.5 units",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
-    },
-    {
-     "what": "Planning Commission",
-     "where": "Springville",
-     "date": "2026-11-24",
-     "size": "10.5 units, 142 dwelling units, 159 homes",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1125445.html"
     }
    ]
   },
@@ -1013,6 +959,25 @@
    ]
   },
   {
+   "key": "clyde capital",
+   "company": "Clyde Capital",
+   "roles": [
+    "applicant"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Planning Commission",
+     "where": "Springville",
+     "date": "2026-12-08",
+     "size": "70,000 square feet, 1.36 acres, 10.5 units",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
+    }
+   ]
+  },
+  {
    "key": "condie construction",
    "company": "Condie Construction",
    "roles": [
@@ -1207,6 +1172,25 @@
      "size": "",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1128545.html"
+    }
+   ]
+  },
+  {
+   "key": "and motor homes",
+   "company": "And Motor Homes",
+   "roles": [
+    "company"
+   ],
+   "units": 0,
+   "score": 55,
+   "projects": [
+    {
+     "what": "December Regular Council Meeting",
+     "where": "Big Water",
+     "date": "2026-12-16",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1131125.html"
     }
    ]
   },

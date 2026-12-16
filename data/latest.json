@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:55:50.098030Z",
+ "updated": "2026-12-16T05:06:18.513219Z",
  "report": {
   "arcgis:provo-current-projects": {
    "items": 0,
@@ -10,11 +10,11 @@
    "ok": true
   },
   "pdf:orem": {
-   "items": 1,
+   "items": 0,
    "ok": true
   },
   "pdf:riverton": {
-   "items": 2,
+   "items": 0,
    "ok": true
   },
   "accela:salt-lake-city": {
@@ -22,12 +22,551 @@
    "ok": true
   },
   "pmn": {
-   "items": 19,
+   "items": 14,
    "ok": true
   }
  },
- "newToday": 22,
+ "newToday": 14,
  "items": [
+  {
+   "id": "fac5189cee3828c5",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Division Open Houses",
+   "entity": "Salt Lake City",
+   "title": "SLC Planning Division: Online Open House New Active Projects (December 15, 2026)",
+   "meetingDate": "2026-12-15",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131205.html",
+   "files": [],
+   "score": 8,
+   "terms": [
+    "data center",
+    "industrial",
+    "mixed-use"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "Open for Public Comment The list of new projects open for public comment is updated bi-weekly. ----- Data Center Text Amendment On November 17, 2026, the City Council adopted an ordinance enacting a temporary"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "3360baf9745d03b2",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Millard County Commission",
+   "entity": "Millard County",
+   "title": "Millard County Commission Budget Hearing",
+   "meetingDate": "2026-12-01",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131519.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534129.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "commercial",
+    "medical"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "fee will increase by $2.00 per month in 2027, with an additional $1.00 per month increase in 2028. Proposed commercial rate adjustments are based on a professional study completed in 2018. The recommended rates were n"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "9693b9d2f390fa7f",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Board of Commissioners of Utah County",
+   "entity": "Utah County",
+   "title": "December 16, 2026 Board of Commissioners of Utah County, UT Public Meeting and Hearing",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1533777.pdf"
+   ],
+   "score": 5,
+   "terms": [
+    "medical",
+    "school",
+    "warehouse"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [
+    "Community Development"
+   ],
+   "snippets": [
+    "APPROVE AND AUTHORIZE THE SIGNING OF AN AGREEMENT BETWEEN UTAH COUNTY AND TABITHA'S WAY LOCAL FOOD PANTRY FOR WAREHOUSE EQUIPMENT -Skyler Beltran, Commission 5. APPROVE AND AUTHORIZE THE SIGNING OF AN AGREEMENT WITH",
+    "PPROVE AND AUTHORIZE THE SIGNING OF AN AGREEMENT BETWEEN UTAH COUNTY AND TABITHA'S WAY LOCAL FOOD PANTRY FOR WAREHOUSE EQUIPMENT -Skyler Beltran, Commission 5. APPROVE AND AUTHORIZE THE SIGNING OF AN AGREEMEN"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "bfe45a24a564b2aa",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Toquerville City Council",
+   "entity": "Toquerville",
+   "title": "12.16.2026 City Council Meeting",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131523.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534131.pdf",
+    "https://www.utah.gov/pmn/files/1534133.pdf",
+    "https://www.utah.gov/pmn/files/1534135.pdf",
+    "https://www.utah.gov/pmn/files/1534137.pdf"
+   ],
+   "score": 9,
+   "terms": [
+    "office building",
+    "site plan"
+   ],
+   "parties": [
+    {
+     "role": "representative",
+     "name": "Matt Goodrich Matt Goodrich"
+    },
+    {
+     "role": "representative",
+     "name": "Chief Robert Hooper Chief Robert Hooper"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Matt Goodrich Matt Goodrich",
+    "Chief Robert Hooper Chief Robert Hooper"
+   ],
+   "snippets": [
+    "ectly. F. BUSINESS ITEMS: 1. Discussion and possible action on an MPDO Modification application and Site Plan for Residential Planning Area 4 within the Firelight MPDO. 2. Discussion and possible action on R",
+    "1 PM 12.16.2026 City Council Agenda.pdf Public Information Handout 2026/12/15 04:51 PM 2026.12.04 506-4 FINAL SITE PLAN MPDO.pdf Public Information Handout 2026/12/15 04:52 PM RES.2026.XX Annual Meeting Schedule 2026.pdf",
+    "ctly. F. BUSINESS ITEMS: 1. Discussion and possible action on an MPDO Modification application and Site Plan for Residential Planning Area 4 within the Firelight MPDO. 2. Discussion and possible action on"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "5851312b88493c96",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Weber County Planning Division",
+   "entity": "Weber County",
+   "title": "Administrative Review",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131223.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1533631.pdf"
+   ],
+   "score": 8,
+   "terms": [
+    "design review",
+    "dwelling",
+    "lots",
+    "phase",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [
+    "10 lots"
+   ],
+   "companies": [],
+   "snippets": [
+    "dministrative Items 2.1 UVAP1090326, UVAP2090326, UVAP3090326, UVAP4090326, UVAP5090326: Request for final subdivision approval of Alba Subdivision Phases 1-5, consisting of 38 total lots (each phase has less than 10",
+    "P1090326, UVAP2090326, UVAP3090326, UVAP4090326, UVAP5090326: Request for final subdivision approval of Alba Subdivision Phases 1-5, consisting of 38 total lots (each phase has less than 10 lots) located in the DRR-1 z"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "86bb75d3bfee99f0",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Big Water City Council",
+   "entity": "Big Water",
+   "title": "December Regular Council Meeting",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131125.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1533515.pdf",
+    "https://www.utah.gov/pmn/files/1533517.pdf"
+   ],
+   "score": 12,
+   "terms": [
+    "final plat",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Big Water Municipal Corporation"
+    },
+    {
+     "role": "company",
+     "name": "Mobile Homes"
+    },
+    {
+     "role": "company",
+     "name": "And Motor Homes"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Big Water Municipal Corporation",
+    "Mobile Homes",
+    "And Motor Homes"
+   ],
+   "snippets": [
+    "ssible Action on - Ordinance 16-2026 Amending the Permit and License Fees An Ordinance of Big Water Municipal Corporation, Kane County, Utah, Amending Section 4.04.020 Of the Big Water Municipal Code to Establish Fees for Temporary RV Occup",
+    "Amending Title 15 Of the Big Water Zoning Code Regarding The Location and Limited Use of Mobile Homes, Travel Trailers, Recreational Vehicles, Boats, Camping Trailers, Truck Campers, And Motor Homes; Amending Section 15.24.040; Adding Sect",
+    "le Homes, Travel Trailers, Recreational Vehicles, Boats, Camping Trailers, Truck Campers, And Motor Homes; Amending Section 15.24.040; Adding Sections 15.24.045, 15.24.046, 15.24.047 And 15.24.048; Providing for Severability; And Providing",
+    "justment to make it retroactive to Oct 28, 2026 h) Discussion and Possible Action on - Approving the Amended Final Plat for Lone Rock Views i) Discussion and Possible Action on - Approving Financials and Check Register",
+    "ustment to make it retroactive to Oct 28, 2026 h) Discussion and Possible Action on – Approving the Amended Final Plat for Lone Rock Views i) Discussion and Possible Action on – Approving Financials and Check Register",
+    "stricted Donation For Fire Department Equipment And Supplies 7. PUBLIC HEARING - Amending the Lone Rock View Subdivision Plat - Moving the Placement Of Horse Shoe Bend Drive MEETING CALL TO ORDER- at 1. ROLL CALL",
+    "stricted Donation For Fire Department Equipment And Supplies 7. PUBLIC HEARING - Amending the Lone Rock View Subdivision Plat – Moving the Placement Of Horse Shoe Bend Drive MEETING CALL TO ORDER- at 1. ROLL CAL"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "28ba81d6207dda3c",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Carbon County Redevelopment Agency",
+   "entity": "Carbon County",
+   "title": "Redevelopment Agency mtg",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131163.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1533583.pdf"
+   ],
+   "score": 9,
+   "terms": [
+    "industrial",
+    "school"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Status Hospitality Group"
+    },
+    {
+     "role": "company",
+     "name": "Municipal Building"
+    },
+    {
+     "role": "company",
+     "name": "Carbon County Municipal Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Status Hospitality Group",
+    "Municipal Building",
+    "Carbon County Municipal Building"
+   ],
+   "snippets": [
+    "evelopment and tax increment financing incentive interlocal agreement with Price City for Status Hospitality Group 8 Adjourn as the Carbon County Board of Commissioners and convene as the Municipal Building Authority 9 Public hearing",
+    "itality Group 8 Adjourn as the Carbon County Board of Commissioners and convene as the Municipal Building Authority 9 Public hearing to receive input on the Municipal Building Authority's issuance of not more than $2,250,000 Lease Rev",
+    "Annual Appropriation and Ground Leases, Security and Related Matters 11 Adjourn as the Carbon County Municipal Building Authority and convene as the Carbon County Board of Commissioners 12 Consideration and possible of County Commissi",
+    "parcels: 02-1812-0000, 02-1798-0000, 02-1806-0000, 02-1807-0000, 02-2212-0000 and 02-2215-0000 in the County Industrial Park near Ridge Road 15 Consideration and possible adoption of Resolution # 2026-07, approving a",
+    "terlocal Agreement between Carbon County and the Carbon County Redevelopment Agency for the Lowdermilk Energy Industrial Park Community Reinvestment Project Area 16 Adjourn as the Carbon County Board of Commissioners",
+    "e Price River Water Improvement District, and the Carbon Water Conservancy District for the Lowdermilk Energy Industrial Park Community Reinvestment Project Area 18 Consideration and possible adoption of Resolution #",
+    "between the Carbon County Redevelopment Agency and Intermountain Electronics, Inc. for the Lowdermilk Energy Industrial Park Community Reinvestment Project Area. 19 Adjourn as the Redevelopment Agency of Carbon Count"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "48dfcced9a96de3a",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Millcreek",
+   "title": "Ordinance 26-73, 74, 75, and 76 Summaries",
+   "meetingDate": "2026-12-15",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131141.html",
+   "files": [],
+   "score": 10,
+   "terms": [
+    "condominium",
+    "hotel"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "ROWAN CONDOMINIUMS"
+    },
+    {
+     "role": "applicant",
+     "name": "PEG SLC HIGHLAND DRIVE"
+    }
+   ],
+   "sizes": [
+    "0.33 acres"
+   ],
+   "companies": [
+    "ROWAN CONDOMINIUMS",
+    "PEG SLC HIGHLAND DRIVE"
+   ],
+   "snippets": [
+    "Developing City Center Condominiums. The ordinance established the proposal submitted by ROWAN CONDOMINIUMS, LLC as the highest and best economic return to the city. Ordinance 26-76, Declaring Approximately 0.33 Acres of Real Property L",
+    "se of Developing a City Center Hotel. The ordinance established the proposal submitted by PEG SLC HIGHLAND DRIVE, LLC as the highest and best economic return to the city. The entire ordinance may be found at Millcreek City Hall or online",
+    "at or Near 3210 South Highland Drive, Millcreek, Utah as Surplus, for the Purpose of Developing a City Center Hotel. The ordinance established the proposal submitted by PEG SLC HIGHLAND DRIVE, LLC as the highest and best"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "44ad5b634f761010",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Development Review Committee (DRC)",
+   "entity": "Spanish Fork",
+   "title": "Spanish Fork City - Development Review Committee",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131117.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1533499.pdf"
+   ],
+   "score": 13,
+   "terms": [
+    "industrial",
+    "subdivision",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Spanish Fork Development"
+    },
+    {
+     "role": "company",
+     "name": "Entity Spanish Fork Public Body Development"
+    },
+    {
+     "role": "company",
+     "name": "Library Hall Development"
+    },
+    {
+     "role": "company",
+     "name": "Spanish Fork City Development"
+    },
+    {
+     "role": "company",
+     "name": "File Name Category Date Added Development"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Spanish Fork Development",
+    "Entity Spanish Fork Public Body Development",
+    "Library Hall Development",
+    "Spanish Fork City Development",
+    "File Name Category Date Added Development",
+    "Municipality Entity Spanish Fork Public Body Development",
+    "Community Development",
+    "Agenda Development",
+    "Attachments File Name Category Date Added Development"
+   ],
+   "snippets": [
+    "Website Division of Archives and Records Service 7 /pmn/sitemap/noticeemail/1131117.html Spanish Fork Development Review Committee (DRC) Spanish Fork City - Development Review Committee Spanish Fork City - Development Review Committee Subs",
+    "eview Committee Subscribe to Public Body General Information Government Type Municipality Entity Spanish Fork Public Body Development Review Committee (DRC) Notice Information Add Notice to Calendar Notice Title Spanish Fork City - Developm",
+    "the employment or the provision of services. The public is invited to participate in all Spanish Fork City Development Review Committee. Meetings located at the City Council Chambers at Library Hall, 80 South Main Street, Spanish Fork. If",
+    "otice Last Edited On December 15, 2026 08:00 AM Download Attachments Download Attachments File Name Category Date Added Development Review Committee - Dec 16 2026 - Agenda.pdf Public Information Handout 2026/12/15 08:00 AM Subscribe Subscri",
+    "g the City's Appeal Authority in order to conform with Utah Code. 3. Discussion Item 3.1 Stewart Farms Subdivision Concept Review 3.2 Westridge Business Park Phasing Plan 4. ADJOURN Notice of Special Accomm",
+    "g the City's Appeal Authority in order to conform with Utah Code. 3. Discussion Item 3.1 Stewart Farms Subdivision Concept Review 3.2 Westridge Business Park Phasing Plan 4. ADJOURN",
+    "a property from B-P Business Park to I-1 Light Industrial to accommodate the future development of five flex warehouse buildings. The subject property is located at approximately 3200 North Main Street. 2.2 Mammoth M",
+    "a property from B-P Business Park to I-1 Light Industrial to accommodate the future development of five flex warehouse buildings. The subject property is located at approximately 3200 North Main Street. 2.2 Mammoth"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "a2c3a18301956b31",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning and Zoning",
+   "entity": "Paragonah",
+   "title": "PLANNING AND ZONING COMMITTEE DECEMBER 2026 MEETING",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131161.html",
+   "files": [],
+   "score": 4,
+   "terms": [
+    "conditional use",
+    "master plan",
+    "units"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "3.240 - Marge Cipkar, Town Board Member 6. Discuss Amending Which Type of Permitted Business Uses Require a Conditional Use Permit - Sharrah Brewster, Town Treasurer 7. Work on Paragonah Annexation Policy Update 8. W",
+    "Brewster, Town Treasurer 7. Work on Paragonah Annexation Policy Update 8. Work on Paragonah Transportation Master Plan Update 9. Discuss Planning Commission's Work Items for the Upcoming Year & January Coordination",
+    "Agenda - By Motion 4. Approve Minutes of Oct. 28, 2026 - By Motion 5. Discuss Amending Lot Size for Animal Units Ordinance Title XV 153.240 - Marge Cipkar, Town Board Member 6. Discuss Amending Which Type of Permitt"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "52dc8eec99a744d7",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Bountiful",
+   "title": "Notice of Public Hearing",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131325.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1533749.pdf"
+   ],
+   "score": 7,
+   "terms": [
+    "conditional use",
+    "dwelling",
+    "multi-family",
+    "units"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "genda NOTICE OF PUBLIC HEARING REQUEST To hold a public hearing regarding a Conditional Use Permit for multi-family dwelling units at 92 West Center Street in the Downtown (DN) Zone. CONTACT 801-298-6190 pla"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "abebd23032e1708a",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Public Service Commission",
+   "entity": "Public Service Commission Entity Website https://psc.utah.gov/",
+   "title": "Virtual Technical Conference (25-R318-01, Large-Scale Electric Service Requirements)",
+   "meetingDate": "2027-01-13",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131485.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534089.pdf"
+   ],
+   "score": 8,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "a qualified electric utility or large-scale generation"
+    },
+    {
+     "role": "company",
+     "name": "Tract Capital"
+    },
+    {
+     "role": "company",
+     "name": "Stadion LLC"
+    },
+    {
+     "role": "company",
+     "name": "EDC Venture LLC"
+    },
+    {
+     "role": "company",
+     "name": "Edged Salt Lake City LLC"
+    },
+    {
+     "role": "company",
+     "name": "EDC SLC LandCo LLC"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "a qualified electric utility or large-scale generation",
+    "Tract Capital",
+    "Stadion LLC",
+    "EDC Venture LLC",
+    "Edged Salt Lake City LLC",
+    "EDC SLC LandCo LLC"
+   ],
+   "snippets": [
+    "Briggerman (acbriggerman@hollandhart.com) Thorvald A. Nelson (tnelson@hollandhart.com) Tract Capital Management, LP and NRG Energy Sophie Hayes (sophie.hayes@westernresources.org) Karl Boothman (karl.boothman@westernresources.org) N",
+    "sanger-law.com) Adelaide Hardwick (ellie@sanger-law.com) Sanger Greene, PC Counsel for Stadion LLC Michael Green (michael.green@edged.us) EDC and the Joint Venture Jennifer Reinhardt-Tessmer (jtessmer@kmclaw.com) Kirton McConkie A",
+    "Venture Jennifer Reinhardt-Tessmer (jtessmer@kmclaw.com) Kirton McConkie Attorneys for EDC Venture LLC, Edged Salt Lake City LLC, and EDC SLC LandCo LLC Phillip J. Russell (prussell@jdrslaw.com) JAMES DODGE RUSSELL & STEPHENS, P.C.",
+    "Reinhardt-Tessmer (jtessmer@kmclaw.com) Kirton McConkie Attorneys for EDC Venture LLC, Edged Salt Lake City LLC, and EDC SLC LandCo LLC Phillip J. Russell (prussell@jdrslaw.com) JAMES DODGE RUSSELL & STEPHENS, P.C. Dennis Bartlett (",
+    "mclaw.com) Kirton McConkie Attorneys for EDC Venture LLC, Edged Salt Lake City LLC, and EDC SLC LandCo LLC Phillip J. Russell (prussell@jdrslaw.com) JAMES DODGE RUSSELL & STEPHENS, P.C. Dennis Bartlett (dennis.bartlett@tract.com) Al",
+    "rcially sensitive and appropriately designated regulator access only: credit terms, pricing terms, and other commercial terms related to implementing pricing and credit terms. (8) A rebuttable presumption exists that"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "3a2c7657d1d34801",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Board of Commissioners",
+   "entity": "Carbon County",
+   "title": "Commission Meeting",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131151.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1533573.pdf"
+   ],
+   "score": 9,
+   "terms": [
+    "industrial",
+    "school"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Status Hospitality Group"
+    },
+    {
+     "role": "company",
+     "name": "Municipal Building"
+    },
+    {
+     "role": "company",
+     "name": "Carbon County Municipal Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Status Hospitality Group",
+    "Municipal Building",
+    "Carbon County Municipal Building"
+   ],
+   "snippets": [
+    "evelopment and tax increment financing incentive interlocal agreement with Price City for Status Hospitality Group 8 Adjourn as the Carbon County Board of Commissioners and convene as the Municipal Building Authority 9 Public hearing",
+    "itality Group 8 Adjourn as the Carbon County Board of Commissioners and convene as the Municipal Building Authority 9 Public hearing to receive input on the Municipal Building Authority's issuance of not more than $2,250,000 Lease Rev",
+    "Annual Appropriation and Ground Leases, Security and Related Matters 11 Adjourn as the Carbon County Municipal Building Authority and convene as the Carbon County Board of Commissioners 12 Consideration and possible of County Commissi",
+    "parcels: 02-1812-0000, 02-1798-0000, 02-1806-0000, 02-1807-0000, 02-2212-0000 and 02-2215-0000 in the County Industrial Park near Ridge Road 15 Consideration and possible adoption of Resolution # 2026-07, approving a",
+    "terlocal Agreement between Carbon County and the Carbon County Redevelopment Agency for the Lowdermilk Energy Industrial Park Community Reinvestment Project Area 16 Adjourn as the Carbon County Board of Commissioners",
+    "e Price River Water Improvement District, and the Carbon Water Conservancy District for the Lowdermilk Energy Industrial Park Community Reinvestment Project Area 18 Consideration and possible adoption of Resolution #",
+    "between the Carbon County Redevelopment Agency and Intermountain Electronics, Inc. for the Lowdermilk Energy Industrial Park Community Reinvestment Project Area. 19 Adjourn as the Redevelopment Agency of Carbon Count"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "148253f40a6ade5c",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Town Council",
+   "entity": "Circleville",
+   "title": "Circleville Town Board Meeting",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131463.html",
+   "files": [],
+   "score": 3,
+   "terms": [
+    "conditional use",
+    "school"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [
+    "Economic Development"
+   ],
+   "snippets": [
+    "d Approve Ricki Cannon - Cookbook Sales/Beautification Project Emily Burton - Site Approval Emily Burton - Conditional Use Permit, Business License Discussion and Possible Action: UDOT Sidewalk funding applications (",
+    "Action: UDOT Sidewalk funding applications (Region 4 Safe Sidewalk, due January 11, 2027, and Safe Routes to School, due March 5,2027), including preferred sidewalk locations and local match contribution. Crossing Guar"
+   ],
+   "foundAt": "2026-12-16"
+  },
   {
    "id": "1e9a544a56cb3e47",
    "source": "pdf:orem",
