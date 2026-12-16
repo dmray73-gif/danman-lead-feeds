@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:06:18.513219Z",
+ "updated": "2026-12-16T20:18:12.408790Z",
  "report": {
   "arcgis:provo-current-projects": {
    "items": 0,
@@ -22,11 +22,11 @@
    "ok": true
   },
   "pmn": {
-   "items": 14,
+   "items": 5,
    "ok": true
   }
  },
- "newToday": 14,
+ "newToday": 5,
  "items": [
   {
    "id": "fac5189cee3828c5",
@@ -564,6 +564,330 @@
    "snippets": [
     "d Approve Ricki Cannon - Cookbook Sales/Beautification Project Emily Burton - Site Approval Emily Burton - Conditional Use Permit, Business License Discussion and Possible Action: UDOT Sidewalk funding applications (",
     "Action: UDOT Sidewalk funding applications (Region 4 Safe Sidewalk, due January 11, 2027, and Safe Routes to School, due March 5,2027), including preferred sidewalk locations and local match contribution. Crossing Guar"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "12654bb36f713468",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Toquerville City Council",
+   "entity": "Toquerville",
+   "title": "Notice of Intent to Prepare an Impact Fee Facilities Plan and Impact Fee Analysis",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131645.html",
+   "files": [],
+   "score": 4,
+   "terms": [
+    "office building"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Toquerville City Office Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Toquerville City Office Building"
+   ],
+   "snippets": [
+    "lle City website at www.toquerville.utah.gov, and posted at the following locations: - Toquerville City Office Building, 212 N. Toquer Blvd. - Westfield Road Kiosk - Cholla Creek Kiosk - Trail Ridge Estates Park Kiosk Posted Decemb",
+    "rville City website at www.toquerville.utah.gov, and posted at the following locations: - Toquerville City Office Building, 212 N. Toquer Blvd. - Westfield Road Kiosk - Cholla Creek Kiosk - Trail Ridge Estates Park"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "d0d2a7c60c3522c5",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Land Use Authority",
+   "entity": "Brigham City",
+   "title": "Land Use Authority, 12-21-2026",
+   "meetingDate": "2026-12-21",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131573.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534277.pdf",
+    "https://www.utah.gov/pmn/files/1534357.pdf"
+   ],
+   "score": 13,
+   "terms": [
+    "final plat",
+    "lots",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Brigham City Land Use Authority Land"
+    },
+    {
+     "role": "company",
+     "name": "Entity Brigham City Public Body Land"
+    },
+    {
+     "role": "company",
+     "name": "Calendar Notice Title Land"
+    },
+    {
+     "role": "company",
+     "name": "Brigham City Corporation"
+    },
+    {
+     "role": "company",
+     "name": "Galloway Company"
+    },
+    {
+     "role": "company",
+     "name": "Young Estate LLC"
+    },
+    {
+     "role": "company",
+     "name": "Parson Companies"
+    },
+    {
+     "role": "company",
+     "name": "Brigham City Corp"
+    }
+   ],
+   "sizes": [
+    "5.88 acres"
+   ],
+   "companies": [
+    "Brigham City Land Use Authority Land",
+    "Entity Brigham City Public Body Land",
+    "Calendar Notice Title Land",
+    "Brigham City Corporation",
+    "Galloway Company",
+    "Young Estate LLC",
+    "Parson Companies",
+    "Brigham City Corp",
+    "Economic Development",
+    "A Galloway Company"
+   ],
+   "snippets": [
+    "bsite Division of Archives and Records Service 6467 /pmn/sitemap/noticeemail/1131573.html Brigham City Land Use Authority Land Use Authority, 12-21-2026 Land Use Authority, 12-21-2026 Subscribe to Public Body General Information Government",
+    "ity, 12-21-2026 Subscribe to Public Body General Information Government Type Municipality Entity Brigham City Public Body Land Use Authority Notice Information Add Notice to Calendar Notice Title Land Use Authority, 12-21-2026 Notice Type(s",
+    "ality Entity Brigham City Public Body Land Use Authority Notice Information Add Notice to Calendar Notice Title Land Use Authority, 12-21-2026 Notice Type(s) Notice, Meeting Event Start Date & Time December 21, 2026 10:00 AM Desc",
+    "First Amendment, Amending Lot 8 & Lot 9 / Approximately 200 South and Power Plant Road / Brigham City Corporation In compliance with the Americans with Disabilities Act, persons needing auxiliary communicative aids and services for this m",
+    "nd Final Plat / Crystal Subdivision 9 / Main Street and 400 South / Katie Pierce, AWA, A Galloway Company 10 11 Disclosure 12 13 Before considering the application, Mr. Kotter disclosed that he previously worked for 14 Flying J, kne",
+    "rik development. He identified a minor boundary adjustment 24 involving a portion of the Young Estate LLC property that would be incorporated into Lot 25 1. He also noted that easement and cross-access provisions would need to be addresse",
+    "the October 26, 2026, Land Use Authority meeting. 7 8 Application #26-104 / No-Dedication Preliminary and Final Plat / Crystal Subdivision 9 / Main Street and 400 South / Katie Pierce, AWA, A Galloway Company 10 1",
+    "1.Approval of the November 23, 2026 Land Use Authority Meeting Minutes Action Items 1.Application #26-113 / Subdivision Amendment / Staker Parson - Brigham City Parcel Re-Alignment Subdivision First Amendment, Amending",
+    "ction Items 1.Application #26-113 / Subdivision Amendment / Staker Parson - Brigham City Parcel Re-Alignment Subdivision First Amendment, Amending Lot 8 & Lot 9 / Approximately 200 South and Power Plant Road / Brigham C",
+    "Approval of the November 23, 2026 Land Use Authority Meeting Minutes Action Items 1. Application #26-113 / Subdivision Amendment / Staker Parson – Brigham City Parcel Re-Alignment Subdivision First Amendment, Amendin"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "e1acdef887341675",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Hurricane",
+   "title": "Hurricane City Council",
+   "meetingDate": "2026-12-17",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131587.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534337.pdf"
+   ],
+   "score": 27,
+   "terms": [
+    "church",
+    "commercial",
+    "conditional use",
+    "industrial",
+    "master plan",
+    "mixed-use",
+    "office building",
+    "phase",
+    "school",
+    "subdivision",
+    "units",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "December 10th. 45 Weston Walker stated that"
+    },
+    {
+     "role": "applicant",
+     "name": "Mayor Fawcett"
+    },
+    {
+     "role": "applicant",
+     "name": "Historical Preservation Committee"
+    },
+    {
+     "role": "company",
+     "name": "Airport Land"
+    },
+    {
+     "role": "company",
+     "name": "Planned Community Existing Development"
+    },
+    {
+     "role": "company",
+     "name": "Single Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Airport Capital"
+    },
+    {
+     "role": "company",
+     "name": "Hurricane City Office Building"
+    },
+    {
+     "role": "company",
+     "name": "FactSet Research Systems Inc"
+    },
+    {
+     "role": "company",
+     "name": "National Association Corporate Trust"
+    },
+    {
+     "role": "company",
+     "name": "Metered Customers Residential"
+    }
+   ],
+   "sizes": [
+    "5.81 acres",
+    "40 acre",
+    "1.6 acre",
+    "5,000 square feet",
+    "40 acres",
+    "7.81 acres"
+   ],
+   "companies": [
+    "December 10th. 45 Weston Walker stated that",
+    "Mayor Fawcett",
+    "Historical Preservation Committee",
+    "Airport Land",
+    "Planned Community Existing Development",
+    "Single Family Residential",
+    "Airport Capital",
+    "Hurricane City Office Building",
+    "FactSet Research Systems Inc",
+    "National Association Corporate Trust",
+    "Metered Customers Residential"
+   ],
+   "snippets": [
+    "of Resolution 2026-40 Appointing Brian Hinton to the Historical Preservation Committee - Mayor Fawcett 8. Consideration and possible approval of Resolution 2026-41 Approving an Interlocal Agreement between Washington County and Hurricane",
+    "Consideration and possible approval of Resolution 2026-40 Appointing Brian Hinton to the Historical Preservation Committee - Mayor Fawcett 8. Consideration and possible approval of Resolution 2026-41 Approving an Interlocal Agreement betw",
+    "garding the Airport Board 3. Consideration and possible approval of an assignment of the Airport Land Lease for hangar pad 4 South 1 East from Candice McKay to Joel T. LaBorde 4. Consideration and possible approval of Resolution 2026-39 a",
+    "irport – Mike Vercimak 248 Mike Vercimak stated it was time for the annual update to the Airport Capital Improvement 249 Plan. He explained that the only change was that the 2026 project had been removed and a 250 project for 2036 had be",
+    "g Ordinance was presented at a regular meeting of the Hurricane City Council held at the Hurricane City Office Building on the 17th day of December 2026. Whereupon a motion to adopt and approve said Resolution was made by ________________",
+    "Bankers Association. CUSIP data herein is provided by CUSIP Global Services, managed by FactSet Research Systems Inc. on behalf of The American Bankers Association. This information is not intended to create a database and does not serv",
+    "e communities that offer a mixture of housing types and supporting uses such as neighborhood and supporting commercial uses, offices, churches, schools, and parks. Development in this designation should take into acco",
+    "roposed zoning is consistent with the Planned Community designation which supports a mixture of residential, commercial and industrial uses. • Is the proposed amendment harmonious with the overall character of existin",
+    "abilitation/treatment facility ■ Residential facility for troubled youth ■ Transitional housing facility ○ Commercial Uses ■ Vocational school ■ Agricultural sales and service ■ Business equipment rental ■ Conveni",
+    "school ■ Agricultural sales and service ■ Business equipment rental ■ Convenience store and gas station ■ Commercial kennel ■ Liquor store ■ Vehicle repair/rentals/sales ■ Storage units ○ Industrial Uses ■ Manuf"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "b14390033aa33c8e",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Clinton",
+   "title": "City Council Meeting - Special Time 6:00 PM",
+   "meetingDate": "2026-12-22",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131545.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534205.pdf"
+   ],
+   "score": 21,
+   "terms": [
+    "commercial",
+    "data center",
+    "dwelling",
+    "master plan",
+    "medical",
+    "new construction",
+    "phase",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "GRAMA"
+    },
+    {
+     "role": "company",
+     "name": "Clinton City Corporation"
+    },
+    {
+     "role": "company",
+     "name": "Professional Development"
+    },
+    {
+     "role": "company",
+     "name": "JUB Engineering"
+    },
+    {
+     "role": "company",
+     "name": "JUB Engineers"
+    },
+    {
+     "role": "company",
+     "name": "Transportation Engineers"
+    },
+    {
+     "role": "company",
+     "name": "FEE SCHEDULE The Community Development"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "GRAMA",
+    "Clinton City Corporation",
+    "Professional Development",
+    "JUB Engineering",
+    "JUB Engineers",
+    "Transportation Engineers",
+    "FEE SCHEDULE The Community Development"
+   ],
+   "snippets": [
+    "an $4 million over seven years. Mayor Dougherty also raised concerns about the volume of GRAMA requests received by the Police Department, including requests generated through artificial intelligence. She reiterated her support for an ad",
+    "to Finance under City reporting procedures. Ordinary commuting is excluded. Section 4: Professional Development Each year the City shall budget for and pay reasonable registration, travel, lodging and meal expenses for one national pro",
+    "review the study findings and provide feedback in preparation for the January meeting. JUB Engineering Presentation Matthew Crump and Bryce Wilcox, JUB Engineers, presented the transportation utility fee analysis. Mr. Crump explained t",
+    "n for the January meeting. JUB Engineering Presentation Matthew Crump and Bryce Wilcox, JUB Engineers, presented the transportation utility fee analysis. Mr. Crump explained that the fee would provide dedicated funding for transportation",
+    "age daily trips based on land use. Residential properties were separated into attached and detached housing; commercial and institutional properties were grouped by estimated trips. A trip represents a one-way arrival",
+    "on City Council Work Session Minutes December 8, 2026 Clinton City • Work Session Minutes | Page 2 that commercial categories use ranges and representative trip counts, with smaller ranges for lower- volume busines",
+    "and representative trip counts, with smaller ranges for lower- volume businesses. The proposed schedule caps commercial assessments at 3,000 trips; Walmart, estimated at approximately 11,000 daily trips, was cited as a",
+    "storm drain and property tax obligations. City Manager Cahoon expressed concern about the impact on larger commercial users and suggested considering a higher initial residential rate with a lower commercial rate. Co"
+   ],
+   "foundAt": "2026-12-16"
+  },
+  {
+   "id": "b4b6f7520292ade5",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Pleasant View",
+   "title": "Adopted Ordinances",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131657.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534555.pdf",
+    "https://www.utah.gov/pmn/files/1534557.pdf",
+    "https://www.utah.gov/pmn/files/1534559.pdf",
+    "https://www.utah.gov/pmn/files/1534561.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "site plan",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "7 & 18-Subdivison Approvals & Update Procedures.pdf Other 2026/12/16 01:02 PM Ordinance 2026-35-Subdivision & Site Plan Checklists.pdf Other 2026/12/16 01:02 PM Ordinance 2026-36-Appeal Authority.pdf Other 2026/12/16 01:",
+    "-Amend Title 17 & 18-Subdivison Approvals & Update Procedures.pdf Other 2026/12/16 01:02 PM Ordinance 2026-35-Subdivision & Site Plan Checklists.pdf Other 2026/12/16 01:02 PM Ordinance 2026-36-Appeal Authority.pdf Other"
    ],
    "foundAt": "2026-12-16"
   },
