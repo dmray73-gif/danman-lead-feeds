@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:18:12.408790Z",
+ "updated": "2026-12-17T16:48:18.122765Z",
  "report": {
   "arcgis:provo-current-projects": {
    "items": 0,
@@ -22,12 +22,384 @@
    "ok": true
   },
   "pmn": {
-   "items": 5,
+   "items": 7,
    "ok": true
   }
  },
- "newToday": 5,
+ "newToday": 7,
  "items": [
+  {
+   "id": "e0df9a073ea2d5ad",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Francis",
+   "title": "Public Notice",
+   "meetingDate": "2026-12-12",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131697.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534713.pdf"
+   ],
+   "score": 8,
+   "terms": [
+    "commercial",
+    "hotel",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "company (including its designee, successors and assigns, the 'Lender'). R E C ITAL S: l. Pursuant to the Commercial Property Assessed Clean Energy Act, Title 1 1 Chapter 42a, Utah Code Annotated 1953, as amended (t",
+    "c-1 EXHIBIT D C-PACE Improvements to be Financed PACE PACE PACE PACE PACE EEM Applicable Hard Cost Hotel Applicable Hard Cost Mixed use Applicable Hard Cost - Pad 1 Applicable Applicable Hard Cost To",
+    "AGREEMENT (this 'Agreement') is entered into this December 21, 2026, between FRANCIS CITY, UTAH, a political subdivision duly organized and validly existing under the laws of the State of Utah (the 'Local Entity') and C",
+    "esentations and Warranties of the City. The Local Entity represents and warrants that: (a) It is a political subdivision duly organized and validly existing under the laws of the State of Utah; (b) the execution and de"
+   ],
+   "foundAt": "2026-12-17"
+  },
+  {
+   "id": "3a154bfeb805c7af",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Alcoholic Beverage Services Commission",
+   "entity": "Alcoholic Beverage Services Commission > Department of Alcoholic Beverage Services",
+   "title": "Commission Meeting",
+   "meetingDate": "2026-12-18",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131711.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534733.pdf"
+   ],
+   "score": 15,
+   "terms": [
+    "hotel",
+    "industrial",
+    "office building",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Multi-Agency State Office Building"
+    },
+    {
+     "role": "company",
+     "name": "Mis Tres Morenas Market LLC"
+    },
+    {
+     "role": "company",
+     "name": "Wasatch Product Development"
+    },
+    {
+     "role": "company",
+     "name": "Kan Kun Inc"
+    },
+    {
+     "role": "company",
+     "name": "Feldman's Deli LLC"
+    },
+    {
+     "role": "company",
+     "name": "Steve's Steakhouse Inc"
+    },
+    {
+     "role": "company",
+     "name": "Deli LLC"
+    },
+    {
+     "role": "company",
+     "name": "Steakhouse Inc"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Multi-Agency State Office Building",
+    "Mis Tres Morenas Market LLC",
+    "Wasatch Product Development",
+    "Kan Kun Inc",
+    "Feldman's Deli LLC",
+    "Steve's Steakhouse Inc",
+    "Deli LLC",
+    "Steakhouse Inc"
+   ],
+   "snippets": [
+    "ALCOHOLIC BEVERAGE SERVICES COMMISSION MEETING Friday, December 18, 2026 - 10:00 am Multi-Agency State Office Building 195 North 1950 West, Salt Lake City, Utah [Commissioners may participate virtually] PLEASE NOTE: The anchor",
+    "ctober 15, 2026) (2) Holiday Oil #51, Nephi (purchase agreement December 1, 2026) (3) Mis Tres Morenas Market LLC, Santaquin (purchase agreement November 12, 2026) New Applicants: (1) Double",
+    "fe's Hotel Moab, Moab (conditional) g. Special Use Permit New Applicant: (1) Wasatch Product Development, Draper City (industrial or manufacturing) h. Restaurant Limited-Service",
+    "(conditional) (violation history) (3) Five Iron Golf, Salt Lake City (conditional) (4) Kan Kun Inc, Beaver (5) Urban Kitchen, Pleasant Grove (conditional) (violation history) (6) Hamachi, Millcreek (7) Feldman's Deli LLC, Salt Lake",
+    "n Kitchen, Pleasant Grove (conditional) (violation history) (6) Hamachi, Millcreek (7) Feldman's Deli LLC, Salt Lake City (conditional) (will surrender their restaurant limited-service license upon approval) (8) Longhorn Steakhouse",
+    "City (conditional) (will surrender their bar establishment license upon approval) (13) Steve's Steakhouse Inc., Richfield 12. LICENSE APPLICATIONS CONSIDERATION ITEMS: (Rob Hansen) [action item] a. Bar Establishment Extended",
+    "November 12, 2026) New Applicants: (1) Doubletree Suites by Hilton Hotel Salt Lake City Downtown (conditional) (2) Walmart #4349, West Haven (conditional) (3) Walmart",
+    "(1) Eight Settlers, Salt Lake City (type 5) (2) Ken Garff University Club, Salt Lake City (type 4) f. Hotel License Change of Ownership: (1) Doubletree Suites by Hilton Hotel, Salt Lake City (conditional) (pur",
+    "ity Club, Salt Lake City (type 4) f. Hotel License Change of Ownership: (1) Doubletree Suites by Hilton Hotel, Salt Lake City (conditional) (purchase agreement August 24, 2026) New Applicant: (1) Wolfe's Hotel",
+    "lton Hotel, Salt Lake City (conditional) (purchase agreement August 24, 2026) New Applicant: (1) Wolfe's Hotel Moab, Moab (conditional) g. Special Use Permit New Applicant: (1) Wasatch Product Developme"
+   ],
+   "foundAt": "2026-12-17"
+  },
+  {
+   "id": "7fa2676396e49c05",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Aurora",
+   "title": "City Council Meeting",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131673.html",
+   "files": [],
+   "score": 4,
+   "terms": [
+    "office building"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Aurora City Office Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Aurora City Office Building"
+   ],
+   "snippets": [
+    ", the Aurora City Council will hold their regularly scheduled City Council meeting at the Aurora City Office Building located at 20 S. 120 E. Aurora, UT at 7:00 pm. City Council Meeting Agenda- Expression of choice: Cory Johnson Roll C",
+    "21, 2026, the Aurora City Council will hold their regularly scheduled City Council meeting at the Aurora City Office Building located at 20 S. 120 E. Aurora, UT at 7:00 pm. City Council Meeting Agenda- Expression of"
+   ],
+   "foundAt": "2026-12-17"
+  },
+  {
+   "id": "d517fc8c087ce146",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Bountiful",
+   "title": "Annual Comprehensive Financial Report for the Fiscal Year Ended June 30, 2026",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131741.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534833.pdf"
+   ],
+   "score": 19,
+   "terms": [
+    "commercial",
+    "industrial",
+    "lots",
+    "master plan",
+    "medical",
+    "phase",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Major Capital"
+    },
+    {
+     "role": "company",
+     "name": "Capital Project Fund Analysis The Capital"
+    },
+    {
+     "role": "company",
+     "name": "Significant Capital"
+    },
+    {
+     "role": "company",
+     "name": "Long-Term Financing Activity Capital"
+    },
+    {
+     "role": "company",
+     "name": "Bountiful City Capital"
+    },
+    {
+     "role": "company",
+     "name": "Governmental Business-type Activities Activities Totals Land"
+    },
+    {
+     "role": "company",
+     "name": "Operating Capital"
+    },
+    {
+     "role": "company",
+     "name": "Other Total Capital"
+    },
+    {
+     "role": "company",
+     "name": "Cash Flows From Capital"
+    },
+    {
+     "role": "company",
+     "name": "Related Financing Activities Capital"
+    },
+    {
+     "role": "company",
+     "name": "Total Investments"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Major Capital",
+    "Capital Project Fund Analysis The Capital",
+    "Significant Capital",
+    "Long-Term Financing Activity Capital",
+    "Bountiful City Capital",
+    "Governmental Business-type Activities Activities Totals Land",
+    "Operating Capital",
+    "Other Total Capital",
+    "Cash Flows From Capital",
+    "Related Financing Activities Capital",
+    "Total Investments",
+    "Public Safety Building"
+   ],
+   "snippets": [
+    "Schedule of Revenues, Expenditures, and Changes in Fund Balances - Budget and Actual - Major Capital Projects Fund .................................................................. 84 Schedule of Revenues, Expenditures, and Changes i",
+    "crease of $948,273, Golf Course increase of $605,055, and Cemetery increase of $28,842. Significant Capital Asset and Long-Term Financing Activity Capital assets The City's investment in capital assets for its governmental and business",
+    "sets 113,155,240$ 112,797,102$ 136,365,664$ 130,126,628$ 249,520,904$ 242,923,730$ Bountiful City Capital Assets (Net of depreciation & amortization) Governmental Activities Business-type Activities Total Governmental Business-type A",
+    "2026 The notes to the financial statements are an integral part of this statement. 25 Operating Capital Charges for Grants and Grants and Governmental Business-type Functions/Programs Expenses Services Contributions Contributions Activ",
+    "- Net cash flows from non-capital financing activities - - (3,249,556) - - (3,249,556) - Cash Flows From Capital and Related Financing Activities Capital contributions - 189,236 435,989 - 10,741 635,966 - Purchase of capital assets (2,619,",
+    "of deposit 2,169,889 1 2,169,889 N/A 2.08 Corporate bonds 45,628,209 1 45,628,209 A 1.33 Total Investments 101,288,013$ 101,288,013$ 1.61 (1) Ratings are provided, where applicable, to indicate associated credit risk. N/A indicates rating",
+    "residential community. The City is host to a large regional hospital, two specialty hospitals, some sizable commercial companies, car dealerships and professional firms. Long-term financial planning Bountiful prides",
+    "ross its utilities.  The Sanitation charge for service revenues had an overall increase of $378,362 (8.51%). Commercial collections at the Landfill were the primary reason for the increase. Commercial collections incre",
+    "crease of $378,362 (8.51%). Commercial collections at the Landfill were the primary reason for the increase. Commercial collections increased by $201,035 due to a rate increase of $10 (25%).  The fiscal year 2026 Golf",
+    "orresponding increases for larger residential loads. A new $10 unsecured-load fee applies to residential and commercial loads.  Commercial refuse collection charges increased from $50 to $55 per month for a 1.5-cubic-"
+   ],
+   "foundAt": "2026-12-17"
+  },
+  {
+   "id": "8491e81f1d74c135",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Centerville",
+   "title": "Ordinance No. 2026-26 Wildland-Urban Interface Area Landscaping",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131731.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534809.pdf"
+   ],
+   "score": 16,
+   "terms": [
+    "commercial",
+    "industrial",
+    "mixed use",
+    "multifamily"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Persons"
+    },
+    {
+     "role": "company",
+     "name": "Water- Efficient Landscaping Design"
+    },
+    {
+     "role": "company",
+     "name": "Single- Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Landscaping Design"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Persons",
+    "Water- Efficient Landscaping Design",
+    "Single- Family Residential",
+    "Landscaping Design"
+   ],
+   "snippets": [
+    "ids and services for all those citizens in need of assistance, including hearing devices. Persons requesting these accommodations for City-sponsored public meetings, services, programs, or events should call Bryce King, Administrative Servi",
+    "dards\" of the Centerville Zoning Code is hereby amended as follows: AMENDMENT 12. 51. 075 Water- Efficient Landscaping Design Standards a) Water- Efficient Landscaping Design. In all zones and for all development types, when landscaping des",
+    "eas and all landscaped areas shall be watered with secondary irrigation water service. c) Single- Family Residential Zones. Single- family residential development shall be subject to the lawn and turf restrictions set forth in CZC 12. 51. 0",
+    "terville Zoning Code is hereby amended as follows: AMENDMENT 12. 51. 075 Water- Efficient Landscaping Design Standards a) Water- Efficient Landscaping Design. In all zones and for all development types, when landscaping designs are submitte",
+    "is encouraged to incorporate the Water- Efficient Landscaping Design Standards set forth in this Section. d) Commercial, Industrial, Public Facility, and Multifamily Zones. For all commercial, industrial, public facilit",
+    "andards set forth in this Section. d) Commercial, Industrial, Public Facility, and Multifamily Zones. For all commercial, industrial, public facility, mixed use, specialty, overlay, and multifamily developments, landscap",
+    "mercial, Industrial, Public Facility, and Multifamily Zones. For all commercial, industrial, public facility, mixed use, specialty, overlay, and multifamily developments, landscaping designs shall comply with the landsca",
+    "cient Landscaping Design Standards set forth in this Section. d) Commercial, Industrial, Public Facility, and Multifamily Zones. For all commercial, industrial, public facility, mixed use, specialty, overlay, and multifa"
+   ],
+   "foundAt": "2026-12-17"
+  },
+  {
+   "id": "7e9231c081f1391a",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Centerville",
+   "title": "Ordinance No. 2026-25 Political Signs",
+   "meetingDate": "2026-12-16",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131729.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1534803.pdf"
+   ],
+   "score": 13,
+   "terms": [
+    "commercial",
+    "industrial",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "owner",
+     "name": "12. 54. 104"
+    },
+    {
+     "role": "applicant",
+     "name": "Persons"
+    },
+    {
+     "role": "company",
+     "name": "Centerville Public Works Building"
+    }
+   ],
+   "sizes": [
+    "16 square feet",
+    "32 square feet",
+    "75 square feet",
+    "25 square feet"
+   ],
+   "companies": [
+    "12. 54. 104",
+    "Persons",
+    "Centerville Public Works Building"
+   ],
+   "snippets": [
+    "VARIOUS PROVISIONS OF CZC 12. 54 ( SIGNS) OF THE CENTERVILLE ZONING CODE AND ENACTING CZC 12. 54. 104 OF THE SAME REGARDING POLITICAL SIGNS AND ALLOWING POLITICAL SIGNS IN PARKSTRIPS IN ACCORDANCE WITH REQUIREMENTS OF STATE LAW WHEREAS, the",
+    "ids and services for all those citizens in need of assistance, including hearing devices. Persons requesting these accommodations for City-sponsored public meetings, services, programs, or events should call Bryce King, Administrative Servi",
+    "in any logos, trademarks, or company slogans, or any obscene message or images. 2) Murals shall be allowed on commercial buildings located within the Commercial- Medium ( C- M) Zone. 3) Murals may not be painted on build",
+    "gans, or any obscene message or images. 2) Murals shall be allowed on commercial buildings located within the Commercial- Medium ( C- M) Zone. 3) Murals may not be painted on buildings that are on the National Register o",
+    "d on a lot or parcel as provided below and shall not require a sign permit. Such signs may include any lawful commercial or non- commercial message. 1) Agricultural or residential zones: Any type or number of signs provi",
+    "l as provided below and shall not require a sign permit. Such signs may include any lawful commercial or non- commercial message. 1) Agricultural or residential zones: Any type or number of signs provided: A) The total a"
+   ],
+   "foundAt": "2026-12-17"
+  },
+  {
+   "id": "bf69211ff6426207",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Pleasant Grove",
+   "title": "Planning Commission Meeting Agenda",
+   "meetingDate": "2026-12-17",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131791.html",
+   "files": [],
+   "score": 5,
+   "terms": [
+    "commercial",
+    "site plan"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [
+    "Community Development"
+   ],
+   "snippets": [
+    "ve Boulevard (Sam White's Lane Neighborhood) Public Hearing to consider the request of Mark Hampton for a commercial site plan for a commercial retail building located at 1288 W Pleasant Grove Boulevard in The Grove",
+    "Lane Neighborhood) Public Hearing to consider the request of Mark Hampton for a commercial site plan for a commercial retail building located at 1288 W Pleasant Grove Boulevard in The Grove - Commercial Sales Subdistr",
+    "mmercial site plan for a commercial retail building located at 1288 W Pleasant Grove Boulevard in The Grove - Commercial Sales Subdistrict. (Administrative Item) 2. Public Hearing: Site Plan - Located at 1262 W Pleas",
+    "ve Boulevard (Sam White's Lane Neighborhood) Public Hearing to consider the request of Mark Hampton for a commercial site plan for a commercial retail building located at 1262 W Pleasant Grove Boulevard in The Grove"
+   ],
+   "foundAt": "2026-12-17"
+  },
   {
    "id": "fac5189cee3828c5",
    "source": "pmn",
