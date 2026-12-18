@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:48:18.122765Z",
+ "updated": "2026-12-18T16:31:37.734471Z",
  "report": {
   "arcgis:provo-current-projects": {
    "items": 0,
@@ -22,12 +22,333 @@
    "ok": true
   },
   "pmn": {
-   "items": 7,
+   "items": 5,
    "ok": true
   }
  },
- "newToday": 7,
+ "newToday": 5,
  "items": [
+  {
+   "id": "af193bc552b4a7cb",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Morgan County Planning Commission",
+   "entity": "Morgan County",
+   "title": "Text Amendment - Final Title Report 155.415(N)(7)",
+   "meetingDate": "2027-01-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131935.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535273.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "final plat",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "County Code § 155.415(N)(7). The amendment would change the 30-day title report requirement from the time of final plat recordation to the time the report is submitted as part of the initial application, and allow Count",
+    "5:00 PM Description/Agenda NOTICE OF PUBLIC HEARING MORGAN COUNTY PLANNING COMMISSION Title Reports for Subdivision Plats and Plat Amendments - Code Text Amendment NOTICE IS HEREBY GIVEN that the Morgan County P"
+   ],
+   "foundAt": "2026-12-18"
+  },
+  {
+   "id": "9c25aa4ad89b74d9",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Nibley",
+   "title": "Nibley City Planning and Zoning Commission Meeting December 17, 2026",
+   "meetingDate": "2026-12-17",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131993.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535437.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "conditional use",
+    "industrial"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "Approval of the November 12, 2026, Meeting Minutes and the Current Agenda 3. Discussion and Consideration: Conditional Use Permit for RedDot Records, an Artisan Shop, Located at 3260 S 1525 W 4. Staff Report and Ac",
+    ": Approval of the November 12, 2026, Meeting Minutes and the Current Agenda 3. Discussion and Consideration: Conditional Use Permit for RedDot Records, an Artisan Shop, Located at 3260 S 1525 W 4. Staff Report and Act",
+    "Report December 17, 2026 Agenda Item #3: RedDot Records CUP Description Discussion & Consideration: Conditional Use Permit for RedDot Records, an Artisan Shop, Located at 3260 S 1525 W Action Type Administra",
+    "rtisan Shop, Located at 3260 S 1525 W Action Type Administrative Recommendation Recommend approval for a Conditional Use Permit for RedDot Records, an Artisan Shop, Located at 3260 S 1525 W Reviewed By City Plann"
+   ],
+   "foundAt": "2026-12-18"
+  },
+  {
+   "id": "9e12f6cc05e40f46",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Nibley City Planning and Zoning Commission",
+   "entity": "Nibley",
+   "title": "Nibley City Planning and Zoning Commission Meeting December 17, 2026",
+   "meetingDate": "2026-12-17",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131995.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535445.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "conditional use",
+    "industrial"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "Approval of the November 12, 2026, Meeting Minutes and the Current Agenda 3. Discussion and Consideration: Conditional Use Permit for RedDot Records, an Artisan Shop, Located at 3260 S 1525 W 4. Staff Report and Ac",
+    ": Approval of the November 12, 2026, Meeting Minutes and the Current Agenda 3. Discussion and Consideration: Conditional Use Permit for RedDot Records, an Artisan Shop, Located at 3260 S 1525 W 4. Staff Report and Act",
+    "Report December 17, 2026 Agenda Item #3: RedDot Records CUP Description Discussion & Consideration: Conditional Use Permit for RedDot Records, an Artisan Shop, Located at 3260 S 1525 W Action Type Administra",
+    "rtisan Shop, Located at 3260 S 1525 W Action Type Administrative Recommendation Recommend approval for a Conditional Use Permit for RedDot Records, an Artisan Shop, Located at 3260 S 1525 W Reviewed By City Plann"
+   ],
+   "foundAt": "2026-12-18"
+  },
+  {
+   "id": "13184390774cbb62",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Apple Valley",
+   "title": "Planning Commission - Hearing Notice",
+   "meetingDate": "2027-01-12",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131875.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535125.pdf",
+    "https://www.utah.gov/pmn/files/1535127.pdf"
+   ],
+   "score": 29,
+   "terms": [
+    "assisted living",
+    "clinic",
+    "commercial",
+    "conditional use",
+    "dwelling",
+    "hotel",
+    "industrial",
+    "lots",
+    "medical",
+    "school",
+    "site plan",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Hearing Notice Notice Tags Land"
+    },
+    {
+     "role": "company",
+     "name": "SF Single Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Apple Valley Land"
+    },
+    {
+     "role": "company",
+     "name": "Metal Building"
+    },
+    {
+     "role": "company",
+     "name": "Protection Of Adjoining Residential"
+    },
+    {
+     "role": "company",
+     "name": "Farm Building"
+    },
+    {
+     "role": "company",
+     "name": "Maximum Building"
+    },
+    {
+     "role": "company",
+     "name": "Front Side Rear Accessory Building"
+    },
+    {
+     "role": "company",
+     "name": "Accessory Building"
+    },
+    {
+     "role": "company",
+     "name": "Zones Development"
+    }
+   ],
+   "sizes": [
+    "800 sq. ft",
+    "0.25 acre",
+    "2.5 acres",
+    "1.20 acre",
+    "1.25 acre",
+    "5 acres"
+   ],
+   "companies": [
+    "Hearing Notice Notice Tags Land",
+    "SF Single Family Residential",
+    "Apple Valley Land",
+    "Metal Building",
+    "Protection Of Adjoining Residential",
+    "Farm Building",
+    "Maximum Building",
+    "Front Side Rear Accessory Building",
+    "Accessory Building",
+    "Zones Development",
+    "P P P N P P Building",
+    "P P N P P Metal Building",
+    "Maximum Building Coverage Maximum Accessory Building"
+   ],
+   "snippets": [
+    "g Commission Notice Information Add Notice to Calendar Notice Title Planning Commission - Hearing Notice Notice Tags Land Use Notice Type(s) Notice, Hearing Event Start Date & Time January 12, 2027 06:00 PM Description/Agenda PLA",
+    "Zone. 3. Ordinance O-2027-02, Amend Title 10.10.050 RE Rural Estates Zone and 10.10.060 SF Single Family Residential Zone. 4. Ordinance O-2027-04, Amend Title 10.10.020 A Agricultural Zone. Interested persons are encouraged to attend pu",
+    "State of Utah, as follows: SECTION 1: AMENDMENT “10.10.030 C Commercial Zones” of the Apple Valley Land Use is hereby amended as follows: BEFORE AMENDMENT 10.10.030 C Commercial Zones A . Purpose: 1 . C-1 Convenience Commercial Zone:",
+    "r store N P P Locksmith N P P Lodge or social hall N P P Lodging Hotel, Motel N P P N P P Metal Building C C C N N P Manufactured home sales lot and service N P P Medical office N P P Monument works and sales N N P Mortuary N P P N P P Musi",
+    "g fence or wall which will prevent the facility from being seen from a public street. 4 . Protection Of Adjoining Residential Property: Where a commercial development adjoins any lot or parcel of ground in any residential zone, there shall",
+    "ted to a height greater than thirty five (35') feet without a conditional use permit. E . Farm Building Regulations: Farm Building Setbacks in Feet Front Side Rear 25 25 25 (25' setback on comer and street side lots) F . Modifying Regulatio",
+    "alley. Public Hearing will be held on the following topics: 1. Ordinance O-2027-01, Amend Title 10.10.030 C Commercial Zones. 2. Ordinance O-2027-03, Amend Title 10.10.080 Open Space Transition Zone. 3. Ordinance O-2",
+    "d by the Council of the Apple Valley, in the State of Utah, as follows: SECTION 1: AMENDMENT “10.10.030 C Commercial Zones” of the Apple Valley Land Use is hereby amended as follows: BEFORE AMENDMENT 10.10.030 C C",
+    "Commercial Zones” of the Apple Valley Land Use is hereby amended as follows: BEFORE AMENDMENT 10.10.030 C Commercial Zones A . Purpose: 1 . C-1 Convenience Commercial Zone: a . The C-1 convenience commercial zone has",
+    "s hereby amended as follows: BEFORE AMENDMENT 10.10.030 C Commercial Zones A . Purpose: 1 . C-1 Convenience Commercial Zone: a . The C-1 convenience commercial zone has been established for the purpose of providing sho"
+   ],
+   "foundAt": "2026-12-18"
+  },
+  {
+   "id": "8c69fac4ea02843f",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Coalville",
+   "title": "Coalville City Planning Commission Meeting",
+   "meetingDate": "2026-12-22",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131947.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535301.pdf",
+    "https://www.utah.gov/pmn/files/1535303.pdf",
+    "https://www.utah.gov/pmn/files/1535305.pdf"
+   ],
+   "score": 34,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "condominium",
+    "dwelling",
+    "final plat",
+    "hotel",
+    "lots",
+    "master plan",
+    "phase",
+    "preliminary plat",
+    "school",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Terry Diston 4"
+    },
+    {
+     "role": "applicant",
+     "name": "Michael Schoenfeld"
+    },
+    {
+     "role": "representative",
+     "name": "Merlin Huff"
+    },
+    {
+     "role": "applicant",
+     "name": "Wohali Development"
+    },
+    {
+     "role": "applicant",
+     "name": "an applicant"
+    },
+    {
+     "role": "applicant",
+     "name": "Coalville The Applicant"
+    },
+    {
+     "role": "applicant",
+     "name": "Applicant"
+    },
+    {
+     "role": "company",
+     "name": "A. Community Development"
+    },
+    {
+     "role": "company",
+     "name": "Low Density Residential"
+    },
+    {
+     "role": "company",
+     "name": "Medium Density Residential"
+    },
+    {
+     "role": "company",
+     "name": "Wohali MPD Development"
+    },
+    {
+     "role": "company",
+     "name": "Project Design"
+    }
+   ],
+   "sizes": [
+    "10 lot",
+    "6.02 acres",
+    "1,664 acres",
+    "2 lots",
+    "0.60 acres",
+    "15 lots"
+   ],
+   "companies": [
+    "Terry Diston 4",
+    "Michael Schoenfeld",
+    "Merlin Huff",
+    "Wohali Development",
+    "an applicant",
+    "Coalville The Applicant",
+    "Applicant",
+    "A. Community Development",
+    "Low Density Residential",
+    "Medium Density Residential",
+    "Wohali MPD Development",
+    "Project Design",
+    "Staff Report Coalville City Community Development",
+    "Community Development",
+    "Double R Construction",
+    "Wohali Master Planned Development",
+    "Request Wohali Development",
+    "Decision Development",
+    "Related Development",
+    "Successful Development",
+    "WOH-1B-22 AMRO CAPITAL LLC",
+    "WOH-1-3 ATOT UTAH LLC",
+    "WOH-1-68 DJANGO VENTURES LLC",
+    "WOH-1B-54 DJAS ESTATES LLC",
+    "WOH-1-2 GENERAL HANCOCK ENTERPRISES LA LLC",
+    "WOH-1-66 GENERAL HANCOCK ENTERPRISES LA LLC",
+    "WOH-1-1 HKB SISTERS LLC"
+   ],
+   "snippets": [
+    "rcel CT-WHO-COMB, and Phases 1.A,1.B, 2.A, 2.B, 2.C, and 2.D, 1,664 Acres. Applicant: Michael Schoenfeld, Managing Partner Wohali Representatives: Merlin Huff, Director of Development, Eric Langvardt, Project Planner 5. Updates: A",
+    "1,664 Acres. Applicant: Michael Schoenfeld, Managing Partner Wohali Representatives: Merlin Huff, Director of Development, Eric Langvardt, Project Planner 5. Updates: A. Community Development Director B. City Attorney C. Planni",
+    ", VRS-2, 6.02 Acres. Applicant: Terry Diston 4. WORK SESSION: Review and Discussion: Wohali Development, LLC, Zoning Map and Development Agreement Amendment and Restatement, Parcel CT-WHO-COMB, and Phases 1.A,1.B, 2.A, 2.B, 2.C, a",
+    "t licensed in the State or approved landscape designer/contractor shall be submitted by an applicant to City for review and approval. B. The landscape plans shall contain generally accepted industry standards and direction for planting",
+    "rms 10-Lot Preliminary Subdivision Plan, 421 E. Chalk Creek Road, VRS-2, 6.02 Acres. Applicant: Terry Diston 4. WORK SESSION: Review and Discussion: Wohali Development, LLC, Zoning Map and Development Agreement Amendment and Resta",
+    "es: Merlin Huff, Director of Development, Eric Langvardt, Project Planner 5. Updates: A. Community Development Director B. City Attorney C. Planning Commission 6. Approval of Minutes dated November 17, 2026 7. Adjournment Notice",
+    "ated stables J. Dog boarding and kennels K. Recreational vehicle and boat storage L. Social club, bar, and commercial retail uses serving the Project M. Lodging, including a lodge, inn, hotel, or bed and breakfast, w",
+    "area outside of steep slopes, and the City Engineer's comments have been addressed. Two items remain for the final plat and construction drawings submittal: verification of water rights and additional construction det",
+    "ater rights associated with the property and will provide verification with the submittal of the subdivision final plat application. e. Other possible revisions or information as determined necessary for code complia",
+    "Following the review and approval of the preliminary subdivision plan the applicant is required to submit a final plat and construction drawings application for review and approval by the Planning Commission. RECOMME"
+   ],
+   "foundAt": "2026-12-18"
+  },
   {
    "id": "e0df9a073ea2d5ad",
    "source": "pmn",

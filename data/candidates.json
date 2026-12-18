@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:48:18.209961Z",
+ "updated": "2026-12-18T16:31:37.802688Z",
  "windowDays": 21,
  "count": 60,
  "about": "Real company names from the last 21 days of Utah planning agendas and permits. Public records only.",
@@ -227,6 +227,35 @@
      "size": "",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1125998.html"
+    }
+   ]
+  },
+  {
+   "key": "wohali development",
+   "company": "Wohali Development",
+   "roles": [
+    "applicant",
+    "company",
+    "representative"
+   ],
+   "units": 15,
+   "score": 82,
+   "projects": [
+    {
+     "what": "Coalville City Planning Commission Meeting",
+     "where": "Coalville",
+     "date": "2026-12-22",
+     "size": "10 lot, 6.02 acres, 1,664 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1131947.html"
+    },
+    {
+     "what": "Coalville City Council Meeting",
+     "where": "Coalville",
+     "date": "2026-12-14",
+     "size": "300 acre, 190 acre, 110 acre",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1130405.html"
     }
    ]
   },
@@ -750,6 +779,25 @@
    ]
   },
   {
+   "key": "wohali mpd development",
+   "company": "Wohali MPD Development",
+   "roles": [
+    "company"
+   ],
+   "units": 15,
+   "score": 67,
+   "projects": [
+    {
+     "what": "Coalville City Planning Commission Meeting",
+     "where": "Coalville",
+     "date": "2026-12-22",
+     "size": "10 lot, 6.02 acres, 1,664 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1131947.html"
+    }
+   ]
+  },
+  {
    "key": "sirq construction",
    "company": "SIRQ Construction",
    "roles": [
@@ -1248,44 +1296,6 @@
      "size": "",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1131065.html"
-    }
-   ]
-  },
-  {
-   "key": "aspen construction",
-   "company": "Aspen Construction",
-   "roles": [
-    "company"
-   ],
-   "units": 0,
-   "score": 55,
-   "projects": [
-    {
-     "what": "Regular Meeting Agenda",
-     "where": "Springville",
-     "date": "2026-12-01",
-     "size": "941 square feet, 3,839 square feet, 32,307 square feet",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1126022.html"
-    }
-   ]
-  },
-  {
-   "key": "associated general contractors",
-   "company": "Associated General Contractors",
-   "roles": [
-    "company"
-   ],
-   "units": 0,
-   "score": 55,
-   "projects": [
-    {
-     "what": "Brighton Town Council Adoption of Ordinance 2026-O-12-1, 2026-O-12-2, 2026-O-12-3, 2026-O-12-4, 2026-O-12-5",
-     "where": "Brighton",
-     "date": "2026-12-11",
-     "size": "5 acres, 90 acres, 1.0 acre",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1130513.html"
     }
    ]
   }
