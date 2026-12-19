@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:31:37.802688Z",
+ "updated": "2026-12-19T15:48:07.769589Z",
  "windowDays": 21,
  "count": 60,
  "about": "Real company names from the last 21 days of Utah planning agendas and permits. Public records only.",
@@ -1205,6 +1205,25 @@
    ]
   },
   {
+   "key": "administration community development",
+   "company": "Administration Community Development",
+   "roles": [
+    "company"
+   ],
+   "units": 0,
+   "score": 55,
+   "projects": [
+    {
+     "what": "Notice of Fiscal Year 2026 Annual Financial Audit",
+     "where": "Kaysville",
+     "date": "2026-12-18",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1132107.html"
+    }
+   ]
+  },
+  {
    "key": "am trail construction development",
    "company": "AM Trail Construction Development",
    "roles": [
@@ -1277,25 +1296,6 @@
      "size": "6.29 acres",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1125093.html"
-    }
-   ]
-  },
-  {
-   "key": "approved budget development",
-   "company": "Approved Budget Development",
-   "roles": [
-    "company"
-   ],
-   "units": 0,
-   "score": 55,
-   "projects": [
-    {
-     "what": "Wasatch County",
-     "where": "Wasatch County",
-     "date": "2026-12-16",
-     "size": "",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1131065.html"
     }
    ]
   }

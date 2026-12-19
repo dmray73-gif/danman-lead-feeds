@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:31:37.734471Z",
+ "updated": "2026-12-19T15:48:07.641221Z",
  "report": {
   "arcgis:provo-current-projects": {
    "items": 0,
@@ -22,12 +22,598 @@
    "ok": true
   },
   "pmn": {
-   "items": 5,
+   "items": 14,
    "ok": true
   }
  },
- "newToday": 5,
+ "newToday": 14,
  "items": [
+  {
+   "id": "2e786607bc311fc4",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Duchesne County Commission",
+   "entity": "Duchesne County",
+   "title": "NOTICE OF COMBINED WORKING & REGULAR MEETING OF THE BOARD OF DUCHESNE COUNTY COMMISSIONERS",
+   "meetingDate": "2026-12-21",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132115.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535831.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Duchesne County Administration Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Duchesne County Administration Building"
+   ],
+   "snippets": [
+    "ng on Monday, December 21, 2026, beginning at 9:00 a.m. in the Commission Chambers at the Duchesne County Administration Building at 734 N. Center Street, Duchesne, Utah, to discuss and act on the following: - Opening Comments - Pledge",
+    "ssion & Consideration of Board Appointments - Discussion & Consideration of the Agreement for Assessment of Commercial Property Services - Discussion of the County Fee Schedule - Discussion of New County Road Map -"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "4b19f495d0638344",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Grantsville City Planning Commission",
+   "entity": "Grantsville",
+   "title": "Planning Commission Regular Meeting January 5, 2027",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132135.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535897.pdf",
+    "https://www.utah.gov/pmn/files/1535899.pdf"
+   ],
+   "score": 8,
+   "terms": [
+    "phase",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "email"
+    },
+    {
+     "role": "company",
+     "name": "Grantsville City Land"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "email",
+    "Grantsville City Land"
+   ],
+   "snippets": [
+    "ov Public Notice Website Division of Archives and Records Service 1841 /pmn/sitemap/noticeemail/1132135.html Grantsville Grantsville City Planning Commission Planning Commission Regular Meeting January 5, 2027 Planning Commission Regular Me",
+    "e 6 Subdivision. Notice is hereby given that, in accordance with Utah Code §10-20 and Grantsville City Land Use Ordinance requirements, the Grantsville City Planning Commission will hold a public hearing on January 5, 2027, at 7:00 p.",
+    "Discussion and Consideration: Consideration of a request for a Plat Extension for the Wells Crossing Phase 6 Subdivision. 5. Approval of the minutes from the November 17, 2026, and December 1, 2026, Planning Commission",
+    "ry 5, 2027 Public Hearing Consideration of a request for a Plat Extension for the Wells Crossing Phase 6 Subdivision. Notice is hereby given that, in accordance with Utah Code §10-20 and Grantsville City Land Use"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "27c2d7da2460e23c",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Daggett County Redevelopment Agency",
+   "entity": "Daggett County",
+   "title": "Daggett County  Redevelopment Agency Meeting",
+   "meetingDate": "2026-12-22",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132037.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535555.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "clinic"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Municipal Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Municipal Building"
+   ],
+   "snippets": [
+    "g Authority c. Affordable/ Workforce Housing d. EMS/ EMT Sheriff’s Office Updates e. Airports f. Clinic Updates g. Roads h. Code Enforcement Issues i. Legislation j. Tourism k. Citizen Comments"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "98ad9cb9c618518e",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "ARCHITECTURAL REVIEW COMMITTEE",
+   "entity": "South Jordan",
+   "title": "Architectural Review Committee Meeting",
+   "meetingDate": "2026-12-23",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132033.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535543.pdf"
+   ],
+   "score": 8,
+   "terms": [
+    "office building"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Anthony LeBaron"
+    },
+    {
+     "role": "company",
+     "name": "Office Building"
+    },
+    {
+     "role": "company",
+     "name": "Solid Group"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Anthony LeBaron",
+    "Office Building",
+    "Solid Group"
+   ],
+   "snippets": [
+    "ure) Location: 1450 West, South Jordan Parkway Project No: PLSPR202600248 Applicant: Anthony LeBaron, Solid Group Utah Planner: Damir Drozdek ADJOURNMENT CERTIFICATE OF POSTING STATE OF UTAH ) COUNTY OF SALT LAKE ) I, Anna Croo",
+    "D THE AGENDA IS AS FOLLOWS: A. ARCHITECTURAL REVIEW COMMITTEE MEETING A.1. Justang 106 (Office Building - Prefabricated Metal Structure) Location: 1450 West, South Jordan Parkway Project No: PLSPR202600248 Applicant: Anthony LeBaron,",
+    "1450 West, South Jordan Parkway Project No: PLSPR202600248 Applicant: Anthony LeBaron, Solid Group Utah Planner: Damir Drozdek ADJOURNMENT CERTIFICATE OF POSTING STATE OF UTAH ) COUNTY OF SALT LAKE ) I, Anna Crookston, the duly a",
+    "EGIN AT 8:30 A.M. AND THE AGENDA IS AS FOLLOWS: A. ARCHITECTURAL REVIEW COMMITTEE MEETING A.1. Justang 106 (Office Building - Prefabricated Metal Structure) Location: 1450 West, South Jordan Parkway Project No: PLS",
+    "EGIN AT 8:30 A.M. AND THE AGENDA IS AS FOLLOWS: A. ARCHITECTURAL REVIEW COMMITTEE MEETING A.1. Justang 106 (Office Building – Prefabricated Metal Structure) Location: 1450 West, South Jordan Parkway Project No: PLS"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "f5e6e8bb5b949f19",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "County Commissioners",
+   "entity": "Sevier County",
+   "title": "Public  Hearing to consider proposed Data Center Ordinance",
+   "meetingDate": "2027-01-07",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132203.html",
+   "files": [],
+   "score": 5,
+   "terms": [
+    "data center"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Sevier County Administration Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Sevier County Administration Building"
+   ],
+   "snippets": [
+    "ichfield, Utah. A copy of the ordinance can be found online at sevier.utah.gov and at the Sevier County Administration Building, 250 North Main Street, Room 100, Richfield, during normal business hours. Notice of Special Accommodations (ADA",
+    "/pmn/sitemap/noticeemail/1132203.html Sevier County County Commissioners Public Hearing to consider proposed Data Center Ordinance Public Hearing to consider proposed Data Center Ordinance Subscribe to Public Body Gene",
+    "Commissioners Public Hearing to consider proposed Data Center Ordinance Public Hearing to consider proposed Data Center Ordinance Subscribe to Public Body General Information Government Type County Entity Sevier County",
+    "nty Commissioners Notice Information Add Notice to Calendar Notice Title Public Hearing to consider proposed Data Center Ordinance Notice Type(s) Notice, Hearing Event Start Date & Time January 7, 2027 07:00",
+    "y given that the Sevier County Commission will hold a public hearing to receive public comment for a proposed Data Center Ordinance. The public hearing will be held at 7:00 p.m. on January 7, 2027, at the Sevier County"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "e4d906147d451f61",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "St. George",
+   "title": "Ordinances Approved and Adopted by City Council",
+   "meetingDate": "2026-12-17",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132119.html",
+   "files": [],
+   "score": 11,
+   "terms": [
+    "commercial",
+    "data center"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Very Low Density Residential"
+    },
+    {
+     "role": "company",
+     "name": "Low Density Residential"
+    },
+    {
+     "role": "company",
+     "name": "Single-Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Atkinville Interchange Area Zone Planned Development"
+    }
+   ],
+   "sizes": [
+    "12.49 acres",
+    "47.5 acres",
+    "2.32 acres"
+   ],
+   "companies": [
+    "Very Low Density Residential",
+    "Low Density Residential",
+    "Single-Family Residential",
+    "Atkinville Interchange Area Zone Planned Development"
+   ],
+   "snippets": [
+    "nce No. 2026-099 amending the City's General Plan by changing the general plan from VLDR (Very Low Density Residential) to LDR (Low Density Residential) on approximately 12.49 acres located east of the Ledges of St George Northgate Peaks de",
+    "o. 2026-099 amending the City's General Plan by changing the general plan from VLDR (Very Low Density Residential) to LDR (Low Density Residential) on approximately 12.49 acres located east of the Ledges of St George Northgate Peaks develop",
+    "nding the City Zoning Map by changing the zone from G & G (Gravel and Grazing) to R-1-10 (Single-Family Residential, 10,000 square foot minimum lot size) on approximately 47.5 acres located east of the Ledges of St George Northgate Peaks de",
+    "south of Washington County, and west of BLM land. Ordinance No. 2026-101 amending the Atkinville Interchange Area Zone Planned Development Commercial zone on approximately 2.32 acres located east of Pioneer Road and north of Sun River P",
+    "est of BLM land. Ordinance No. 2026-101 amending the Atkinville Interchange Area Zone Planned Development Commercial zone on approximately 2.32 acres located east of Pioneer Road and north of Sun River Parkway. Notic",
+    "98 for a Temporary Zoning Ordinance suspending the permitting or processing of applications for data centers, data center power plants, and solar power plants. Ordinance No. 2026-099 amending the City's General Plan b"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "0f4394f62cf862d7",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Enoch",
+   "title": "Enoch City Notice of Public Hearing",
+   "meetingDate": "2027-01-06",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132111.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535801.pdf",
+    "https://www.utah.gov/pmn/files/1535803.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Meter Institutional Culinary Institutional Irrigation Residential"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Meter Institutional Culinary Institutional Irrigation Residential"
+   ],
+   "snippets": [
+    "been removed: Water Restriction: A $50.00 reconnect fee ... violation of water restriction. Residential & Commercial 1\" Meter Institutional Culinary Institutional Irrigation Residential & Commercial > 1\" Meter Ba",
+    "iction. Residential & Commercial 1\" Meter Institutional Culinary Institutional Irrigation Residential & Commercial > 1\" Meter Base Rate (includes 20k G.) $30.30/mth $30.30/mth $30.30/mth $30.30/mth 20,001 to 30,0"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "42ceac112441ab81",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Enoch",
+   "title": "Enoch City Notice of Public Hearing",
+   "meetingDate": "2027-01-06",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132113.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535805.pdf",
+    "https://www.utah.gov/pmn/files/1535807.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Meter Institutional Culinary Institutional Irrigation Residential"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Meter Institutional Culinary Institutional Irrigation Residential"
+   ],
+   "snippets": [
+    "been removed: Water Restriction: A $50.00 reconnect fee ... violation of water restriction. Residential & Commercial 1\" Meter Institutional Culinary Institutional Irrigation Residential & Commercial > 1\" Meter Ba",
+    "iction. Residential & Commercial 1\" Meter Institutional Culinary Institutional Irrigation Residential & Commercial > 1\" Meter Base Rate (includes 20k G.) $30.30/mth $30.30/mth $30.30/mth $30.30/mth 20,001 to 30,0"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "e2ca98ea8c4695d9",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Wellsville",
+   "title": "Amended Notice and Agenda",
+   "meetingDate": "2026-12-23",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132105.html",
+   "files": [],
+   "score": 6,
+   "terms": [
+    "preliminary plat",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [
+    "3 lot",
+    "4 lot"
+   ],
+   "companies": [],
+   "snippets": [
+    "following order; a. The Commission shall receive public input, then consider and review the Amendment of the Preliminary Plat for the Hanna's Minor Subdivision Consisting of 3 lot subdivision going to a 4 lot subdivisio",
+    "ll receive public input, then consider and review the Amendment of the Preliminary Plat for the Hanna's Minor Subdivision Consisting of 3 lot subdivision going to a 4 lot subdivision, located at approximately 285 East 10",
+    "nsider and review the Amendment of the Preliminary Plat for the Hanna's Minor Subdivision Consisting of 3 lot subdivision going to a 4 lot subdivision, located at approximately 285 East 100 North. Tax Id. #11-086-0065.",
+    "nt of the Preliminary Plat for the Hanna's Minor Subdivision Consisting of 3 lot subdivision going to a 4 lot subdivision, located at approximately 285 East 100 North. Tax Id. #11-086-0065. 7. Other zoning matters Notic"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "ccfecfa2e63fab8c",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Springville",
+   "title": "Planning Commission",
+   "meetingDate": "2026-12-22",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132093.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535761.pdf"
+   ],
+   "score": 9,
+   "terms": [
+    "commercial",
+    "site plan"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Springville City Community Development"
+    },
+    {
+     "role": "applicant",
+     "name": "Springville Public Safety"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Springville City Community Development",
+    "Springville Public Safety",
+    "Community Development"
+   ],
+   "snippets": [
+    "g City standards to a proposed development. Legislative Session - Public Hearing 3) Springville City Community Development proposes a text amendment to Title 11 Chapter 2 Article 2 to comply with Title 10 Chapter 20 Part 3 Section 302",
+    "n to the City Council, which will make the final decision at a later public meeting. 4) Springville Public Safety proposes and amendment to the Official Zoning Map to add the Wildland Urban Interface Overlay Zone. This proposal would def",
+    "ss without further consideration. Administrative Session 1) 2027 Meeting Schedule 2) Consideration of commercial site plan approval for Wasatch Gateway #6 located at 1688 W 1000 N in the Regional Retail Commercia",
+    "ation of commercial site plan approval for Wasatch Gateway #6 located at 1688 W 1000 N in the Regional Retail Commercial Zone. This is an administrative land use decision applying existing City standards to a proposed de",
+    "further consideration. Administrative Session 1) 2027 Meeting Schedule 2) Consideration of commercial site plan approval for Wasatch Gateway #6 located at 1688 W 1000 N in the Regional Retail Commercial Zone. Thi"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "50b5f3aebc2f5507",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Riverdale",
+   "title": "Public Hearing Notice - Proposed Property Sale",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132149.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535925.pdf"
+   ],
+   "score": 5,
+   "terms": [
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Gardner Engineering"
+    }
+   ],
+   "sizes": [
+    "13,615 square feet",
+    "0.313 acre",
+    "615 sq.ft",
+    "904 sq.ft",
+    "3.418 acres",
+    "430 sq.ft"
+   ],
+   "companies": [
+    "Gardner Engineering"
+   ],
+   "snippets": [
+    ", Utah. The area proposed for sale is identified as 'Parcel A - Riverdale to Redd' on the Gardner Engineering Property Survey, signed October 28, 2026. The proposed sale relates to the boundary line adjustment shown on that survey. Parcel B",
+    "3179713AND DEEDS OF ADJOINING PROPERTY OWNERS. RECORD OF SURVEY NUMBERS 56, AND THEDEDICATED PLATS OF OLSEN SUBDIVISION NO. 1 AND NO. 2 WERE ALSO USED TO DETERMINEBOUNDARY LOCATION ALONG WITH THE FOUND MONUMENTS AS SHO",
+    "NAND MORE PARTICULARLY DESCRIBED AS FOLLOWS: BEGINNING AT THE SOUTHWEST PROPERTY CORNER OF LOT 53OF THE OLSEN SUBDIVISION NO. 2 AND RUNNING:THENCE ALONG THE SOUTHERLY PROPERTY LINE OF SAID LOT 53SOUTH88D36'50\" EAST 106.6",
+    "P 5 NORTH, RANGE 1 WEST, OF THE SALT LAKE BASEAND MERIDIAN. BEGINNING AT THE SOUTHWEST CORNER OF LOT 55 OLSEN SUBDIVISION NO. 2 BEING LOCATED SOUTH88°36'50\" EAST 851.46 FEET ALONG THE NORTH LINE OF SAID SOUTHEAST QUARTER",
+    "T 1.20FEET FROM THE CENTER QUARTER CORNER OF SAID SECTION 7; RUNNING THENCE ALONG THE SOUTH LINE OF SAIDOLSEN SUBDIVISION NO. 2 SOUTH 88°39'39\" EAST 200.00 FEET; THENCE SOUTH 01°20'20\" WEST 50.00 FEET; THENCESOUTH 88°39'"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "3979c7ff7089f2d6",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Riverdale",
+   "title": "Public Hearing Notice - Proposed Property Sale",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132147.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535921.pdf"
+   ],
+   "score": 9,
+   "terms": [
+    "final plat",
+    "lots",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Weber Counties Canal Company"
+    }
+   ],
+   "sizes": [
+    "257,517 square feet",
+    "5.91 acre",
+    "177,304 square feet",
+    "133,428 square feet",
+    "14,468 square feet",
+    "29,408 square feet"
+   ],
+   "companies": [
+    "Weber Counties Canal Company"
+   ],
+   "snippets": [
+    "approximately 4629 S 1200 W, Riverdale, Utah. 2. Proposed Terms. Purchaser: Davis and Weber Counties Canal Company Purchase price: $186,197 Proposed closing timeframe: January 2027 The City Council will consider public comment be",
+    "Public Property - DWCCC Peacock Ridge.docx Public Information Handout 2026/12/18 02:35 PM PeacockRidgeEstates FINAL PLAT.pdf Public Information Handout 2026/12/18 02:35 PM Subscribe Subscribe by Email Subscription option",
+    "Sale of approximately 257,517 square feet (5.91 acre) constituting all of Lot 1R of the Peacock Ridge Estates subdivision and Weber County parcel no. 08-107-0072, located at approximately 4629 S 1200 W, Riverdale, Utah.",
+    "2026 RECORDED FORJ-U-B ENGINEERS, INC.DEVELOPERRIVERDALE CITYRIVERDALE, UT 84405RIVERDALE CITY APPROVALTHIS SUBDIVISION PLAT WAS DULY ACCEPTED ANDAPPROVED BY THE RIVERDALE CITY MAYOR, ON THE ____________ DAY OF ______",
+    "NGINEERRIVERDALE CITY ATTORNEYI HAVE EXAMINED THE FINANCIAL GUARANTEE AND OTHER DOCUMENTSASSOCIATED WITH THIS SUBDIVISION PLAT AND IN MY OPINION THEYCONFORM WITH THE CITY ORDINANCE APPLICABLE THERETO AND NOW INFORCE AND"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "3b2af7dd3edfff16",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Daggett County Commission",
+   "entity": "Daggett County",
+   "title": "Daggett County Commission",
+   "meetingDate": "2026-12-22",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132035.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535553.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "clinic"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Municipal Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Municipal Building"
+   ],
+   "snippets": [
+    "g Authority c. Affordable/ Workforce Housing d. EMS/ EMT Sheriff’s Office Updates e. Airports f. Clinic Updates g. Roads h. Code Enforcement Issues i. Legislation j. Tourism k. Citizen Comments"
+   ],
+   "foundAt": "2026-12-19"
+  },
+  {
+   "id": "9d3dceca9b2eb35d",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Kaysville",
+   "title": "Notice of Fiscal Year 2026 Annual Financial Audit",
+   "meetingDate": "2026-12-18",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132107.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1535793.pdf"
+   ],
+   "score": 12,
+   "terms": [
+    "commercial",
+    "medical",
+    "school",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Municipal Building"
+    },
+    {
+     "role": "company",
+     "name": "Type General Fund General Fund Capital"
+    },
+    {
+     "role": "company",
+     "name": "Projects Fund Capital"
+    },
+    {
+     "role": "company",
+     "name": "Fund Debt Service Fund Municipal Building"
+    },
+    {
+     "role": "company",
+     "name": "Kaysville City Corporation"
+    },
+    {
+     "role": "company",
+     "name": "Administration Community Development"
+    },
+    {
+     "role": "company",
+     "name": "Significant Capital"
+    },
+    {
+     "role": "company",
+     "name": "Long-Term Financing Activity Capital"
+    },
+    {
+     "role": "company",
+     "name": "Net Position Operating Capital"
+    },
+    {
+     "role": "company",
+     "name": "Municipal Total Total General Capital"
+    },
+    {
+     "role": "company",
+     "name": "PTIF"
+    },
+    {
+     "role": "company",
+     "name": "Capital Assets Capital"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Municipal Building",
+    "Type General Fund General Fund Capital",
+    "Projects Fund Capital",
+    "Fund Debt Service Fund Municipal Building",
+    "Kaysville City Corporation",
+    "Administration Community Development",
+    "Significant Capital",
+    "Long-Term Financing Activity Capital",
+    "Net Position Operating Capital",
+    "Municipal Total Total General Capital",
+    "PTIF",
+    "Capital Assets Capital",
+    "Service Fund Debt Service Fund Municipal Building",
+    "PTIF. Investments"
+   ],
+   "snippets": [
+    "Schedule of Revenues, Expenditures, and Changes in Fund Balances – Budget and Actual – Municipal Building Authority .............................................. 74 Schedule of Revenues, Expenditures, and Changes in Fund Balances – Bu",
+    "ng any information provided in this report may be addressed to: Kaysville City Finance, Kaysville City Corporation, 23 East Center Street, Kaysville, Utah 84037 or by electronic mail, mnelson@kaysville.gov or sjudd@kaysville.gov or by ph",
+    "GEMENT’S DISCUSSION AND ANALYSIS (CONTINUED) For the Year Ended June 30, 2026 21 Significant Capital Asset and Long-Term Financing Activity Capital Assets The City’s investment in capital assets for its governmental activitie",
+    "s or less when purchased to be cash equivalents. The Public Treasurers’ Investment Fund (PTIF) is considered a cash equivalent since it is readily accessible by the City. KAYSVILLE CITY CORPORATION, UTAH Notes to the Basic Financial S",
+    "nd Interstate 84 and many other major roads and highways. Many major western cities are only a day away by commercial carrier. The Salt Lake International Airport is readily accessible within twenty five minutes. T",
+    ") Investments State of Utah statutes authorize the City to invest in obligations of the U.S. Treasury, commercial paper, and repurchase agreements, as well as the PTIF. Investments are recorded at fair value in a"
+   ],
+   "foundAt": "2026-12-19"
+  },
   {
    "id": "af193bc552b4a7cb",
    "source": "pmn",
