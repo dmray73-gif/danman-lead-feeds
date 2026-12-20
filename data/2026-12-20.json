@@ -1,0 +1,153 @@
+{
+ "report": {
+  "arcgis:provo-current-projects": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:summit-county-2026": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:orem": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:riverton": {
+   "items": 0,
+   "ok": true
+  },
+  "accela:salt-lake-city": {
+   "items": 0,
+   "ok": true
+  },
+  "pmn": {
+   "items": 1,
+   "ok": true
+  }
+ },
+ "items": [
+  {
+   "id": "ff08504fb0bf04b5",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Fairfield Town Council",
+   "entity": "Fairfield",
+   "title": "Regular Session",
+   "meetingDate": "2026-12-21",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132215.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536017.pdf",
+    "https://www.utah.gov/pmn/files/1536019.pdf"
+   ],
+   "score": 35,
+   "terms": [
+    "church",
+    "commercial",
+    "conditional use",
+    "dwelling",
+    "final plat",
+    "industrial",
+    "lots",
+    "medical",
+    "mixed use",
+    "new construction",
+    "phase",
+    "school",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "1295"
+    },
+    {
+     "role": "company",
+     "name": "Adopt Associated Development"
+    },
+    {
+     "role": "company",
+     "name": "Update Land"
+    },
+    {
+     "role": "company",
+     "name": "Specific Development"
+    },
+    {
+     "role": "company",
+     "name": "Integrated Campus Development"
+    },
+    {
+     "role": "company",
+     "name": "Fiscal Responsibility Development"
+    },
+    {
+     "role": "company",
+     "name": "AGRICULTURAL AREA"
+    },
+    {
+     "role": "company",
+     "name": "APPROVED PLANS"
+    },
+    {
+     "role": "company",
+     "name": "Sunrise Engineering"
+    },
+    {
+     "role": "company",
+     "name": "International Building"
+    },
+    {
+     "role": "company",
+     "name": "Uniform Building"
+    },
+    {
+     "role": "company",
+     "name": "International Residential"
+    }
+   ],
+   "sizes": [
+    "5,000 square feet",
+    "10,000 square feet",
+    "244 square feet",
+    "200 square feet",
+    "2058 dwelling units",
+    "900 square feet"
+   ],
+   "companies": [
+    "1295",
+    "Adopt Associated Development",
+    "Update Land",
+    "Specific Development",
+    "Integrated Campus Development",
+    "Fiscal Responsibility Development",
+    "AGRICULTURAL AREA",
+    "APPROVED PLANS",
+    "Sunrise Engineering",
+    "International Building",
+    "Uniform Building",
+    "International Residential",
+    "APPROVED PLANS. Building",
+    "Administration. The Town Building",
+    "Establishment. A Development",
+    "Manufactured Home Construction",
+    "Federal Home Construction",
+    "Site-Specific Development"
+   ],
+   "snippets": [
+    "e 1294 Town Council where the Town Council has final decision-making authority regarding 1295 requests for variances, a land use permit, a land use application, the enforcement of a land 1296 use regulation or development agreement or th",
+    "lish the Technology and Energy (TE) and Agriculture/Residential (AR-3) Zoning Districts, Adopt Associated Development and Operational Standards, and Update Land Use Review and Approval Procedures. 5.4 Consideration of Resolution 2026-19,",
+    "ial (AR-3) Zoning Districts, Adopt Associated Development and Operational Standards, and Update Land Use Review and Approval Procedures. 5.4 Consideration of Resolution 2026-19, Adopting an Official Town Brand Identity, Brand Standards",
+    "ic development, including establishing the Technology Overlay Zone in 2024 and the Site -Specific Development District in 2026. However, these regulations do not fully address the scale, infrastructure, and operational characteristics ass",
+    "of development rather than evaluating individual buildings or equipment independently. Integrated Campus Development The proposed regulations recognize that large -scale technology and energy developments may occupy multiple propertie",
+    "shall apply unless the context clearly 9 indicates or requires a different meaning. 10 AGRICULTURAL AREA. Land actively used or zoned for the cultivation of crops, raising of livestock, 11 orchards, pastures or other agricultural produc",
+    "es, including sheltering 1655 animals or storing crops and equipment. It is not used for human habitation or commercial purposes 1656 unless otherwise permitted. 1657 ANIMAL RIGHTS. The legal entitlement to keep and r",
+    "ration does not include routine primary power generation, economic dispatch, 1682 peak-demand management, or commercial electricity generation. 1683 ENERGY STORAGE SYSTEM. One or more devices capable of storing energy",
+    "to haul or transport heavy equipment and are used for the 1806 storage of equipment or materials used for a commercial business; 1807 (3) Storage of any equipment that requires a UDOT permit number to legally drive or",
+    "nd with their 1812 surroundings or match the aesthetics of the surrounding area; or 1813 (6) 1814 (a) Any commercial storage, storage for a business, goods and products, including large 1815 stationary equipment, mu"
+   ],
+   "foundAt": "2026-12-20"
+  }
+ ]
+}

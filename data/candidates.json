@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:48:07.769589Z",
+ "updated": "2026-12-20T15:58:54.806532Z",
  "windowDays": 21,
  "count": 60,
  "about": "Real company names from the last 21 days of Utah planning agendas and permits. Public records only.",
@@ -256,6 +256,90 @@
      "size": "300 acre, 190 acre, 110 acre",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1130405.html"
+    }
+   ]
+  },
+  {
+   "key": "adopt associated development",
+   "company": "Adopt Associated Development",
+   "roles": [
+    "company"
+   ],
+   "units": 2058,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Regular Session",
+     "where": "Fairfield",
+     "date": "2026-12-21",
+     "size": "5,000 square feet, 10,000 square feet, 244 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1132215.html"
+    }
+   ]
+  },
+  {
+   "key": "fiscal responsibility development",
+   "company": "Fiscal Responsibility Development",
+   "roles": [
+    "company"
+   ],
+   "units": 2058,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Regular Session",
+     "where": "Fairfield",
+     "date": "2026-12-21",
+     "size": "5,000 square feet, 10,000 square feet, 244 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1132215.html"
+    }
+   ]
+  },
+  {
+   "key": "integrated campus development",
+   "company": "Integrated Campus Development",
+   "roles": [
+    "company"
+   ],
+   "units": 2058,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Regular Session",
+     "where": "Fairfield",
+     "date": "2026-12-21",
+     "size": "5,000 square feet, 10,000 square feet, 244 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1132215.html"
+    }
+   ]
+  },
+  {
+   "key": "specific development",
+   "company": "Specific Development",
+   "roles": [
+    "company"
+   ],
+   "units": 2058,
+   "score": 75,
+   "projects": [
+    {
+     "what": "Regular Session",
+     "where": "Fairfield",
+     "date": "2026-12-21",
+     "size": "5,000 square feet, 10,000 square feet, 244 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1132215.html"
+    },
+    {
+     "what": "Public Hearing, January 14, 2027",
+     "where": "Farr West",
+     "date": "2027-01-14",
+     "size": "9.118 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128675.html"
     }
    ]
   },
@@ -1220,82 +1304,6 @@
      "size": "",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1132107.html"
-    }
-   ]
-  },
-  {
-   "key": "am trail construction development",
-   "company": "AM Trail Construction Development",
-   "roles": [
-    "company"
-   ],
-   "units": 0,
-   "score": 55,
-   "projects": [
-    {
-     "what": "City Council Meeting",
-     "where": "Elk Ridge",
-     "date": "2026-12-08",
-     "size": "",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1128545.html"
-    }
-   ]
-  },
-  {
-   "key": "and motor homes",
-   "company": "And Motor Homes",
-   "roles": [
-    "company"
-   ],
-   "units": 0,
-   "score": 55,
-   "projects": [
-    {
-     "what": "December Regular Council Meeting",
-     "where": "Big Water",
-     "date": "2026-12-16",
-     "size": "",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1131125.html"
-    }
-   ]
-  },
-  {
-   "key": "apex general contractors",
-   "company": "Apex General Contractors Inc",
-   "roles": [
-    "company"
-   ],
-   "units": 0,
-   "score": 55,
-   "projects": [
-    {
-     "what": "December 1, 2026 City Council Meeting",
-     "where": "South Ogden",
-     "date": "2026-12-01",
-     "size": "",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1126547.html"
-    }
-   ]
-  },
-  {
-   "key": "applicant flagship homes",
-   "company": "Applicant Flagship Homes",
-   "roles": [
-    "company"
-   ],
-   "units": 0,
-   "score": 55,
-   "projects": [
-    {
-     "what": "Eagle Vista Rezone / Future Land Use Map Amendment, and Development Agreement",
-     "where": "Morgan County",
-     "date": "2026-12-01",
-     "size": "6.29 acres",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1125093.html"
     }
    ]
   }
