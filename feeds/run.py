@@ -6,6 +6,8 @@ from . import common, pmn, arcgis, pdfreports, accela, socrata, candidates
 
 def main(mode="daily"):
     src = load("sources.json", {})
+    if mode == "debug":
+        from tools import debug; debug.main(); return
     if mode == "discover": pmn.discover(); return
     if mode == "probe":  # Dec 20 2026: run only the permit sources (no PMN, nothing saved to data/), for testing a source fix in 2 minutes
         common.PROBE = True; rep = {}
