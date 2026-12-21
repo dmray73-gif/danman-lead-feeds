@@ -491,6 +491,194 @@
   "errors": [],
   "sample": []
  },
+ "pdf:ogden": {
+  "items": 2,
+  "errors": [],
+  "sample": [
+   {
+    "id": "e143ce09675ed4e9",
+    "source": "pdf:ogden",
+    "kind": "permit-report",
+    "jurisdiction": "Ogden",
+    "url": "https://www.ogdencity.gov/DocumentCenter/View/42554/NOVEMBER-2026",
+    "permits": [
+     {
+      "date": "2026-11-23",
+      "permit": "BLDC003484-2025",
+      "type": "Building Commercial New Build",
+      "description": "UTA Mt Ogden admin building. Canopy permit BLDC003700-2026",
+      "contractor": "BIG-D CONSTRUCTION CORP.",
+      "phone": "(801) 661-7366",
+      "address": "135 W 17Th St",
+      "valuation": "13746913.00"
+     },
+     {
+      "date": "2026-11-17",
+      "permit": "BLDC003776-2026",
+      "type": "Building Commercial New Build",
+      "description": "BD0 160: WARM & DARK SHELL NEW BUILD - CONCURRENT SITE PLAN REVIEW",
+      "contractor": "E K BAILEY CONSTRUCTION INC",
+      "phone": "(801) 782-4748",
+      "address": "160 Depot Dr",
+      "valuation": "3500000.00"
+     },
+     {
+      "date": "2026-11-16",
+      "permit": "BLDC003799-2026",
+      "type": "Building Commercial Remodel",
+      "description": "",
+      "contractor": "Welch Equipment Company, Inc.",
+      "phone": "(385) 475-9046",
+      "address": "450 N Depot Dr",
+      "valuation": "200000.00"
+     },
+     {
+      "date": "2026-11-12",
+      "permit": "BLDC003874-2026",
+      "type": "Building Commercial Remodel",
+      "description": "Interior remodel (walls, electrical, mechanical) *Air Force Recruiter's Office*",
+      "contractor": "T3 Construction, Inc",
+      "phone": "(801) 205-7878",
+      "address": "2355 Washington Blvd",
+      "valuation": "61000.00"
+     },
+     {
+      "date": "2026-11-10",
+      "permit": "BLDR016712-2026",
+      "type": "Building Residential New Build",
+      "description": "Two-plex Townhomes at the Vibe. 2544 & 2548 Adams Ave",
+      "contractor": "Imagine Contracting Group, LLC",
+      "phone": "(801) 598-3063",
+      "address": "2544 Adams Ave",
+      "valuation": "750000.00"
+     },
+     {
+      "date": "2026-11-30",
+      "permit": "BLDR016812-2026",
+      "type": "Building Residential New Build",
+      "description": "Three-plex Townhomes at The Vibe. 548 E, 544 E, and 540 E 2555 S",
+      "contractor": "Imagine Contracting Group, LLC",
+      "phone": "(801) 598-3063",
+      "address": "548 E 2555 S",
+      "valuation": "750000.00"
+     }
+    ],
+    "lines": [],
+    "foundAt": "2026-12-21"
+   },
+   {
+    "id": "b53f004437b90798",
+    "source": "pdf:ogden",
+    "kind": "permit-report",
+    "jurisdiction": "Ogden",
+    "url": "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026",
+    "permits": [
+     {
+      "date": "2026-10-15",
+      "permit": "BLDC003679-2026",
+      "type": "Building Commercial New Build",
+      "description": "* Ogden Metals *Building a new 9600 sq. ft. metal building to replace the existing building that burned down with site improvements. Site plan under USECERT0005",
+      "contractor": "Superior Excavation & Construction LLC",
+      "phone": "(435) 890-5118",
+      "address": "770 W 17Th St",
+      "valuation": "900000.00"
+     },
+     {
+      "date": "2026-10-05",
+      "permit": "BLDC003689-2026",
+      "type": "Building Commercial New Build",
+      "description": "11,491 SF Lumber Storage + 1,447 SF Storage (Wheelwright Lumber)",
+      "contractor": "RANDALL BROTHERS CONSTRUCTION, INC.",
+      "phone": "(801) 664-7379",
+      "address": "3127 Midland Dr",
+      "valuation": "550000.00"
+     },
+     {
+      "date": "2026-10-06",
+      "permit": "BLDC003701-2026",
+      "type": "Building Commercial Remodel",
+      "description": "Remodel of two existing restrooms located within LDS Churchouse.",
+      "contractor": "SAUNDERS CONSTRUCTION",
+      "phone": "(801) 528-2975",
+      "address": "770 15Th St",
+      "valuation": "180000.00"
+     },
+     {
+      "date": "2026-10-30",
+      "permit": "BLDC003704-2026",
+      "type": "Building Commercial Remodel",
+      "description": "Remodel of two existing restrooms located within LDS Churchouse.",
+      "contractor": "Jeff McNeill & Sons Construction Inc",
+      "phone": "(801) 381-8710",
+      "address": "1050 21St St",
+      "valuation": "117000.00"
+     },
+     {
+      "date": "2026-10-29",
+      "permit": "BLDC003741-2026",
+      "type": "Building Commercial New Build",
+      "description": "BDO-315 WARM & DARK SHELL Concurrent Site Plan Review",
+      "contractor": "E K BAILEY CONSTRUCTION INC",
+      "phone": "(801) 782-4748",
+      "address": "315 N 530 W 207",
+      "valuation": "3500000.00"
+     },
+     {
+      "date": "2026-10-08",
+      "permit": "BLDC003820-2026",
+      "type": "Building Commercial Tenant Improvement",
+      "description": "Commercial ice cream shop buildout, including interior partition walls, plumbing, and electrical.",
+      "contractor": "UP NORTH LLC",
+      "phone": "(801) 544-4261",
+      "address": "2328 Kiesel Ave",
+      "valuation": "70000.00"
+     },
+     {
+      "date": "2026-10-30",
+      "permit": "BLDC003830-2026",
+      "type": "Building Commercial Remodel",
+      "description": "Remodel of existing production line to accommodate updated equipment",
+      "contractor": "STACEY CONSTRUCTION",
+      "phone": "(801) 621-6210",
+      "address": "475 W 13Th St",
+      "valuation": "750000.00"
+     },
+     {
+      "date": "2026-10-28",
+      "permit": "BLDC003842-2026",
+      "type": "Building Commercial Tenant Improvement",
+      "description": "Building out an sewing room to an existing space",
+      "contractor": "BRL Construction LLC DBA REDFORD CONSTRUCTION",
+      "phone": "(480) 612-5626",
+      "address": "2022 Harrison Blvd",
+      "valuation": "15000.00"
+     },
+     {
+      "date": "2026-10-02",
+      "permit": "BLDR016031-2026",
+      "type": "Building Residential New Build",
+      "description": "7- plex with 2 car garages, Canyon Road Flats Townhomes BLD A, Units 1-7",
+      "contractor": "DRM Construction",
+      "phone": "(801) 686-2006",
+      "address": "1405 S 1500 E",
+      "valuation": "1320000.00"
+     },
+     {
+      "date": "2026-10-02",
+      "permit": "BLDR016032-2026",
+      "type": "Building Residential New Build",
+      "description": "7- plex with 2 car garages, Canyon Road Flats Townhomes BLD B, Units 23-29",
+      "contractor": "DRM Construction",
+      "phone": "(801) 686-2006",
+      "address": "1518 Canyon Rd",
+      "valuation": "1320000.00"
+     }
+    ],
+    "lines": [],
+    "foundAt": "2026-12-21"
+   }
+  ]
+ },
  "socrata:salt-lake-city": {
   "items": 0,
   "errors": [
