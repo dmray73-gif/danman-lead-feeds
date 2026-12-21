@@ -38,3 +38,5 @@ Add a source: edit `sources.json`. Run now: Actions → lead-feeds → Run workf
 - Summit County: the county posts its list weeks late, so the 21-day window always came out empty. `builderLookups` now covers
   permits from the last 90 days, four new ones a week (`state/lookups_served.json`), one per subdivision and day.
 - Still not working: Utah County/Provo (the county's permit map is published with no layers) and Salt Lake City (state open-data portal unreachable).
+- Ogden added: monthly report with the general contractor and business phone on each new building (`format: ogden`). Owners, private
+  people and emails are never saved.

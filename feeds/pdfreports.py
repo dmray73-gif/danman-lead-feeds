@@ -41,6 +41,31 @@ def parse_xlsx(content):
             out.append({"date": d, "permit": g("permit"), "type": g("group") or group, "description": g("description"), "contractor": g("contractor"), "address": g("address"), "subdivision": g("subdivision"), "valuation": re.sub(r"[^\d.]", "", g("valuation"))})
     return out
 
+ROLES = r"(?:General Contractor|Mechanical Contractor|Electrical Contractor|Plumbing Contractor|[A-Z][A-Za-z]+ Contractor|Contractor|Authorized Agent|Applicant|Architect|Engineer|Owner|Designer|Tenant)"
+BIZNAME = re.compile(r"\b(LLC|L\.L\.C|INC|CORP|CORPORATION|COMPANY|CO|LTD|LP|HOMES?|BUILDERS?|CONSTRUCTION|CONTRACT\w*|DEVELOPMENT|BUILDINGS?|GROUP)\b", re.I)
+
+def parse_ogden(text):
+    """Ogden's monthly report is every permit printed in full. Each contact is name / address / phone / email / role, and the next
+    name can follow the role on the same line. Keeps new buildings, additions and commercial remodels, with the general contractor
+    (or a company applicant) and its business phone. Owners, private people and every email are never kept: this repo is public."""
+    out = []
+    for rec in re.split(r"(?=Permit No\.\s*BLD)", text):
+        g = lambda rx: (re.search(rx, rec) or [None, ""])[1].strip()
+        num, typ, cls = g(r"Permit No\.\s*(\S+)"), g(r"Permit Type:\s*(.*)"), g(r"Work Classification:\s*(.*)")
+        if not num or not (cls in ("New Build", "Addition", "Tenant Improvement") or (cls == "Remodel" and "Commercial" in typ)): continue
+        body = rec.split("Parcel Number", 1)[-1].split("\nContacts", 1)[0]
+        who, pos = [], 0
+        for m in re.finditer(r"(?m)^" + ROLES + r"(?=\s|$)", body):
+            seg = [l.strip() for l in body[pos:m.start()].splitlines() if l.strip()]; pos = m.end()
+            if seg: ph = re.search(r"\(?\d{3}\)?[ -]\d{3}-\d{4}", " ".join(seg)); who.append((m.group(0), seg[0], ph.group(0) if ph else ""))
+        pick = next((w for r in ("General Contractor", "Contractor", "Applicant") for w in who if w[0] == r and (r != "Applicant" or BIZNAME.search(w[1])) and not re.search(r"architect|engineer|design", w[1], re.I)), None)
+        if not pick: continue
+        a = re.search(r"(?m)^(.*?)\s*,\s*OGDEN, UT", rec, re.I)
+        desc = " ".join(g(r"Description:\s*([\s\S]*?)\nValuation:").split())[:160]
+        out.append({"date": _iso(g(r"Issue Date:\s*(\S+)")), "permit": num, "type": typ + " " + cls, "description": desc, "contractor": pick[1],
+                    "phone": pick[2] if BIZNAME.search(pick[1]) else "", "address": a.group(1) if a else "", "valuation": g(r"Valuation:\s*\$([\d.,]+)").replace(",", "")})
+    return out
+
 def newest_first(urls):
     """Monthly files named by month: newest month first (Riverton lists January first, so only January and February were read)."""
     M = [m.lower() for m in MONTHS]
@@ -87,7 +112,7 @@ def pull(src):
     seen = load("state/pdf_seen.json", {})
     urls = [src["url"]] if src["url"].lower().endswith(".pdf") or src.get("direct") else []
     if not urls:
-        r = get(src["url"])
+        r = get(src["url"], delay=src.get("delay", 1.0))
         if r:
             s = BeautifulSoup(r.text, "html.parser")
             for a in s.find_all("a", href=True):
@@ -97,7 +122,7 @@ def pull(src):
     for u in guess_urls(src): urls.append(u)
     out = []
     for u in newest_first(urls)[: src.get("maxFiles", 3)]:
-        r = get(u, timeout=90)
+        r = get(u, timeout=150, delay=src.get("delay", 1.0))
         if not r: continue
         sig = iid(u, len(r.content))
         if seen.get(u) == sig: continue
@@ -109,8 +134,13 @@ def pull(src):
             seen[u] = sig
             out.append({"id": iid("pdf", u, sig), "source": "pdf:" + src["name"], "kind": "permit-report", "jurisdiction": src["jurisdiction"],
                         "url": u, "permits": permits[:400], "lines": [], "foundAt": today()}); continue
-        try: text = "\n".join((p.extract_text() or "") for p in PdfReader(io.BytesIO(r.content)).pages[:60])
-        except Exception as e: log("pdf fail", u, e); continue
+        try: text = "\n".join((p.extract_text() or "") for p in PdfReader(io.BytesIO(r.content)).pages[:src.get("maxPages", 60)])
+        except Exception as e: log("pdf fail", u, e); seen.pop(u, None); continue
+        if src.get("format") == "ogden":
+            permits = parse_ogden(text)
+            if not permits: err("no permit records read from", u); seen.pop(u, None); continue
+            out.append({"id": iid("pdf", u, sig), "source": "pdf:" + src["name"], "kind": "permit-report", "jurisdiction": src["jurisdiction"],
+                        "url": u, "permits": permits[:400], "lines": [], "foundAt": today()}); continue
         lines = [l.strip() for l in text.splitlines() if re.search(src.get("lineMatch", r"new|single|family|dwelling|commercial|townhome|apartment|multi"), l, re.I)]
         out.append({"id": iid("pdf", u, sig), "source": "pdf:" + src["name"], "kind": "permit-report", "jurisdiction": src["jurisdiction"],
                     "url": u, "lines": lines[:800], "permits": [x for x in map(parse_orem, lines) if x], "foundAt": today()})

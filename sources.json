@@ -40,6 +40,17 @@
    "url": "https://www.summitcountyutah.gov/558/Issued-Building-Permits",
    "html": true,
    "_note": "Dec 20 2026: the list is the page's own text (updated in place, e.g. 'Updated 11-18-26'); the old DocumentCenter file never changed. It names no contractor, so new houses go to builderLookups in candidates.json for the weekly run."
+  },
+  {
+   "name": "ogden",
+   "jurisdiction": "Ogden",
+   "url": "https://www.ogdencity.gov/1944/Building-Permits",
+   "linkMatch": "DocumentCenter/View/\\d+/(jan|feb|mar|apr|may|june|jul|aug|sep|oct|nov|dec)[a-z]*-20\\d\\d",
+   "format": "ogden",
+   "maxFiles": 2,
+   "maxPages": 600,
+   "delay": 10,
+   "_note": "Dec 21 2026 (Dan): monthly report, every permit in full with the general contractor. robots.txt asks for 10 seconds between requests. Owners, private people and emails are never saved."
   }
  ],
  "_dropped": [
