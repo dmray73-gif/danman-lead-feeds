@@ -1,345 +1,1718 @@
 {
- "sitemap": [
-  1157,
-  "https://www.ogdencity.gov/734/Municipal-Building-Authority",
-  "https://www.ogdencity.gov/1231/Neighborhoods-and-Community-Building",
-  "https://www.ogdencity.gov/183/Building-Permits-Inspections",
-  "https://www.ogdencity.gov/188/Permit-Applications",
-  "https://www.ogdencity.gov/192/Permit-Requirements",
-  "https://www.ogdencity.gov/1944/Building-Permits",
-  "https://www.ogdencity.gov/2651/Vacant-Building-Registration",
-  "https://www.ogdencity.gov/2645/CONTRACTOR---Engineering-Permit",
-  "https://www.ogdencity.gov/318/Burn-Permits",
-  "https://www.ogdencity.gov/2682/Accessory-Building-Regulations-in-all-Zo",
-  "https://www.ogdencity.gov/1465/Development-Permits-Licensing",
-  "https://www.ogdencity.gov/228/Board-of-Building-Fire-Code-Appeals"
- ],
- "https://www.ogdencity.gov/183/Building-Permits-Inspections": [],
- "https://www.ogdencity.gov/188/Permit-Applications": [
-  [
-   "Site Plan",
-   "https://www.ogdencity.gov/DocumentCenter/View/17868"
+ "info": {
+  "orem": [
+   "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf",
+   "https://orem.gov/wp-content/uploads/2026/09/Building-Permits-August-2026.pdf",
+   "https://orem.gov/wp-content/uploads/2026/08/Building-Permits-July-2026.pdf",
+   "https://orem.gov/wp-content/uploads/2026/06/Building-Permits-May-2026.pdf",
+   "https://orem.gov/wp-content/uploads/2026/05/Building-Permit-April-2026.pdf",
+   "https://orem.gov/wp-content/uploads/2026/11/Building-Permits-2026-October.pdf",
+   "https://orem.gov/wp-content/uploads/2026/07/Building-Permits-2026-June.pdf",
+   "https://orem.gov/wp-content/uploads/2026/04/Building-Permits-2026-March.pdf",
+   "https://orem.gov/wp-content/uploads/2026/03/Building-Permits-2026-February.pdf"
   ],
-  [
-   "Site Plan",
-   "https://www.ogdencity.gov/DocumentCenter/View/17868"
+  "riverton": [
+   "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-november-2026.xlsx?t=202612011142100",
+   "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570",
+   "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-september-2026.xlsx?t=202610121230050",
+   "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350",
+   "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050",
+   "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-june-2026.xlsx?t=202607011745340",
+   "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070",
+   "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530",
+   "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240",
+   "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
   ]
- ],
- "https://www.ogdencity.gov/192/Permit-Requirements": [],
- "https://www.ogdencity.gov/1944/Building-Permits": [
-  [
-   "Jan",
-   "https://www.ogdencity.gov/DocumentCenter/View/37160/JANUARY-2026"
-  ],
-  [
-   "Apr",
-   "https://www.ogdencity.gov/DocumentCenter/View/38286/APRIL-2026"
-  ],
-  [
-   "Jul",
-   "https://www.ogdencity.gov/DocumentCenter/View/40731/JULY-2026"
-  ],
-  [
-   "Oct",
-   "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026"
-  ],
-  [
-   "Feb",
-   "https://www.ogdencity.gov/DocumentCenter/View/37636/FEBRUARY-2026"
-  ],
-  [
-   "May",
-   "https://www.ogdencity.gov/DocumentCenter/View/39624/MAY-2026"
-  ],
-  [
-   "Aug",
-   "https://www.ogdencity.gov/DocumentCenter/View/41119/AUGUST-2026"
-  ],
-  [
-   "Nov",
-   "https://www.ogdencity.gov/DocumentCenter/View/42554/NOVEMBER-2026"
-  ],
-  [
-   "",
-   "https://www.ogdencity.gov/DocumentCenter/View/37930/MARCH-2026"
-  ],
-  [
-   "Mar",
-   "https://www.ogdencity.gov/DocumentCenter/View/37930/MARCH-2026"
-  ],
-  [
-   "",
-   "https://www.ogdencity.gov/DocumentCenter/View/39930/JUNE-2026"
-  ],
-  [
-   "Jun",
-   "https://www.ogdencity.gov/DocumentCenter/View/39930/JUNE-2026"
-  ],
-  [
-   "Sep",
-   "https://www.ogdencity.gov/DocumentCenter/View/41407/SEPTEMBER-2026"
-  ],
-  [
-   "Jan",
-   "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
-  ],
-  [
-   "Apr",
-   "https://www.ogdencity.gov/DocumentCenter/View/33626/April-2025-Permits"
-  ],
-  [
-   "",
-   "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
-  ],
-  [
-   "Jul",
-   "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
-  ],
-  [
-   "Oct",
-   "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
-  ],
-  [
-   "Feb",
-   "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
-  ],
-  [
-   "",
-   "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
-  ],
-  [
-   "May",
-   "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
-  ],
-  [
-   "",
-   "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
-  ],
-  [
-   "Aug",
-   "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
-  ],
-  [
-   "Nov",
-   "https://www.ogdencity.gov/DocumentCenter/View/36301/NOVEMBER-2025"
-  ],
-  [
-   "Mar",
-   "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
-  ],
-  [
-   "Jun",
-   "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
-  ],
-  [
-   "",
-   "https://www.ogdencity.gov/DocumentCenter/View/35606/SEPTEMBER-2025"
-  ],
-  [
-   "Sep",
-   "https://www.ogdencity.gov/DocumentCenter/View/35606/SEPTEMBER-2025"
-  ],
-  [
-   "",
-   "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
-  ],
-  [
-   "Dec",
-   "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
-  ],
-  [
-   "Jan",
-   "https://www.ogdencity.com/DocumentCenter/View/28098/January-2024-Permits"
-  ],
-  [
-   "Apr",
-   "https://www.ogdencity.com/DocumentCenter/View/29207/April-2024-Permits"
-  ],
-  [
-   "Jul",
-   "https://www.ogdencity.com/DocumentCenter/View/30175/July-2024-Permits"
-  ],
-  [
-   "Oct",
-   "https://www.ogdencity.com/DocumentCenter/View/31053/OCTOBER-2024-PERMITS"
-  ],
-  [
-   "Feb",
-   "https://www.ogdencity.com/DocumentCenter/View/28400/February-2024-Permits"
-  ],
-  [
-   "May",
-   "https://www.ogdencity.com/DocumentCenter/View/29547/May-2024-Permits"
-  ],
-  [
-   "Aug",
-   "https://www.ogdencity.com/DocumentCenter/View/30518/August-2024-Permits"
-  ],
-  [
-   "Nov",
-   "https://www.ogdencity.com/DocumentCenter/View/31883/November-2024-Permits"
-  ],
-  [
-   "Mar",
-   "https://www.ogdencity.com/DocumentCenter/View/28871/March-2024-Permits"
-  ],
-  [
-   "Jun",
-   "https://www.ogdencity.com/DocumentCenter/View/29864/June-2024-Permits"
-  ],
-  [
-   "Sep",
-   "https://www.ogdencity.com/DocumentCenter/View/30850/September-2024-Permits"
-  ],
-  [
-   "Dec",
-   "https://www.ogdencity.gov/DocumentCenter/View/32253/Dec-2024-Permits"
-  ],
-  [
-   "Jan",
-   "https://www.ogdencity.com/DocumentCenter/View/24029/2023-01"
-  ],
-  [
-   "Apr",
-   "https://www.ogdencity.com/DocumentCenter/View/24633/Building-Permits-2023-04"
-  ],
-  [
-   "Jul",
-   "https://www.ogdencity.com/DocumentCenter/View/25787/2023-07"
-  ],
-  [
-   "Oct",
-   "https://www.ogdencity.com/DocumentCenter/View/27033/2023-10"
-  ],
-  [
-   "Feb",
-   "https://www.ogdencity.com/DocumentCenter/View/24030/2023-02"
-  ],
-  [
-   "May",
-   "https://www.ogdencity.com/DocumentCenter/View/25387/2023-05"
-  ],
-  [
-   "Aug",
-   "https://www.ogdencity.com/DocumentCenter/View/26094/2023-08"
-  ],
-  [
-   "Nov",
-   "https://www.ogdencity.com/DocumentCenter/View/27475/2023-11"
-  ],
-  [
-   "Mar",
-   "https://www.ogdencity.com/DocumentCenter/View/24594/Building-Permits-2023-03"
-  ],
-  [
-   "Jun",
-   "https://www.ogdencity.com/DocumentCenter/View/25492/2023-06"
-  ],
-  [
-   "Sep",
-   "https://www.ogdencity.com/DocumentCenter/View/26538/2023-09"
-  ],
-  [
-   "Dec",
-   "https://www.ogdencity.com/DocumentCenter/View/27677/2023-12"
-  ],
-  [
-   "Jan",
-   "https://www.ogdencity.com/DocumentCenter/View/18785/1-2022"
-  ],
-  [
-   "Apr",
-   "https://www.ogdencity.com/DocumentCenter/View/20416/April"
-  ],
-  [
-   "Jul",
-   "https://www.ogdencity.com/DocumentCenter/View/22050/July-2022"
-  ],
-  [
-   "Oct",
-   "https://www.ogdencity.com/DocumentCenter/View/23212/10-2022"
-  ],
-  [
-   "Feb",
-   "https://www.ogdencity.com/DocumentCenter/View/19933/Building-Permits-February-2022"
-  ],
-  [
-   "May",
-   "https://www.ogdencity.com/DocumentCenter/View/21780/May-2022"
-  ]
- ],
- "newest": [
-  [
-   "Nov",
-   "https://www.ogdencity.gov/DocumentCenter/View/42554/NOVEMBER-2026"
-  ],
-  [
-   "Oct",
-   "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026"
-  ],
-  [
-   "Sep",
-   "https://www.ogdencity.gov/DocumentCenter/View/41407/SEPTEMBER-2026"
-  ],
-  [
-   "Aug",
-   "https://www.ogdencity.gov/DocumentCenter/View/41119/AUGUST-2026"
-  ],
-  [
-   "Jul",
-   "https://www.ogdencity.gov/DocumentCenter/View/40731/JULY-2026"
-  ],
-  [
-   "",
-   "https://www.ogdencity.gov/DocumentCenter/View/39930/JUNE-2026"
-  ]
- ],
- "pages": 229,
- "bytes": 32187311,
- "records": [
-  "Permit No. BLDC003484-2025 \nPermit Type:Building Commercial\nWork Classification:New Build\nPermit Status:Pending Permit Signature\nPermit\nCity of Ogden\n2549 Washington Blvd.\nOgden UT, 84401\nIssue Date: 11/23/2026 Expiration Date: 5/22/2027*\n135 W 17Th St , OGDEN, UT  84404 \nLocation Address Parcel Number\n12-127-0051\nProject\nUTA\n, \nPHONE\nEMAIL\nOwner AECOM\n7595 Technology Way , Denver, CO  80237\nPHONE\nEMAIL\nApplicant\nBIG-D CONSTRUCTION CORP.\n404 W 400 S , Salt Lake City, UT  84101\nPHONE\nEMAIL\nGeneral Contractor JOHNSON QUALITY AIR, LLC\n8244 Mountain View Rd , Lake Point, UT  84074\nPHONE\nEMAIL\nMechanical Contractor\nJP Electrical\n890 N 550 W 6 6 , North Salt Lake, UT  84045\nPHONE\nEMAIL\nElectrical Contractor ROBERT W. SPEIRS PLUMBING INC\n412 N Market St , KAYSVILLE, UT\nPHONE\nEMAIL\nPlumbing Contractor\nROBERT W. SPEIRS PLUMBING INC\n412 N Market St , KAYSVILLE, UT\nPHONE\nEMAIL\nPlumbing Contractor\nContacts\nDescription: UTA Mt Ogden admin building. Canopy \npermit BLDC003700-2026\nValuation: $13746913.00\nTotal Sq Feet: 13,750.00\nInspection Requests:\nTo Schedule Inspections Monday thru \nFriday, 8am-5pm, call \nPHONE\nFees Amount\nCentral Weber Sewer \nDistrict Collection Fee\n$12.00 \nCentral Weber Sewer \nDistrict Fee\n$20,073.00 \nState Fee $572.81 \nFinal Permit Valuation Fee $57,210.40 \nPermit Deposit $70.50 \nPlan Review Fee $37,232.58 \n$115,171.29 Total\nAmt PaidPayments\nTotal Fees $115,171.29 \nMoney Order $115,171.29 \nAmount Due: $0.00 \nOther Information:\nSubdivision: \nLot #: \nZoning: C-3\nCode Edition: 2021",
-  "Permit No. BLDC003776-2026 \nPermit Type:Building Commercial\nWork Classification:New Build\nPermit Status:Issued\nPermit\nCity of Ogden\n2549 Washington Blvd.\nOgden UT, 84401\nIssue Date: 11/17/2026 Expiration Date: 5/16/2027*\n160 Depot Dr , OGDEN, UT  84404 \nLocation Address Parcel Number\n12-197-0008\nProject\nOGDEN CITY CORP\n2549 Washington Blvd , OGDEN, UT  84401\nOwner BOYER COMPANY\n1150 Depot Dr Ste 100 , OGDEN, UT  84404\nPHONE\nEMAIL\nApplicant\nSpecialized HVAC LLC\n1377 W 75 N , Centerville, UT  84014\nPHONE\nEMAIL\nMechanical Contractor CK2 LLC\n2520 W 4985 S , TAYLORSVILLE, UT  84129\nPHONE\nEMAIL\nElectrical Contractor\nCRAIG BRODERICK PLUMBING LLC\n6252 S Mount Logan Way , TAYLORSVILLE, UT  84129\nPHONE\nEMAIL\nPlumbing Contractor GREAT BASIN ENGINEERING\n, \nPHONE\nEMAIL\nEngineer\nE K BAILEY CONSTRUCTION INC\n1243 N Washington , HARRISVILLE, UT  84404\nPHONE\nEMAIL\nContractor GREAT BASIN ENGINEERING\n5746 S 1475 E , Ogden, UT  84403\nPHONE\nEMAIL\nEngineer\nRESOLUT\n181 E 5600 S , MURRAY, UT  84107\nPHONE\nEngineer GSBS ARCHITECTS\n375 W 200 S , SALT LAKE CITY, UT  84101\nPHONE\nArchitect\nDUNN ASSOCIATES, INC\n, \nPHONE\nEngineer LYNK ENGINEERS\n324 S State St Suite 400 , SALT LAKE CITY, UT  84111\nPHONE\nEngineer\nContacts\nDescription: BD0 160: WARM & DARK SHELL \nNEW BUILD - CONCURRENT SITE PLAN REVIEW\nValuation: $3500000.00\nTotal Sq Feet: 50,000.00\nInspection Requests:\nTo Schedule Inspections Monday thru \nFriday, 8am-5pm, call \nPHONE\nFees Amount\nCentral Weber Sewer \nDistrict Collection Fee\n$12.00 \nCentral Weber Sewer \nDistrict Fee\n$10,179.00 \nAmt PaidPayments\nTotal Fees $40,291.09 \nCredit Card $40,291.09 \nAmount Due: $0.00 \nOther Information:\nSubdivision: \nLot #: \nZoning: DDR\nCode Edition: 2024",
-  "Permit No. BLDR016712-2026 \nPermit Type:Building Residential\nWork Classification:New Build\nPermit Status:Issued\nPermit\nCity of Ogden\n2549 Washington Blvd.\nOgden UT, 84401\nIssue Date: 11/10/2026 Expiration Date: 5/8/2027*\n2544 Adams Ave , OGDEN, UT  84401 \nLocation Address Parcel Number\n01-138-0009\nProject\nThe Vibe\nCOLOR SKY HOMES LLC\n4062 Bona Villa Dr , OGDEN, UT  84403\nOwner Studio 8 Architects\n520 26Th St , OGDEN, UT  84401\nPHONE\nEMAIL\nApplicant\nStudio 8 Architects\n520 26Th St , OGDEN, UT  84401\nPHONE\nEMAIL\nApplicant Imagine Contracting Group, LLC\n8764 N Pinehurst Dr , EAGLE MOUNTAIN, UT  84005\nPHONE\nEMAIL\nGeneral Contractor\nChristensen Air Solutions, LLC\n, \nPHONE\nEMAIL\nMechanical Contractor T S ELECTRIC, INC.\n6220 S 300 W , Murray, UT  84107\nPHONE\nElectrical Contractor\nQuick Quality Construction, Inc.\n, OREM, UT  84057\nPHONE\nPlumbing Contractor VMH LLC\n549 25Th St 300 , OGDEN, UT  84401\nPHONE\nEMAIL\nAuthorized Agent\nContacts\nDescription: Two-plex Townhomes at the Vibe. 2544 & \n2548 Adams Ave\nValuation: $750000.00\nTotal Sq Feet: 2,858.00\nInspection Requests:\nTo Schedule Inspections Monday thru \nFriday, 8am-5pm, call \nPHONE\nFees Amount\nPL - Planning Inspection \nFee\n$250.00 \nCentral Weber Sewer \nDistrict Collection Fee\n$12.00 \nCentral Weber Sewer \nDistrict Fee\n$7,222.00 \nFinal Permit Valuation Fee $4,910.25 \nPermit Deposit $70.50 \nState Fee $49.81 \nPlan Review Fee $3,237.49 \n$15,752.05 Total\nAmt PaidPayments\nTotal Fees $15,752.05 \nCheck $15,752.05 \nAmount Due: $0.00 \nOther Information:\nSubdivision: \nLot #: \nZoning: \nCode Edition: 2021"
- ],
- "classes": [
-  "Addition",
-  "Damage/Repair",
-  "Electrical",
-  "Fire Alarm",
-  "Fire Suppression",
-  "Land Use",
-  "Mechanical",
-  "New Build",
-  "Plumbing",
-  "Re-Roof",
-  "Remodel",
-  "Residential Demolition",
-  "Retaining Wall",
-  "Siding",
-  "Sign",
-  "Site Work",
-  "Solar"
- ],
- "perpage": [
-  0,
-  0,
-  1,
-  0,
-  1,
-  0,
-  1,
-  0,
-  1,
-  0,
-  1,
-  1,
-  1,
-  0,
-  1,
-  1,
-  1,
-  1,
-  0,
-  1
+ },
+ "rows": [
+  {
+   "company": "Tri Pointe Homes",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-09-29",
+     "what": "Single Family Dwelling",
+     "val": "575975.33",
+     "at": "1251 N 520 East",
+     "city": "Orem",
+     "permit": "26-2389",
+     "url": "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf"
+    },
+    {
+     "d": "2026-09-16",
+     "what": "Single Family Dwelling",
+     "val": "773835.62",
+     "at": "1226 N 590 East",
+     "city": "Orem",
+     "permit": "26-2246",
+     "url": "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf"
+    },
+    {
+     "d": "2026-09-01",
+     "what": "Single Family Dwelling",
+     "val": "650926.10",
+     "at": "1270 N 590 East",
+     "city": "Orem",
+     "permit": "26-2210",
+     "url": "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf"
+    },
+    {
+     "d": "2026-07-01",
+     "what": "Single Family Dwelling",
+     "val": "821242.95",
+     "at": "536 E 1265 North",
+     "city": "Orem",
+     "permit": "26-1469",
+     "url": "https://orem.gov/wp-content/uploads/2026/08/Building-Permits-July-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Arive Homes",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-09-25",
+     "what": "Single Family Dwelling",
+     "val": "756404.99",
+     "at": "520 S 800 West",
+     "city": "Orem",
+     "permit": "26-2438",
+     "url": "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf"
+    },
+    {
+     "d": "2026-09-17",
+     "what": "Single Family Dwelling",
+     "val": "612192.54",
+     "at": "570 S 800 West",
+     "city": "Orem",
+     "permit": "26-2132",
+     "url": "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf"
+    },
+    {
+     "d": "2026-09-01",
+     "what": "Single Family Dwelling",
+     "val": "641009.57",
+     "at": "506 S 800 West",
+     "city": "Orem",
+     "permit": "26-1593",
+     "url": "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Datwyler Construction LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-09-22",
+     "what": "Single Family Dwelling",
+     "val": "684132.65",
+     "at": "1026 E 590 South",
+     "city": "Orem",
+     "permit": "26-2008",
+     "url": "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Pinnacle Builders",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-09-17",
+     "what": "Single Family Dwelling",
+     "val": "870699.94",
+     "at": "518 S 840 West",
+     "city": "Orem",
+     "permit": "26-2435",
+     "url": "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf"
+    },
+    {
+     "d": "2026-09-10",
+     "what": "Single Family Dwelling",
+     "val": "697166.26",
+     "at": "548 S 840 West",
+     "city": "Orem",
+     "permit": "26-1999",
+     "url": "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf"
+    },
+    {
+     "d": "2026-08-25",
+     "what": "Single Family Dwelling",
+     "val": "1098499.50",
+     "at": "513 S 840 West",
+     "city": "Orem",
+     "permit": "26-2263",
+     "url": "https://orem.gov/wp-content/uploads/2026/09/Building-Permits-August-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Whitehaven Builders LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-09-15",
+     "what": "Single Family Dwelling",
+     "val": "525329.82",
+     "at": "712 E 1450 North",
+     "city": "Orem",
+     "permit": "26-2257",
+     "url": "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf"
+    },
+    {
+     "d": "2026-10-02",
+     "what": "Single Family Dwelling",
+     "val": "497217.00",
+     "at": "1339 N 750 East",
+     "city": "Orem",
+     "permit": "26-2461",
+     "url": "https://orem.gov/wp-content/uploads/2026/11/Building-Permits-2026-October.pdf"
+    },
+    {
+     "d": "2026-10-01",
+     "what": "Single Family Dwelling",
+     "val": "606285.23",
+     "at": "733 E 1500 North",
+     "city": "Orem",
+     "permit": "26-2213",
+     "url": "https://orem.gov/wp-content/uploads/2026/11/Building-Permits-2026-October.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Tri Pointe Homes Holdings",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-09-01",
+     "what": "Single Family Dwelling",
+     "val": "648027.74",
+     "at": "1236 N 565 East",
+     "city": "Orem",
+     "permit": "26-2176",
+     "url": "https://orem.gov/wp-content/uploads/2026/10/Building-Permits-September-2026.pdf"
+    },
+    {
+     "d": "2026-08-27",
+     "what": "Single Family Dwelling",
+     "val": "889870.11",
+     "at": "1238 N 590 East",
+     "city": "Orem",
+     "permit": "26-1785",
+     "url": "https://orem.gov/wp-content/uploads/2026/09/Building-Permits-August-2026.pdf"
+    },
+    {
+     "d": "2026-08-19",
+     "what": "Single Family Dwelling",
+     "val": "643008.17",
+     "at": "1250 N 590 East",
+     "city": "Orem",
+     "permit": "26-1775",
+     "url": "https://orem.gov/wp-content/uploads/2026/09/Building-Permits-August-2026.pdf"
+    },
+    {
+     "d": "2026-07-28",
+     "what": "Single Family Dwelling",
+     "val": "651715.16",
+     "at": "1234 N 590 East",
+     "city": "Orem",
+     "permit": "26-1471",
+     "url": "https://orem.gov/wp-content/uploads/2026/08/Building-Permits-July-2026.pdf"
+    },
+    {
+     "d": "2026-06-22",
+     "what": "Single Family Dwelling",
+     "val": "764757.96",
+     "at": "548 E 1265 North",
+     "city": "Orem",
+     "permit": "26-1539",
+     "url": "https://orem.gov/wp-content/uploads/2026/07/Building-Permits-2026-June.pdf"
+    },
+    {
+     "d": "2026-06-16",
+     "what": "Single Family Dwelling",
+     "val": "774054.12",
+     "at": "1283 N 565 East",
+     "city": "Orem",
+     "permit": "26-1377",
+     "url": "https://orem.gov/wp-content/uploads/2026/07/Building-Permits-2026-June.pdf"
+    },
+    {
+     "d": "2026-06-02",
+     "what": "Single Family Dwelling",
+     "val": "651751.17",
+     "at": "558 E 1265 North",
+     "city": "Orem",
+     "permit": "26-1225",
+     "url": "https://orem.gov/wp-content/uploads/2026/07/Building-Permits-2026-June.pdf"
+    },
+    {
+     "d": "2026-06-02",
+     "what": "Single Family Dwelling",
+     "val": "650354.29",
+     "at": "522 E 1265 North",
+     "city": "Orem",
+     "permit": "26-1224",
+     "url": "https://orem.gov/wp-content/uploads/2026/07/Building-Permits-2026-June.pdf"
+    },
+    {
+     "d": "2026-03-05",
+     "what": "Single Family Dwelling",
+     "val": "737607.74",
+     "at": "577 E 1225 North",
+     "city": "Orem",
+     "permit": "26-0414",
+     "url": "https://orem.gov/wp-content/uploads/2026/04/Building-Permits-2026-March.pdf"
+    },
+    {
+     "d": "2026-03-02",
+     "what": "Single Family Dwelling",
+     "val": "678830.62",
+     "at": "583 E 1225 North",
+     "city": "Orem",
+     "permit": "26-0410",
+     "url": "https://orem.gov/wp-content/uploads/2026/04/Building-Permits-2026-March.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Ivory Homes",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-08-27",
+     "what": "Single Family Dwelling",
+     "val": "507782.05",
+     "at": "1101 N 430 East",
+     "city": "Orem",
+     "permit": "26-1885",
+     "url": "https://orem.gov/wp-content/uploads/2026/09/Building-Permits-August-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Grove Homes LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-08-21",
+     "what": "Single Family Dwelling",
+     "val": "2327433.87",
+     "at": "1365 E Windsor Court",
+     "city": "Orem",
+     "permit": "26-1749",
+     "url": "https://orem.gov/wp-content/uploads/2026/09/Building-Permits-August-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Built Construction",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-08-04",
+     "what": "Single Family Dwelling",
+     "val": "2327433.87",
+     "at": "305 S 900 East",
+     "city": "Orem",
+     "permit": "26-1639",
+     "url": "https://orem.gov/wp-content/uploads/2026/09/Building-Permits-August-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Jon Davis Construction Inc",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-07-30",
+     "what": "Single Family Dwelling",
+     "val": "495241.26",
+     "at": "183 W 450 South",
+     "city": "Orem",
+     "permit": "26-1400",
+     "url": "https://orem.gov/wp-content/uploads/2026/08/Building-Permits-July-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Brenda Morrison",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-07-23",
+     "what": "Single Family Dwelling",
+     "val": "850000.00",
+     "at": "215 W 450 South",
+     "city": "Orem",
+     "permit": "26-1515",
+     "url": "https://orem.gov/wp-content/uploads/2026/08/Building-Permits-July-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Havenbuilt Development LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-26",
+     "what": "Single Family Dwelling",
+     "val": "466603.23",
+     "at": "360 W 255 South",
+     "city": "Orem",
+     "permit": "26-1675",
+     "url": "https://orem.gov/wp-content/uploads/2026/06/Building-Permits-May-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "David Johnston",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-15",
+     "what": "Single Family Dwelling",
+     "val": "690876.73",
+     "at": "635 N 500 West",
+     "city": "Orem",
+     "permit": "26-1170",
+     "url": "https://orem.gov/wp-content/uploads/2026/06/Building-Permits-May-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Patterson Homes",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-11",
+     "what": "Single Family Dwelling",
+     "val": "745807.07",
+     "at": "1555 N 275 West",
+     "city": "Orem",
+     "permit": "26-1093",
+     "url": "https://orem.gov/wp-content/uploads/2026/06/Building-Permits-May-2026.pdf"
+    },
+    {
+     "d": "2026-05-04",
+     "what": "Single Family Dwelling",
+     "val": "739335.71",
+     "at": "1615 N 320 East",
+     "city": "Orem",
+     "permit": "26-1008",
+     "url": "https://orem.gov/wp-content/uploads/2026/06/Building-Permits-May-2026.pdf"
+    },
+    {
+     "d": "2026-06-30",
+     "what": "Single Family Dwelling",
+     "val": "603739.14",
+     "at": "1527 N 275 West",
+     "city": "Orem",
+     "permit": "26-1466",
+     "url": "https://orem.gov/wp-content/uploads/2026/07/Building-Permits-2026-June.pdf"
+    },
+    {
+     "d": "2026-03-30",
+     "what": "Single Family Dwelling",
+     "val": "569498.20",
+     "at": "1625 N 320 East",
+     "city": "Orem",
+     "permit": "26-0730",
+     "url": "https://orem.gov/wp-content/uploads/2026/04/Building-Permits-2026-March.pdf"
+    },
+    {
+     "d": "2026-03-17",
+     "what": "Single Family Dwelling",
+     "val": "774534.60",
+     "at": "1528 N 275 West",
+     "city": "Orem",
+     "permit": "26-0565",
+     "url": "https://orem.gov/wp-content/uploads/2026/04/Building-Permits-2026-March.pdf"
+    },
+    {
+     "d": "2026-02-25",
+     "what": "Single Family Dwelling",
+     "val": "740689.60",
+     "at": "1636 N 320 East",
+     "city": "Orem",
+     "permit": "26-0372",
+     "url": "https://orem.gov/wp-content/uploads/2026/03/Building-Permits-2026-February.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Brian H Nuttall",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-08",
+     "what": "Single Family Dwelling",
+     "val": "608755.27",
+     "at": "747 E 1500 North",
+     "city": "Orem",
+     "permit": "26-0817",
+     "url": "https://orem.gov/wp-content/uploads/2026/06/Building-Permits-May-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "DOUG DEGELBECK",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-04-10",
+     "what": "Single Family Dwelling",
+     "val": "393725.97",
+     "at": "557 N 500 West",
+     "city": "Orem",
+     "permit": "26-0675",
+     "url": "https://orem.gov/wp-content/uploads/2026/05/Building-Permit-April-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Maple Shade Renovations",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-04-09",
+     "what": "Single Family Dwelling",
+     "val": "821869.32",
+     "at": "1773 S 80 West",
+     "city": "Orem",
+     "permit": "26-0347",
+     "url": "https://orem.gov/wp-content/uploads/2026/05/Building-Permit-April-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Wynne Construction LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-04-02",
+     "what": "Single Family Dwelling",
+     "val": "570276.53",
+     "at": "1676 S Lakewood Dr",
+     "city": "Orem",
+     "permit": "26-0500",
+     "url": "https://orem.gov/wp-content/uploads/2026/05/Building-Permit-April-2026.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Torchlight LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-10-27",
+     "what": "Single Family Dwelling",
+     "val": "763316.78",
+     "at": "1643 N Mountain Oaks",
+     "city": "Orem",
+     "permit": "26-2822",
+     "url": "https://orem.gov/wp-content/uploads/2026/11/Building-Permits-2026-October.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Stout",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-10-26",
+     "what": "New Commercial Build",
+     "val": "4361890.86",
+     "at": "866 N 400 West",
+     "city": "Orem",
+     "permit": "26-2387",
+     "url": "https://orem.gov/wp-content/uploads/2026/11/Building-Permits-2026-October.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Ridgeway Construction",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-06-16",
+     "what": "Single Family Dwelling",
+     "val": "547725.45",
+     "at": "1987 N 400 West",
+     "city": "Orem",
+     "permit": "26-1202",
+     "url": "https://orem.gov/wp-content/uploads/2026/07/Building-Permits-2026-June.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Vellinga Custom Homes",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-06-15",
+     "what": "Single Family Dwelling",
+     "val": "964457.62",
+     "at": "539 S 840 West",
+     "city": "Orem",
+     "permit": "26-1376",
+     "url": "https://orem.gov/wp-content/uploads/2026/07/Building-Permits-2026-June.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Zip 2 Construction LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-06-08",
+     "what": "Single Family Dwelling",
+     "val": "958142.33",
+     "at": "983 S 800 East",
+     "city": "Orem",
+     "permit": "26-2922",
+     "url": "https://orem.gov/wp-content/uploads/2026/07/Building-Permits-2026-June.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Strickland Excavation",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-06-01",
+     "what": "Single Family Dwelling",
+     "val": "1351530.59",
+     "at": "217 W 530 South",
+     "city": "Orem",
+     "permit": "26-1026",
+     "url": "https://orem.gov/wp-content/uploads/2026/07/Building-Permits-2026-June.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Bull Construction",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-03-02",
+     "what": "Single Family Dwelling",
+     "val": "458470.01",
+     "at": "714 S 900 East",
+     "city": "Orem",
+     "permit": "26-0019",
+     "url": "https://orem.gov/wp-content/uploads/2026/04/Building-Permits-2026-March.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Sage Valley Construction",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-02-25",
+     "what": "Single Family Dwelling",
+     "val": "820776.76",
+     "at": "388 E 1350 North",
+     "city": "Orem",
+     "permit": "26-0198",
+     "url": "https://orem.gov/wp-content/uploads/2026/03/Building-Permits-2026-February.pdf"
+    }
+   ]
+  },
+  {
+   "company": "Edge Construction LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-11-16",
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "val": "1293604",
+     "at": "2816-4317, 2817-4325, 2818-4331, 2819-4335, 2820-4341 W Atwell St.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-november-2026.xlsx?t=202612011142100"
+    },
+    {
+     "d": "2026-11-02",
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "val": "1293604",
+     "at": "3001-4454, 3002-4450, 3003-4446, 3004-4442, 3005-4438 W Atwell St.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-november-2026.xlsx?t=202612011142100"
+    },
+    {
+     "d": "2026-11-09",
+     "what": "Building-SFR Permit SFR",
+     "val": "399863",
+     "at": "4373 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-november-2026.xlsx?t=202612011142100"
+    },
+    {
+     "d": "2026-11-16",
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "val": "1293604",
+     "at": "2816-4317, 2817-4325, 2818-4331, 2819-4335, 2820-4341 W Atwell St.",
+     "city": "Riverton",
+     "permit": "19174",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570"
+    },
+    {
+     "d": "2026-11-02",
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "val": "1293604",
+     "at": "3001-4454, 3002-4450, 3003-4446, 3004-4442, 3005-4438 W Atwell St.",
+     "city": "Riverton",
+     "permit": "19131",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570"
+    },
+    {
+     "d": "2026-10-26",
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "val": "1293604",
+     "at": "3006-4434, 3007-4430, 3008-4426, 3009-4422, 3010-4418 W Atwell St.",
+     "city": "Riverton",
+     "permit": "19102",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570"
+    },
+    {
+     "d": "2026-10-19",
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "val": "1293604",
+     "at": "3011-4412, 3012-4408, 3013-4404, 3014-4398, 3015-4396 W Atwell St.",
+     "city": "Riverton",
+     "permit": "19089",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570"
+    },
+    {
+     "d": "2026-11-09",
+     "what": "Building-SFR Permit SFR",
+     "val": "399863",
+     "at": "4373 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "19145",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570"
+    },
+    {
+     "d": "2026-10-19",
+     "what": "Building-SFR Permit SFR",
+     "val": "434973",
+     "at": "4361 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "19083",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570"
+    },
+    {
+     "d": "2026-09-28",
+     "what": "Building-SFR Permit SFR",
+     "val": "445496.0",
+     "at": "4408 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "19032",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-september-2026.xlsx?t=202610121230050"
+    },
+    {
+     "d": "2026-08-17",
+     "what": "Building-MFR Permit 4-plex Townhome",
+     "val": "1060067.0",
+     "at": "2729-4415, 2730-4409, 2731-4405, 2732-4401 W Gatiss Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350"
+    },
+    {
+     "d": "2026-08-03",
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "val": "1330767.0",
+     "at": "2724-4439, 2725-4437, 2726-4431, 2727-4423, 2728-4419 W Gatiss Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350"
+    },
+    {
+     "d": "2026-08-12",
+     "what": "Building-SFR Permit SFR",
+     "val": "428303.0",
+     "at": "4354 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350"
+    },
+    {
+     "d": "2026-08-12",
+     "what": "Building-SFR Permit SFR",
+     "val": "487381.0",
+     "at": "4362 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350"
+    },
+    {
+     "d": "2026-08-03",
+     "what": "Building-SFR Permit SFR",
+     "val": "445496.0",
+     "at": "4339 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350"
+    },
+    {
+     "d": "2026-07-22",
+     "what": "Building- Commercial Clubhouse",
+     "val": "414825.0",
+     "at": "13509 S Greenford Lane",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-27",
+     "what": "Building-MFR Permit 4-plex Townhome",
+     "val": "1060067.0",
+     "at": "2720-4451, 2721-4447, 2722-4443, 2723-4441 W Gatiss Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-20",
+     "what": "Building-MFR Permit 4-plex Townhome",
+     "val": "1060067.0",
+     "at": "2716-4467, 2717-4463, 2718-4457, 2719-4453 W Gatiss Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-20",
+     "what": "Building-MFR Permit 4-plex Townhome",
+     "val": "1060067.0",
+     "at": "2629-4328, 2630-4326, 2631-4322, 2632-4318 W Garriga Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-07",
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "val": "1345447.0",
+     "at": "2624-4354, 2625-4348, 2626-4344, 2627-4338, 2628-4434 W Garriga Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-06",
+     "what": "Building-MFR Permit 4-plex Townhome",
+     "val": "1060067.0",
+     "at": "2620-4374, 2621-4368, 2622-4364, 2623-4362 W Garriga Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-06",
+     "what": "Building-MFR Permit 4-plex Townhome",
+     "val": "1060067.0",
+     "at": "2616-4394, 2617-4388, 2618-4384, 2619-4378 W Garriga Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-06",
+     "what": "Building-MFR Permit 4-plex Townhome",
+     "val": "1060067.0",
+     "at": "2612-4416, 2613-4414, 2614-4406, 2615-4402 W Garriga Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-27",
+     "what": "Building-SFR Permit SFR",
+     "val": "431888.0",
+     "at": "4346 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-20",
+     "what": "Building-SFR Permit SFR",
+     "val": "426552.0",
+     "at": "4348 West Parnell Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-13",
+     "what": "Building-SFR Permit SFR",
+     "val": "393575.0",
+     "at": "4364 West Parnell Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-20",
+     "what": "Building-SFR Permit SFR",
+     "val": "424376.0",
+     "at": "4378 West Parnell Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-09",
+     "what": "Building-SFR Permit SFR",
+     "val": "431283.0",
+     "at": "4351 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-07",
+     "what": "Building-SFR Permit SFR",
+     "val": "445496.0",
+     "at": "4387 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-07",
+     "what": "Building-SFR Permit SFR",
+     "val": "342855.0",
+     "at": "4386 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-06",
+     "what": "Building-SFR Permit SFR",
+     "val": "399863.0",
+     "at": "4331 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-07",
+     "what": "Building-SFR Permit SFR",
+     "val": "370937.0",
+     "at": "4321 West Ledger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-05-26",
+     "what": "Building-MFR Permit 4-plex Townhome",
+     "val": "1096084",
+     "at": "2633-4317, 2634-4321, 2635-4327, 2636-4331 W Garriga Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    },
+    {
+     "d": "2026-05-19",
+     "what": "Building-SFR Permit SFR",
+     "val": "398847",
+     "at": "4369 West Denlinger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    },
+    {
+     "d": "2026-05-13",
+     "what": "Building-SFR Permit SFR",
+     "val": "445496",
+     "at": "4353 West Denlinger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    },
+    {
+     "d": "2026-05-06",
+     "what": "Building-SFR Permit SFR",
+     "val": "454403",
+     "at": "4333 West Denlinger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    },
+    {
+     "d": "2026-04-27",
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "val": "1316296",
+     "at": "2637-4337, 2638-4343, 2639-4347, 2640-4351, 2641-4355 W Garriga Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    },
+    {
+     "d": "2026-04-27",
+     "what": "Building-MFR Permit 4-plex Townhome",
+     "val": "1096084",
+     "at": "2642-4359, 2643-4363, 2644-4369, 2645-4375, W Garriga Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    },
+    {
+     "d": "2026-04-27",
+     "what": "Building-MFR Permit 4-plex Townhome",
+     "val": "1096084",
+     "at": "2646-4381, 2647-4385, 2648-4389, 2649-4393, W Garriga Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    },
+    {
+     "d": "2026-04-27",
+     "what": "Building-SFR Permit SFR",
+     "val": "412361",
+     "at": "4323 West Denlinger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    },
+    {
+     "d": "2026-04-23",
+     "what": "Building-SFR Permit SFR",
+     "val": "399863",
+     "at": "4343 West Denlinger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    },
+    {
+     "d": "2026-04-27",
+     "what": "Building-SFR Permit SFR",
+     "val": "13626",
+     "at": "4383 West Denlinger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    },
+    {
+     "d": "2026-04-20",
+     "what": "Building-SFR Permit SFR",
+     "val": "426792",
+     "at": "4365 West Denlinger Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    },
+    {
+     "d": "2026-02-23",
+     "what": "Building-MFR Permit 6-plex Townhome",
+     "val": "1581452.0",
+     "at": "2656-4425, 2657-4429, 2658-4433, 2659-4435, 2660-4439, 2661-4445 W Garriga Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240"
+    },
+    {
+     "d": "2026-02-23",
+     "what": "Building-MFR Permit 6-plex Townhome",
+     "val": "1581452.0",
+     "at": "2650-4403, 2651-4407, 2652-4411, 2653-4413, 2654-4417, 2655-4421 W Garriga Ln.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240"
+    },
+    {
+     "d": "2026-02-23",
+     "what": "Building-SFR Permit SFR",
+     "val": "582195.0",
+     "at": "13556 South Zola Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240"
+    },
+    {
+     "d": "2026-02-18",
+     "what": "Building-SFR Permit SFR",
+     "val": "426552.0",
+     "at": "13526 South Zola Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240"
+    },
+    {
+     "d": "2026-02-02",
+     "what": "Building-SFR Permit SFR",
+     "val": "436350.0",
+     "at": "13523 South Zola Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240"
+    },
+    {
+     "d": "2026-02-09",
+     "what": "Building-SFR Permit SFR",
+     "val": "445496.0",
+     "at": "13538 South Zola Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240"
+    },
+    {
+     "d": "2026-01-26",
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "val": "1293604",
+     "at": "2677-4395, 2678-4397, 2679-4401, 2680-4405 2681-4409 W Templar Dr.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    },
+    {
+     "d": "2026-01-26",
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "val": "1293604",
+     "at": "2672-4371, 2673-4377, 2674-4383, 2675-4387 2676-4391 W Templar Dr.",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    },
+    {
+     "d": "2026-01-07",
+     "what": "Building-SFR Permit SFR",
+     "val": "428392",
+     "at": "13553 South Zola Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    },
+    {
+     "d": "2026-01-07",
+     "what": "Building-SFR Permit SFR",
+     "val": "407053",
+     "at": "13517 South Luther Lane",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    },
+    {
+     "d": "2026-01-12",
+     "what": "Building-SFR Permit SFR",
+     "val": "399863",
+     "at": "13518 South Zola Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    },
+    {
+     "d": "2026-01-21",
+     "what": "Building-SFR Permit SFR",
+     "val": "402437",
+     "at": "13481 South Luther Lane",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    },
+    {
+     "d": "2026-01-26",
+     "what": "Building-SFR Permit SFR",
+     "val": "414605",
+     "at": "13501 South Luther Lane",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    }
+   ]
+  },
+  {
+   "company": "Wasatch Framers, Inc.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-11-23",
+     "what": "Commercial Tenant Finish Permit TI",
+     "val": "60825",
+     "at": "3988 W 13400 S   Suite 300",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-november-2026.xlsx?t=202612011142100"
+    }
+   ]
+  },
+  {
+   "company": "Stallings Construction, Inc.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-10-29",
+     "what": "Building- Commercial Rostrum Remodel for ADA access",
+     "val": "89520",
+     "at": "11970 S 1940 W",
+     "city": "Riverton",
+     "permit": "19179",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570"
+    }
+   ]
+  },
+  {
+   "company": "ATI Restoration, LLC.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-10-26",
+     "what": "Building Permit fire rebuild",
+     "val": "0",
+     "at": "2549 West 12420 South",
+     "city": "Riverton",
+     "permit": "19110",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570"
+    }
+   ]
+  },
+  {
+   "company": "Moore Homes, LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-09-23",
+     "what": "Building-SFR Permit SFR",
+     "val": "0.0",
+     "at": "11698 South Myers Hollow Circle",
+     "city": "Riverton",
+     "permit": "18971",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-september-2026.xlsx?t=202610121230050"
+    },
+    {
+     "d": "2026-07-07",
+     "what": "Building-SFR Permit SFR",
+     "val": "470884.0",
+     "at": "11724 South Myers Hollow Circle",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    },
+    {
+     "d": "2026-07-07",
+     "what": "Building-SFR Permit SFR",
+     "val": "435461.0",
+     "at": "11764 South Myers Hollow Circle",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    }
+   ]
+  },
+  {
+   "company": "RDGM Construction LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-08-11",
+     "what": "Building- Commercial New 2 story building",
+     "val": "0.0",
+     "at": "13083 S Redwood Rd",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350"
+    }
+   ]
+  },
+  {
+   "company": "D&A Contracting Inc",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-08-17",
+     "what": "Building Permit Addition",
+     "val": "50321.0",
+     "at": "2564 W 12875 S",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350"
+    }
+   ]
+  },
+  {
+   "company": "Lynn Murdock",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-08-17",
+     "what": "Building-Addition Permit new addition to home",
+     "val": "42545.0",
+     "at": "13990 South Ben Lomond Peak Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350"
+    }
+   ]
+  },
+  {
+   "company": "Michael Christensen",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-08-07",
+     "what": "Building-Addition Permit home addition",
+     "val": "158288.0",
+     "at": "3580 West 12350 South",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350"
+    }
+   ]
+  },
+  {
+   "company": "Highmark Builders, Inc.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-08-12",
+     "what": "Building-SFR Permit SFR",
+     "val": "849216.0",
+     "at": "13364 South Treehouse Lane",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350"
+    }
+   ]
+  },
+  {
+   "company": "Osmond Construction LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-08-13",
+     "what": "Commercial Tenant Finish Permit TI",
+     "val": "58024.0",
+     "at": "12843 S Redwood Rd   Suite C",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-august-2026.xlsx?t=202609011105350"
+    },
+    {
+     "d": "2026-05-13",
+     "what": "Commercial Tenant Finish Permit TI",
+     "val": "71359",
+     "at": "12897 S Redwood Rd   Suite C",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    }
+   ]
+  },
+  {
+   "company": "KT Nokes, LLC.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-07-16",
+     "what": "Building Permit Addition",
+     "val": "197574.0",
+     "at": "11896 S 2160 W",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    }
+   ]
+  },
+  {
+   "company": "Sean Matz",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-07-10",
+     "what": "Building-Addition Permit new home addition",
+     "val": "242291.0",
+     "at": "3242 West 13120 South",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-july-2026.xlsx?t=202608051733050"
+    }
+   ]
+  },
+  {
+   "company": "Six Star Management, LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-05",
+     "what": "Building- Commercial Drive Thru Oil Change",
+     "val": "400000",
+     "at": "1754 West 12600 South",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    }
+   ]
+  },
+  {
+   "company": "Copperhead Construction, LLC.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-01",
+     "what": "Building-Addition Permit new home addition",
+     "val": "183334",
+     "at": "2010 West 13550 South",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    }
+   ]
+  },
+  {
+   "company": "Lowell E. Smith Construction, Inc.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-18",
+     "what": "Building-Addition Permit new addition",
+     "val": "90632",
+     "at": "3442 West Johnson Creek Cove",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    }
+   ]
+  },
+  {
+   "company": "Wagco, LLC.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-14",
+     "what": "Building-Addition Permit new addition",
+     "val": "70909",
+     "at": "12176 South 1430 West",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    }
+   ]
+  },
+  {
+   "company": "Bangerter Homes",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-18",
+     "what": "Building-SFR Permit SFR",
+     "val": "744980",
+     "at": "11772 South Myers Park Lane",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    }
+   ]
+  },
+  {
+   "company": "CRC Construction Inc",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-13",
+     "what": "Commercial Tenant Finish Permit TI Remodel",
+     "val": "350000",
+     "at": "4582 W Kestrel Range Rd   A-110",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    }
+   ]
+  },
+  {
+   "company": "Ashton-Foote Contracting, LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-01",
+     "what": "Commercial Tenant Finish Permit TI Remodel",
+     "val": "10000",
+     "at": "1864 W 12600 S   Suite 4",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    }
+   ]
+  },
+  {
+   "company": "SB Construction, LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-05-22",
+     "what": "Commercial Tenant Finish Permit Restaurant TI Remodel",
+     "val": "330559",
+     "at": "13253 S Teal Ridge Way   J-190",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-may-2026.xlsx?t=202606031258070"
+    }
+   ]
+  },
+  {
+   "company": "Cook Builders, Inc.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-04-01",
+     "what": "Building- Commercial Facade upgrade",
+     "val": "800000",
+     "at": "1722-1724 W 12600 S",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    }
+   ]
+  },
+  {
+   "company": "Blue Stone Development, LLC.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-04-23",
+     "what": "Building-SFR Permit SFR",
+     "val": "516766",
+     "at": "11753 South Myers Park Lane",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    }
+   ]
+  },
+  {
+   "company": "Silverhawk Enterprises",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-04-08",
+     "what": "Commercial Tenant Finish Permit Restaurant TI Remodel",
+     "val": "46726",
+     "at": "13222 S Tree Sparrow Dr.   Suite R-100",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    }
+   ]
+  },
+  {
+   "company": "RLS Construction LLC dba Squires Construction",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-04-17",
+     "what": "Commercial Tenant Finish Permit TI",
+     "val": "1700000",
+     "at": "12733 S 4000 W Suites 600-1500",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    }
+   ]
+  },
+  {
+   "company": "Hunt Construction of Utah, Inc",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-04-06",
+     "what": "Commercial Tenant Finish Permit TI Remodel",
+     "val": "4593000",
+     "at": "3741 W 12600 S",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-april-2026.xlsx?t=202606031301530"
+    }
+   ]
+  },
+  {
+   "company": "Jayson Kesler",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-02-20",
+     "what": "Building-Addition Permit home addition",
+     "val": "153900.0",
+     "at": "12770 South Bergen Circle",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240"
+    }
+   ]
+  },
+  {
+   "company": "Christofer Deschler",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-02-05",
+     "what": "Building-Addition Permit new home addition",
+     "val": "28032.0",
+     "at": "5247 West Autumn Creek Drive",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240"
+    }
+   ]
+  },
+  {
+   "company": "Streamline Construction, LLC dba Mountain River Construction",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-02-17",
+     "what": "Commercial Tenant Finish Permit TI",
+     "val": "66483.0",
+     "at": "12871 S Redwood Rd Suite A",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240"
+    }
+   ]
+  },
+  {
+   "company": "Big Sky Construction Group LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-02-10",
+     "what": "Commercial Tenant Finish Permit TI",
+     "val": "222750.0",
+     "at": "13347 S Teal Ridge Way   N-160",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240"
+    }
+   ]
+  },
+  {
+   "company": "Raw Construction, LLC. dba All Service Restoration",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-02-23",
+     "what": "Commercial Tenant Finish Permit TI Remodel",
+     "val": "30000.0",
+     "at": "1777 W 12600 S",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-february-2026.xlsx?t=202603021242240"
+    }
+   ]
+  },
+  {
+   "company": "CORNERSTONE BUILDING & DESIGN, LLC.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-01-21",
+     "what": "Building-Addition Permit home addition",
+     "val": "239372",
+     "at": "3028 West 13245 S (Viola Ln)",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    }
+   ]
+  },
+  {
+   "company": "Oquendo Design + Build, LLC.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-01-29",
+     "what": "Building-SFR Permit SFR",
+     "val": "566678",
+     "at": "11717 South Aspen Field Lane",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    }
+   ]
+  },
+  {
+   "company": "Symphony Homes",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-01-26",
+     "what": "Building-SFR Permit SFR",
+     "val": "572543",
+     "at": "991 West Reining Way",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    }
+   ]
+  },
+  {
+   "company": "High Caliber Professionals, LLC.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-01-26",
+     "what": "Building-SFR Permit SFR",
+     "val": "436604",
+     "at": "11689 South Myers Park Lane",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    }
+   ]
+  },
+  {
+   "company": "Priority Builders",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-01-20",
+     "what": "Building-SFR Permit SFR-The Hay Plan",
+     "val": "374935",
+     "at": "1273 West Hendrix Street",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    }
+   ]
+  },
+  {
+   "company": "KB Construction & Renovation, LLC.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-01-02",
+     "what": "Building-SFR Permit",
+     "val": "511059",
+     "at": "11758 South Myers Park Lane",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    }
+   ]
+  },
+  {
+   "company": "Boman Construction, Inc.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2026-01-16",
+     "what": "Building-SFR Permit SFR",
+     "val": "432679",
+     "at": "13530 South 1920 West",
+     "city": "Riverton",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-january-2026.xlsx?t=202602031836240"
+    }
+   ]
+  }
  ]
 }
