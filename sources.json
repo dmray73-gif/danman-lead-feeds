@@ -30,9 +30,9 @@
    "name": "riverton",
    "jurisdiction": "Riverton",
    "url": "https://www.rivertonutah.gov/building/permits-report.php",
-   "linkMatch": "building-permit-report-[a-z]+-\\d{4}\\.pdf",
+   "linkMatch": "building-permit-report-[a-z]+-\\d{4}\\.xlsx",
    "maxFiles": 2,
-   "_note": "Moved Dec 2026 from /building to /building/permits-report.php (monthly PDF + XLSX)."
+   "_note": "Moved Dec 2026 from /building to /building/permits-report.php (monthly PDF + XLSX). Dec 21 2026: the XLSX is read (it has the contractor column), newest month first; the page lists January first, so only January and February had been read."
   },
   {
    "name": "summit-county",

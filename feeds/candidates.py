@@ -25,6 +25,8 @@ KEEP_ROLES = {"applicant", "developer", "builder", "owner", "company", "petition
 GOOD_ROLES = {"developer", "builder", "contractor", "applicant", "petitioner"}
 SIZE = re.compile(r"(\d[\d,]*)\s*(units?|lots?|homes|townhomes?|townhouses?|dwelling units?|apartments?|beds?)", re.I)
 
+LOOKUP_DAYS = 90
+
 def norm(s):
     s = re.sub(r"\(.*?\)", " ", s.lower())
     s = re.sub(r"\b(llc|l\.l\.c|l\.c|inc|incorporated|corp|corporation|co|company|the|lc)\b\.?", " ", s)
@@ -90,19 +92,36 @@ def score(row):
     if row["kinds"] & {"permit", "permit-report"}: s += 10  # a permit means insulation is close
     return min(s, 100)
 
+NEWB = re.compile(r"new construction|new single|new multi|multi-?family|townho|duplex|new commercial|commercial.*new construction", re.I)
+MINOR = re.compile(r"re-?roof|roofing|solar|mechanical|furnace|electrical|plumbing|water heater|garage|deck|fence|pool|sign\b|demo|accessory|battery|batteries", re.I)
+NOTCO = re.compile(r"owner|homeowner|\bself\b|^n/?a$|^none$|^tbd$|^$", re.I)
+
+def permit_names(it):
+    """Dec 21 2026: builders named on the monthly permit lists (Orem, Riverton) never reached the candidates, because only the
+    agenda parties were read. New homes, commercial builds and tenant finishes only; owner-builders are left out."""
+    from .pdfreports import parse_orem
+    P = it.get("permits") or [x for x in map(parse_orem, it.get("lines") or []) if x]
+    for p in P:
+        c = " ".join(str(p.get("contractor", "")).split()); what = (p.get("type", "") + " " + p.get("description", "")).strip()
+        if NOTCO.search(c) or MINOR.search(what): continue
+        yield c, p, what
+
 def builder_lookups(feed, since, limit=12):
     """Dec 20 2026 (Dan: Summit County "fix A"): new houses and buildings from permit lists that name no builder (Summit County),
     newest first, for the weekly run to look up the builder (a few searches a week)."""
-    out = []
+    from .pdfreports import parse_summit
+    since = (datetime.date.today() - datetime.timedelta(days=LOOKUP_DAYS)).isoformat()   # Dec 21 2026: the county posts its list about a
+    out = []                                       # month late, so a 21-day window was always empty; insulation follows a permit by months
     for it in feed.get("items", []):
         if not it.get("needsBuilder"): continue
-        for r in it.get("newBuildings") or []:
-            if r.get("date", "") >= since: out.append(dict(r, jurisdiction=it.get("jurisdiction", ""), source=it.get("source", ""), url=it.get("url", "")))
-    seen, uniq = set(), []
-    for r in sorted(out, key=lambda x: x.get("date", ""), reverse=True):
-        k = r.get("permit") or r.get("address")
-        if k in seen: continue
-        seen.add(k); uniq.append(r)
+        for r in [x for x in map(parse_summit, it.get("lines") or []) if x] or it.get("newBuildings") or []:
+            if r.get("date", "") >= since and NEWB.search(r.get("type", "")): out.append(dict(r, jurisdiction=it.get("jurisdiction", ""), source=it.get("source", ""), url=it.get("url", "")))
+    seen, uniq = {}, []
+    for r in sorted(out, key=lambda x: (x.get("date", ""), x.get("permit", "")), reverse=True):
+        lot = r["date"] + re.sub(r"-[^-]*\d[^-]*(-AM)?$", "", r.get("apn", ""))  # lots of one subdivision permitted the same day: one builder, one search
+        if any(r.get("permit") == u.get("permit") for u in uniq): continue
+        if lot in seen and "-" in r.get("apn", ""): seen[lot].setdefault("alsoAt", []).append(r["address"]); continue
+        seen[lot] = r; uniq.append(r)
     return uniq[:limit]
 
 def build(days=21, limit=60):
@@ -131,6 +150,18 @@ def build(days=21, limit=60):
                 r["projects"].append({"what": (it.get("title") or it.get("description") or "")[:120], "where": it.get("entity") or it.get("jurisdiction") or it.get("city") or "",
                                       "date": when, "size": ", ".join((it.get("sizes") or [])[:3]) or (str(it.get("valuation")) if it.get("valuation") else ""),
                                       "kind": it.get("kind", ""), "url": it.get("url", "")})
+        # builders named on permit lists: a business name, or any contractor on a job of $100,000 or more
+        for raw, p, what in permit_names(it):
+            try: val = float(p.get("valuation") or 0)
+            except ValueError: val = 0
+            name = clean(raw) or (raw if val >= 100000 and 3 <= len(raw) <= 60 and not JUNK.search(raw) else "")
+            key = norm(name) if name else ""
+            if len(key) < 4: continue
+            r = rows.setdefault(key, {"company": name, "roles": set(), "kinds": set(), "units": 0, "projects": []})
+            r["roles"].add("contractor"); r["kinds"].add("permit")
+            if len(r["projects"]) < 4:
+                r["projects"].append({"what": what[:120], "where": ", ".join(x for x in (p.get("address"), it.get("jurisdiction")) if x), "date": p.get("date", ""),
+                                      "size": "$" + format(int(val), ",") if val else "", "kind": "permit", "permit": p.get("permit", ""), "url": it.get("url", "")})
     out = []
     for key, r in rows.items():
         r["score"] = score(r)

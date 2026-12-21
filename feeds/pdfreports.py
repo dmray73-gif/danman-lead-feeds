@@ -6,7 +6,48 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 from .common import get, log, err, load, save, iid, today, score_text
 
-ROW = re.compile(r"^(\d{1,2}/\d{1,2}/\d{4})\s+(\d{3,})\s+(.+?)\s+([A-Z]{2})\s+([A-Z0-9][A-Z0-9.\-]*)\s+(\d+\s+.+)$")
+ROW = re.compile(r"^(\d{1,2}/\d{1,2}/\d{4})\s+(\d{3,})\s+(.+?)\s*\b([A-Z]{2})\s+([A-Z0-9][A-Z0-9.\-]*)\s+(\d+\s+.+)$")
+# Orem's monthly list: date, permit no., type, contractor, address, valuation
+OREM = re.compile(r"^(\d{1,2}/\d{1,2}/\d{4})\s+(\d{2}-\d+)\s+(Accessory Apartment|Single Family Dwelling|New Commercial Build|Multi[- ]Family[A-Za-z ]*?Dwelling|Town ?homes?|Duplex|Commercial [A-Z][a-z]+)\s+(.+?)\s+(\d+\s+[NSEW]\b.*?)\s+\$([\d,.]+)$")
+
+def _iso(d):
+    m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", str(d)); return f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}" if m else str(d)[:10]
+
+def parse_summit(l):
+    m = ROW.match(l)
+    return {"date": _iso(m.group(1)), "permit": m.group(2), "type": m.group(3), "area": m.group(4), "apn": m.group(5), "address": m.group(6).title()} if m else None
+
+def parse_orem(l):
+    m = OREM.match(l)
+    return {"date": _iso(m.group(1)), "permit": m.group(2), "type": m.group(3), "contractor": m.group(4), "address": m.group(5), "valuation": m.group(6).replace(",", "")} if m else None
+
+def parse_xlsx(content):
+    """A monthly permit list posted as a spreadsheet (Riverton). The header row is found by its 'contractor' and 'issue date'
+    columns; a row with text in only one cell is the group heading (Building-SFR Permit, ...) for the rows below it."""
+    from openpyxl import load_workbook
+    out = []
+    for ws in load_workbook(io.BytesIO(content), data_only=True).worksheets:
+        col, group = None, ""
+        for raw in ws.iter_rows(values_only=True):
+            r = [("" if c is None else c) for c in raw]; low = [str(c).strip().lower() for c in r]; full = [str(c).strip() for c in r if str(c).strip()]
+            if any("contractor" in c for c in low) and any("issue" in c for c in low):
+                f = lambda rx: next((i for i, c in enumerate(low) if re.search(rx, c)), None)
+                col = {"date": f("issue"), "description": f("desc"), "contractor": f("contractor"), "address": f("address"), "subdivision": f("subdiv"), "valuation": f("valu"), "permit": f("permit ?(#|no|num)"), "group": f("permit ?type|^type")}; continue
+            if len(full) == 1: group = re.sub(r"^group:\s*", "", full[0], flags=re.I); continue
+            if not col or col["date"] is None: continue
+            g = lambda k: str(r[col[k]]).strip() if col.get(k) is not None and col[k] < len(r) else ""
+            d = r[col["date"]]; d = d.date().isoformat() if isinstance(d, datetime.datetime) else _iso(d)
+            if not re.match(r"\d{4}-\d\d-\d\d$", d): continue
+            out.append({"date": d, "permit": g("permit"), "type": g("group") or group, "description": g("description"), "contractor": g("contractor"), "address": g("address"), "subdivision": g("subdivision"), "valuation": re.sub(r"[^\d.]", "", g("valuation"))})
+    return out
+
+def newest_first(urls):
+    """Monthly files named by month: newest month first (Riverton lists January first, so only January and February were read)."""
+    M = [m.lower() for m in MONTHS]
+    def k(u):
+        m = re.search(r"(" + "|".join(M) + r")[-_ ]*(20\d\d)", u, re.I)
+        return (int(m.group(2)), M.index(m.group(1).lower())) if m else (0, 0)
+    return sorted(dict.fromkeys(urls), key=k, reverse=True)
 
 def pull_html(src):
     """Dec 20 2026 (Dan: Summit County "fix A"): a permit list posted as the page's own text (Summit County's Issued Building
@@ -29,12 +70,10 @@ def pull_html(src):
         h = iid(src["name"], l)
         if h in mine: continue
         mine.add(h); new.append(l)
-        m = ROW.match(l)
-        if m:
-            d = m.group(1).split("/"); iso = f"{d[2]}-{int(d[0]):02d}-{int(d[1]):02d}"
-            rows.append({"date": iso, "permit": m.group(2), "type": m.group(3), "area": m.group(4), "apn": m.group(5), "address": m.group(6).title()})
-    if not seen.get(src["name"]) and len(new) > 40:   # first read: keep the year's lines as seen, report only the last 21 days
-        cut = (datetime.date.today() - datetime.timedelta(days=21)).isoformat(); rows = [x for x in rows if x["date"] >= cut]
+        x = parse_summit(l)
+        if x: rows.append(x)
+    if not seen.get(src["name"]) and len(new) > 40:   # first read: keep the year's lines as seen, report only the last 120 days (the county posts weeks late)
+        cut = (datetime.date.today() - datetime.timedelta(days=120)).isoformat(); rows = [x for x in rows if x["date"] >= cut]
     seen[src["name"]] = sorted(mine)
     from . import common
     if not common.PROBE: save("state/html_seen.json", seen)
@@ -53,21 +92,28 @@ def pull(src):
             s = BeautifulSoup(r.text, "html.parser")
             for a in s.find_all("a", href=True):
                 h, t = a["href"], a.get_text(" ", strip=True)
-                if re.search(src.get("linkMatch", r"permit"), h + " " + t, re.I) and re.search(r"\.pdf|DocumentCenter/View", h, re.I):
+                if re.search(src.get("linkMatch", r"permit"), h + " " + t, re.I) and re.search(r"\.pdf|\.xlsx|DocumentCenter/View", h, re.I):
                     urls.append(requests_join(src["url"], h))
     for u in guess_urls(src): urls.append(u)
     out = []
-    for u in urls[: src.get("maxFiles", 3)]:
+    for u in newest_first(urls)[: src.get("maxFiles", 3)]:
         r = get(u, timeout=90)
         if not r: continue
         sig = iid(u, len(r.content))
         if seen.get(u) == sig: continue
-        seen[u] = sig
+        if ".xlsx" not in u.lower(): seen[u] = sig
+        if ".xlsx" in u.lower():
+            try: permits = parse_xlsx(r.content)
+            except Exception as e: err("xlsx read failed", u, e); continue
+            if not permits: err("no permit rows found in", u); continue
+            seen[u] = sig
+            out.append({"id": iid("pdf", u, sig), "source": "pdf:" + src["name"], "kind": "permit-report", "jurisdiction": src["jurisdiction"],
+                        "url": u, "permits": permits[:400], "lines": [], "foundAt": today()}); continue
         try: text = "\n".join((p.extract_text() or "") for p in PdfReader(io.BytesIO(r.content)).pages[:60])
         except Exception as e: log("pdf fail", u, e); continue
         lines = [l.strip() for l in text.splitlines() if re.search(src.get("lineMatch", r"new|single|family|dwelling|commercial|townhome|apartment|multi"), l, re.I)]
         out.append({"id": iid("pdf", u, sig), "source": "pdf:" + src["name"], "kind": "permit-report", "jurisdiction": src["jurisdiction"],
-                    "url": u, "lines": lines[:800], "foundAt": today()})
+                    "url": u, "lines": lines[:800], "permits": [x for x in map(parse_orem, lines) if x], "foundAt": today()})
     from . import common
     if not common.PROBE: save("state/pdf_seen.json", seen)
     log("pdf", src["name"], len(out)); return out
