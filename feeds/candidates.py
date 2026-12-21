@@ -26,6 +26,7 @@ GOOD_ROLES = {"developer", "builder", "contractor", "applicant", "petitioner"}
 SIZE = re.compile(r"(\d[\d,]*)\s*(units?|lots?|homes|townhomes?|townhouses?|dwelling units?|apartments?|beds?)", re.I)
 
 LOOKUP_DAYS = 90
+PER_WEEK = 4   # the weekly run spends one search on each
 
 def norm(s):
     s = re.sub(r"\(.*?\)", " ", s.lower())
@@ -94,6 +95,7 @@ def score(row):
 
 NEWB = re.compile(r"new construction|new single|new multi|multi-?family|townho|duplex|new commercial|commercial.*new construction", re.I)
 MINOR = re.compile(r"re-?roof|roofing|solar|mechanical|furnace|electrical|plumbing|water heater|garage|deck|fence|pool|sign\b|demo|accessory|battery|batteries", re.I)
+BUILDJOB = re.compile(r"\bSFR\b|\bMFR\b|single family|multi-?family|dwelling|town ?home|duplex|apartment|new home|new house|addition|rebuild|commercial|tenant|\bTI\b|shell|warehouse|office", re.I)
 NOTCO = re.compile(r"owner|homeowner|\bself\b|^n/?a$|^none$|^tbd$|^$", re.I)
 
 def permit_names(it):
@@ -103,10 +105,10 @@ def permit_names(it):
     P = it.get("permits") or [x for x in map(parse_orem, it.get("lines") or []) if x]
     for p in P:
         c = " ".join(str(p.get("contractor", "")).split()); what = (p.get("type", "") + " " + p.get("description", "")).strip()
-        if NOTCO.search(c) or MINOR.search(what): continue
+        if NOTCO.search(c) or MINOR.search(what) or not BUILDJOB.search(what): continue   # siding, foundation repair, carports ... are not builders
         yield c, p, what
 
-def builder_lookups(feed, since, limit=12):
+def builder_lookups(feed, since):
     """Dec 20 2026 (Dan: Summit County "fix A"): new houses and buildings from permit lists that name no builder (Summit County),
     newest first, for the weekly run to look up the builder (a few searches a week)."""
     from .pdfreports import parse_summit
@@ -122,7 +124,15 @@ def builder_lookups(feed, since, limit=12):
         if any(r.get("permit") == u.get("permit") for u in uniq): continue
         if lot in seen and "-" in r.get("apn", ""): seen[lot].setdefault("alsoAt", []).append(r["address"]); continue
         seen[lot] = r; uniq.append(r)
-    return uniq[:limit]
+    # Four a week, never the same permit twice: this week's picks stay put all week (the weekly run reads them Sunday night)
+    y, w, _ = datetime.date.today().isocalendar(); wk = f"{y}-W{w:02d}"
+    served = load("state/lookups_served.json", {})
+    pick = [r for r in uniq if served.get(r.get("permit")) == wk]
+    for r in uniq:
+        if len(pick) >= PER_WEEK: break
+        if r.get("permit") and r["permit"] not in served: served[r["permit"]] = wk; pick.append(r)
+    save("state/lookups_served.json", served)
+    return pick
 
 def build(days=21, limit=60):
     feed = load("data/latest.json", {"items": []})

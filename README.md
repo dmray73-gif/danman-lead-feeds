@@ -29,3 +29,12 @@ Add a source: edit `sources.json`. Run now: Actions → lead-feeds → Run workf
   new houses go to `builderLookups` in `data/candidates.json` for the weekly DanMan Leads run to look up the builder.
 - A source that comes back empty because it was blocked, unreachable or answered with an error now reports `ok: false` with the
   reason (it used to say ok with 0 items).
+
+## Dec 21 2026 changes (Dan: "permit repair")
+- Riverton: its page lists January first and only two files were read, so nothing after February ever came in. Now the newest
+  months are read, from the XLSX (it has the contractor column).
+- Builders named on permit lists (Orem, Riverton) now reach `data/candidates.json`; before, only agenda names did. New homes,
+  multifamily, commercial, tenant finish and additions only; owner-builders and trades are left out.
+- Summit County: the county posts its list weeks late, so the 21-day window always came out empty. `builderLookups` now covers
+  permits from the last 90 days, four new ones a week (`state/lookups_served.json`), one per subdivision and day.
+- Still not working: Utah County/Provo (the county's permit map is published with no layers) and Salt Lake City (state open-data portal unreachable).
