@@ -6,11 +6,11 @@ def main():
     real=common.load; 
     P.load=lambda n,d: {} if n=="state/pdf_seen.json" else real(n,d)
     for s in src["pdf"]:
-        if s["name"] not in("ogden","riverton","orem"): continue
+        if s["name"] not in("ogden",): continue
         s=dict(s,maxFiles=11 if s["name"]!="orem" else 40)
         if s["name"]=="orem":
             g=P.guess_urls; P.guess_urls=lambda x,back=2:g(x,11)
-        common.ERRS.clear(); items=P.pull(s); info[s["name"]]=[i["url"] for i in items]
+        common.ERRS.clear(); items=P.pull(s); info[s["name"]]=[i["url"] for i in items]; info["errs"]=common.ERRS[:10]
         for it in items:
             for raw,p,what in C.permit_names(it):
                 if p.get("date","")<"2026-01-01": continue
