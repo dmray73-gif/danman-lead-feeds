@@ -8,14 +8,20 @@ from .arcgis import GUESS, DATEPREF
 
 def find(src):
     if src.get("dataset"): return src["dataset"], src.get("datasetName", "")
-    r = get(f"https://{src['domain']}/api/catalog/v1", params={"q": src.get("q", "building permits"), "limit": 20}) or \
-        get("https://api.us.socrata.com/api/catalog/v1", params={"domains": src["domain"], "q": src.get("q", "building permits"), "limit": 20})
+    r = None
+    for url, prm in ((f"https://{src['domain']}/api/catalog/v1", {"q": src.get("q", "building permits"), "limit": 20}),
+                     ("https://api.us.socrata.com/api/catalog/v1", {"domains": src["domain"], "q": src.get("q", "building permits"), "limit": 20}),
+                     (f"https://{src['domain']}/api/views.json", {"q": src.get("q", "building permits"), "limit": 20})):
+        r = get(url, params=prm)
+        if r: break
     if not r: return None, ""
     m = re.compile(src.get("nameMatch", r"permit"), re.I)
-    for res in r.json().get("results", []):
+    js = r.json(); res_list = js.get("results", []) if isinstance(js, dict) else [{"resource": {"id": v.get("id"), "name": v.get("name", ""), "type": "dataset" if v.get("viewType") == "tabular" else v.get("viewType", "")}} for v in js]
+    save("state/socrata_catalog.json", [x.get("resource", {}).get("name", "") + " | " + str(x.get("resource", {}).get("id")) + " | " + str(x.get("resource", {}).get("type")) for x in res_list][:30])
+    for res in res_list:
         rs = res.get("resource", {})
         if m.search(rs.get("name", "")) and rs.get("type") in ("dataset", "filter"): return rs["id"], rs.get("name", "")
-    names = "; ".join(res.get("resource", {}).get("name", "") + " (" + res.get("resource", {}).get("type", "") + ")" for res in r.json().get("results", [])[:6])
+    names = "; ".join(res.get("resource", {}).get("name", "") + " (" + str(res.get("resource", {}).get("type", "")) + ")" for res in res_list[:6])
     err("no permit table found on", src["domain"], "for", src.get("q"), "- the catalog has:", names[:200]); return None, ""
 
 def pull(src, days=21):

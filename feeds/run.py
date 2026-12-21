@@ -7,6 +7,14 @@ from . import common, pmn, arcgis, pdfreports, accela, socrata, candidates
 def main(mode="daily"):
     src = load("sources.json", {})
     if mode == "discover": pmn.discover(); return
+    if mode == "probe":  # Dec 20 2026: run only the permit sources (no PMN, nothing saved to data/), for testing a source fix in 2 minutes
+        common.PROBE = True; rep = {}
+        for kind, mod in (("arcgis", arcgis), ("pdf", pdfreports), ("socrata", socrata)):
+            for s in src.get(kind, []):
+                common.ERRS.clear()
+                try: items = mod.pull(s); rep[kind + ":" + s["name"]] = {"items": len(items), "errors": list(dict.fromkeys(common.ERRS))[:6], "sample": items[:2]}
+                except Exception as e: rep[kind + ":" + s["name"]] = {"error": repr(e)[:300]}; traceback.print_exc()
+        save("state/probe.json", rep); log("probe", json.dumps(rep)[:3000]); return
     new, report = [], {}
     if not load("state/pmn_bodies.json", {}).get("complete"): pmn.discover(batch=900)  # first weeks: keep mapping Utah public bodies
     def run(name, fn):

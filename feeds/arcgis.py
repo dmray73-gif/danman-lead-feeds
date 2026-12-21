@@ -25,7 +25,7 @@ def layers(src):
     js = _json(u)
     if not js: return []
     L = [l for l in (js.get("layers") or []) if not l.get("subLayerIds")]
-    if not L: err("no layers in service", u, "keys:", ",".join(list(js.keys())[:12]), "tables:", ",".join(t.get("name", "") for t in (js.get("tables") or [])[:6])); return [f"{u}/{t['id']}" for t in (js.get("tables") or []) if re.search(src.get("layerMatch", r"permit"), t.get("name", ""), re.I)]
+    if not L: err("no layers in service", u, "keys:", ",".join(k for k in js.keys() if k in ("layers","tables","error","serviceDescription","mapName")), "layers:", str(js.get("layers"))[:150], "tables:", ",".join(t.get("name", "") for t in (js.get("tables") or [])[:6])); return [f"{u}/{t['id']}" for t in (js.get("tables") or []) if re.search(src.get("layerMatch", r"permit"), t.get("name", ""), re.I)]
     m = re.compile(src.get("layerMatch", r"permit"), re.I)
     pick = [l for l in L if m.search(l.get("name", ""))] or L[:1]
     save("state/arcgis_layers.json", dict(load("state/arcgis_layers.json", {}), **{u: [l.get("name", "") + " #" + str(l.get("id")) for l in L][:40]}))

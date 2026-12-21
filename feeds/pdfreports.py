@@ -4,7 +4,7 @@ Claude (the Permit Watch routine) turns the lines into permits; no web searches 
 import re, io, datetime
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
-from .common import get, log, load, save, iid, today, score_text
+from .common import get, log, err, load, save, iid, today, score_text
 
 ROW = re.compile(r"^(\d{1,2}/\d{1,2}/\d{4})\s+(\d{3,})\s+(.+?)\s+([A-Z]{2})\s+([A-Z0-9][A-Z0-9.\-]*)\s+(\d+\s+.+)$")
 
@@ -15,9 +15,12 @@ def pull_html(src):
     seen = load("state/html_seen.json", {}); mine = set(seen.get(src["name"], []))
     r = get(src["url"], timeout=90)
     if not r: return []
-    text = BeautifulSoup(r.text, "html.parser").get_text("\n")
+    if r.content[:5] == b"%PDF-":  # Summit County's page address serves the report itself, a PDF updated in place
+        try: text = "\n".join((p.extract_text() or "") for p in PdfReader(io.BytesIO(r.content)).pages)
+        except Exception as e: err("pdf read failed", src["url"], e); return []
+    else: text = BeautifulSoup(r.text, "html.parser").get_text("\n")
     lines = [" ".join(l.split()) for l in text.splitlines()]
-    dbg = load("state/html_debug.json", {}); dbg[src["name"]] = {"checked": today(), "bytes": len(r.text), "lines": len(lines), "sample": [l for l in lines if l][:25],
+    dbg = load("state/html_debug.json", {}); dbg[src["name"]] = {"checked": today(), "bytes": len(r.text), "lines": len(lines), "sample": [l for l in lines if l and ROW.match(l)][:8] or [l for l in lines if l][:12],
         "frames": [f.get("src", "") for f in BeautifulSoup(r.text, "html.parser").find_all(["iframe", "embed", "object"])][:5]}; save("state/html_debug.json", dbg)
     want = re.compile(src.get("lineMatch", r"new construction|new single|single family detached|multi|townho|duplex|commercial.*new|new commercial"), re.I)
     new, rows = [], []
@@ -32,7 +35,9 @@ def pull_html(src):
             rows.append({"date": iso, "permit": m.group(2), "type": m.group(3), "area": m.group(4), "apn": m.group(5), "address": m.group(6).title()})
     if not seen.get(src["name"]) and len(new) > 40:   # first read: keep the year's lines as seen, report only the last 21 days
         cut = (datetime.date.today() - datetime.timedelta(days=21)).isoformat(); rows = [x for x in rows if x["date"] >= cut]
-    seen[src["name"]] = sorted(mine); save("state/html_seen.json", seen)
+    seen[src["name"]] = sorted(mine)
+    from . import common
+    if not common.PROBE: save("state/html_seen.json", seen)
     if not new: log("html", src["name"], 0); return []
     out = [{"id": iid("html", src["name"], today(), len(new)), "source": "pdf:" + src["name"], "kind": "permit-report", "jurisdiction": src["jurisdiction"],
             "url": src["url"], "lines": new[:400], "newBuildings": rows[:200], "needsBuilder": True, "foundAt": today()}]
@@ -63,7 +68,9 @@ def pull(src):
         lines = [l.strip() for l in text.splitlines() if re.search(src.get("lineMatch", r"new|single|family|dwelling|commercial|townhome|apartment|multi"), l, re.I)]
         out.append({"id": iid("pdf", u, sig), "source": "pdf:" + src["name"], "kind": "permit-report", "jurisdiction": src["jurisdiction"],
                     "url": u, "lines": lines[:800], "foundAt": today()})
-    save("state/pdf_seen.json", seen); log("pdf", src["name"], len(out)); return out
+    from . import common
+    if not common.PROBE: save("state/pdf_seen.json", seen)
+    log("pdf", src["name"], len(out)); return out
 
 def requests_join(base, href):
     from urllib.parse import urljoin; return urljoin(base, href)

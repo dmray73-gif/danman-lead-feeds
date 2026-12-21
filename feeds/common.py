@@ -10,6 +10,7 @@ def left(): return BUDGET - (time.time() - START)
 UA = "DanMan-Lead-Feeds/1.0 (public records research; contact via GitHub repo)"
 S = requests.Session(); S.headers["User-Agent"] = UA
 _robots, _last = {}, {}
+PROBE = False  # probe mode: read and report only, save no "seen" state
 ERRS = []  # problems seen while the current source runs (run.py clears it per source and reports it when nothing came back)
 def err(*a):
     msg = " ".join(str(x) for x in a); ERRS.append(msg[:240]); log(*a)
