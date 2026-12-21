@@ -17,3 +17,15 @@ Add a source: edit `sources.json`. Run now: Actions → lead-feeds → Run workf
 - `data/health.json`: when each source last found something. A source quiet for 10 days (40 for monthly PDF reports)
   is listed under `stale`, and the weekly run puts it on Dan's HQ to-do list.
 - Riverton's report page moved; Orem's monthly file is found by name; West Jordan no longer posts monthly reports (dropped).
+
+
+## Dec 20 2026 changes (Dan: "do 1, 3 and the error reporting, plus fix A for Summit County")
+- Provo's map server drops connections from GitHub's servers, so `arcgis:provo-current-projects` is replaced by `arcgis:utah-county`
+  (Utah County's countywide permit points, its cities included). The layer, date field and field map are found from the service;
+  the real names land in `state/arcgis_fields.json`.
+- Salt Lake City's Accela search returned no rows; replaced by `socrata:salt-lake-city` (found in the opendata.utah.gov catalog;
+  columns in `state/socrata_fields.json`).
+- Summit County is read from its live Issued Building Permits page (`pdf:summit-county`, html). The list names no contractor, so
+  new houses go to `builderLookups` in `data/candidates.json` for the weekly DanMan Leads run to look up the builder.
+- A source that comes back empty because it was blocked, unreachable or answered with an error now reports `ok: false` with the
+  reason (it used to say ok with 0 items).

@@ -5,29 +5,14 @@
  },
  "arcgis": [
   {
-   "name": "provo-current-projects",
-   "jurisdiction": "Provo",
-   "url": "https://gispublicweb.provo.org/arcgis/rest/services/DevServ/CurrentProjects/MapServer/0",
-   "dateField": "ISSUED_DATE",
-   "map": {
-    "number": "PERMIT_NUM",
-    "type": "PERMIT_TYPE",
-    "description": "DESCRIPTION",
-    "address": "ADDRESS",
-    "valuation": "VALUATION",
-    "contractor": "CONTRACTOR",
-    "status": "STATUS"
-   },
-   "_note": "Field names are a first guess; the first run logs the real ones in raw. Provo's robots.txt may block this layer, in which case the feed skips it."
+   "name": "utah-county",
+   "jurisdiction": "Utah County",
+   "url": "https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer",
+   "layerMatch": "permit",
+   "_note": "Dec 20 2026: replaces provo-current-projects. Utah County's countywide permit points, incorporated cities included (Provo, Orem ...). Layer, date field and field map are found from the service; the real names are saved in state/arcgis_fields.json."
   }
  ],
  "pdf": [
-  {
-   "name": "summit-county-2026",
-   "jurisdiction": "Summit County",
-   "url": "https://www.summitcountyutah.gov/DocumentCenter/View/21667/2026-Permits-Issued",
-   "direct": true
-  },
   {
    "name": "orem",
    "jurisdiction": "Orem",
@@ -48,9 +33,44 @@
    "linkMatch": "building-permit-report-[a-z]+-\\d{4}\\.pdf",
    "maxFiles": 2,
    "_note": "Moved Dec 2026 from /building to /building/permits-report.php (monthly PDF + XLSX)."
+  },
+  {
+   "name": "summit-county",
+   "jurisdiction": "Summit County",
+   "url": "https://www.summitcountyutah.gov/558/Issued-Building-Permits",
+   "html": true,
+   "_note": "Dec 20 2026: the list is the page's own text (updated in place, e.g. 'Updated 11-18-26'); the old DocumentCenter file never changed. It names no contractor, so new houses go to builderLookups in candidates.json for the weekly run."
   }
  ],
- "accela": [
+ "_dropped": [
+  {
+   "name": "west-jordan",
+   "why": "Dec 2026: the building page no longer posts monthly permit reports (last one Feb 2025)."
+  },
+  {
+   "name": "provo-current-projects",
+   "jurisdiction": "Provo",
+   "url": "https://gispublicweb.provo.org/arcgis/rest/services/DevServ/CurrentProjects/MapServer/0",
+   "dateField": "ISSUED_DATE",
+   "map": {
+    "number": "PERMIT_NUM",
+    "type": "PERMIT_TYPE",
+    "description": "DESCRIPTION",
+    "address": "ADDRESS",
+    "valuation": "VALUATION",
+    "contractor": "CONTRACTOR",
+    "status": "STATUS"
+   },
+   "_note": "Field names are a first guess; the first run logs the real ones in raw. Provo's robots.txt may block this layer, in which case the feed skips it.",
+   "why": "Dec 20 2026: Provo's server drops the connection from GitHub's servers (SSL EOF), so it was never read; replaced by Utah County's countywide layer."
+  },
+  {
+   "name": "summit-county-2026",
+   "jurisdiction": "Summit County",
+   "url": "https://www.summitcountyutah.gov/DocumentCenter/View/21667/2026-Permits-Issued",
+   "direct": true,
+   "why": "Dec 20 2026: replaced by the live Issued Building Permits page (summit-county)."
+  },
   {
    "name": "salt-lake-city",
    "jurisdiction": "Salt Lake City",
@@ -58,13 +78,19 @@
    "modules": [
     "Building",
     "Planning"
-   ]
+   ],
+   "why": "Dec 20 2026: the Accela search returned no rows in 13 s (page changed or bots blocked); replaced by socrata:salt-lake-city."
   }
  ],
- "_dropped": [
+ "accela": [],
+ "socrata": [
   {
-   "name": "west-jordan",
-   "why": "Dec 2026: the building page no longer posts monthly permit reports (last one Feb 2025)."
+   "name": "salt-lake-city",
+   "jurisdiction": "Salt Lake City",
+   "domain": "opendata.utah.gov",
+   "q": "Salt Lake City building permits",
+   "nameMatch": "permit",
+   "_note": "Dec 20 2026: replaces the Accela search (it returned no rows). The dataset is found in the opendata.utah.gov catalog; its columns are saved in state/socrata_fields.json."
   }
  ]
 }

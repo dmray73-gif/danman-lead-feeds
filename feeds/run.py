@@ -2,7 +2,7 @@
 The DanMan Leads routines (Lead Finder, Permit Watch) read data/latest.json instead of spending web searches."""
 import sys, json, datetime, traceback
 from .common import load, save, log, today, left
-from . import pmn, arcgis, pdfreports, accela, candidates
+from . import common, pmn, arcgis, pdfreports, accela, socrata, candidates
 
 def main(mode="daily"):
     src = load("sources.json", {})
@@ -10,12 +10,18 @@ def main(mode="daily"):
     new, report = [], {}
     if not load("state/pmn_bodies.json", {}).get("complete"): pmn.discover(batch=900)  # first weeks: keep mapping Utah public bodies
     def run(name, fn):
-        try: items = fn(); new.extend(items); report[name] = {"items": len(items), "ok": True}
+        # Dec 20 2026: a source that brings back nothing because it was blocked, unreachable or answered with an error is reported
+        # as failed with the reason (it used to say ok with 0 items, so a dead source looked healthy)
+        common.ERRS.clear()
+        try:
+            items = fn(); new.extend(items); report[name] = {"items": len(items), "ok": True}
+            if not items and common.ERRS: report[name] = {"items": 0, "ok": False, "error": " | ".join(dict.fromkeys(common.ERRS))[:300]}
         except Exception as e: report[name] = {"ok": False, "error": str(e)[:300]}; traceback.print_exc()
     # fast sources first; PMN (slowest) gets whatever time is left, capped
     for s in src.get("arcgis", []): run("arcgis:" + s["name"], lambda s=s: arcgis.pull(s))
     for s in src.get("pdf", []): run("pdf:" + s["name"], lambda s=s: pdfreports.pull(s))
     for s in src.get("accela", []): run("accela:" + s["name"], lambda s=s: accela.pull(s))
+    for s in src.get("socrata", []): run("socrata:" + s["name"], lambda s=s: socrata.pull(s))
     if src.get("pmn", {}).get("on", True): run("pmn", pmn.daily)
     log("minutes left:", round(left() / 60))
     latest = load("data/latest.json", {"items": []})
@@ -29,11 +35,13 @@ def main(mode="daily"):
     health = load("state/health.json", {})
     for name, r in report.items():
         h = health.setdefault(name, {})
-        if r.get("ok") and r.get("items"): h["lastItems"] = today(); h["lastCount"] = r["items"]
+        if r.get("ok") and r.get("items"): h["lastItems"] = today(); h["lastCount"] = r["items"]; h.pop("error", None)
         if not r.get("ok"): h["lastError"] = today(); h["error"] = r.get("error", "")
         h["lastRun"] = today()
     stale = []
+    live = set(report)
     for name, h in health.items():
+        if name not in live: continue  # a source taken out of sources.json is no longer reported
         limit = 40 if name.startswith("pdf:") else 10   # monthly reports get 40 days, daily sources 10
         last = h.get("lastItems") or "2026-11-01"
         if (datetime.date.today() - datetime.date.fromisoformat(last)).days > limit: stale.append({"source": name, "lastItems": h.get("lastItems", "never"), "error": h.get("error", "")})

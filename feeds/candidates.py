@@ -90,6 +90,21 @@ def score(row):
     if row["kinds"] & {"permit", "permit-report"}: s += 10  # a permit means insulation is close
     return min(s, 100)
 
+def builder_lookups(feed, since, limit=12):
+    """Dec 20 2026 (Dan: Summit County "fix A"): new houses and buildings from permit lists that name no builder (Summit County),
+    newest first, for the weekly run to look up the builder (a few searches a week)."""
+    out = []
+    for it in feed.get("items", []):
+        if not it.get("needsBuilder"): continue
+        for r in it.get("newBuildings") or []:
+            if r.get("date", "") >= since: out.append(dict(r, jurisdiction=it.get("jurisdiction", ""), source=it.get("source", ""), url=it.get("url", "")))
+    seen, uniq = set(), []
+    for r in sorted(out, key=lambda x: x.get("date", ""), reverse=True):
+        k = r.get("permit") or r.get("address")
+        if k in seen: continue
+        seen.add(k); uniq.append(r)
+    return uniq[:limit]
+
 def build(days=21, limit=60):
     feed = load("data/latest.json", {"items": []})
     since = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
@@ -124,7 +139,8 @@ def build(days=21, limit=60):
     out = out[:limit]
     save("data/candidates.json", {"updated": datetime.datetime.utcnow().isoformat() + "Z", "windowDays": days, "count": len(out),
                                   "about": "Real company names from the last %d days of Utah planning agendas and permits. Public records only." % days,
-                                  "staleSources": load("data/health.json", {}).get("stale", []), "candidates": out})
+                                  "staleSources": load("data/health.json", {}).get("stale", []), "candidates": out,
+                                  "builderLookups": builder_lookups(feed, since)})
     log("candidates:", len(out))
     return out
 

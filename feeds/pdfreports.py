@@ -6,7 +6,38 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 from .common import get, log, load, save, iid, today, score_text
 
+ROW = re.compile(r"^(\d{1,2}/\d{1,2}/\d{4})\s+(\d{3,})\s+(.+?)\s+([A-Z]{2})\s+([A-Z0-9][A-Z0-9.\-]*)\s+(\d+\s+.+)$")
+
+def pull_html(src):
+    """Dec 20 2026 (Dan: Summit County "fix A"): a permit list posted as the page's own text (Summit County's Issued Building
+    Permits page, updated in place). Keeps only lines not seen before, and for each new house or building its date, permit
+    number, type, parcel and address, so the weekly run can look up the builder (the county list names no contractor)."""
+    seen = load("state/html_seen.json", {}); mine = set(seen.get(src["name"], []))
+    r = get(src["url"], timeout=90)
+    if not r: return []
+    text = BeautifulSoup(r.text, "html.parser").get_text("\n")
+    lines = [" ".join(l.split()) for l in text.splitlines()]
+    want = re.compile(src.get("lineMatch", r"new construction|new single|single family detached|multi|townho|duplex|commercial.*new|new commercial"), re.I)
+    new, rows = [], []
+    for l in lines:
+        if not l or not want.search(l): continue
+        h = iid(src["name"], l)
+        if h in mine: continue
+        mine.add(h); new.append(l)
+        m = ROW.match(l)
+        if m:
+            d = m.group(1).split("/"); iso = f"{d[2]}-{int(d[0]):02d}-{int(d[1]):02d}"
+            rows.append({"date": iso, "permit": m.group(2), "type": m.group(3), "area": m.group(4), "apn": m.group(5), "address": m.group(6).title()})
+    if not seen.get(src["name"]) and len(new) > 40:   # first read: keep the year's lines as seen, report only the last 21 days
+        cut = (datetime.date.today() - datetime.timedelta(days=21)).isoformat(); rows = [x for x in rows if x["date"] >= cut]
+    seen[src["name"]] = sorted(mine); save("state/html_seen.json", seen)
+    if not new: log("html", src["name"], 0); return []
+    out = [{"id": iid("html", src["name"], today(), len(new)), "source": "pdf:" + src["name"], "kind": "permit-report", "jurisdiction": src["jurisdiction"],
+            "url": src["url"], "lines": new[:400], "newBuildings": rows[:200], "needsBuilder": True, "foundAt": today()}]
+    log("html", src["name"], len(new), "new lines,", len(rows), "new buildings"); return out
+
 def pull(src):
+    if src.get("html"): return pull_html(src)
     seen = load("state/pdf_seen.json", {})
     urls = [src["url"]] if src["url"].lower().endswith(".pdf") or src.get("direct") else []
     if not urls:
