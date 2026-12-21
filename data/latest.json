@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-21T03:41:19.211164Z",
+ "updated": "2026-12-21T04:02:31.316509Z",
  "report": {
   "arcgis:utah-county": {
    "items": 0,
-   "ok": true
+   "ok": false,
+   "error": "no layers in service https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer keys: documentInfo,maxImageWidth,maxRecordCount,description,datesInUnknownTimezone,supportsQueryDomains,units,maxSelectionCou"
   },
   "pdf:orem": {
    "items": 0,
@@ -21,14 +22,14 @@
   "socrata:salt-lake-city": {
    "items": 0,
    "ok": false,
-   "error": "HTTP 404 https://api.us.socrata.com/api/catalog/v1"
+   "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1"
   },
   "pmn": {
-   "items": 2,
+   "items": 0,
    "ok": true
   }
  },
- "newToday": 2,
+ "newToday": 0,
  "items": [
   {
    "id": "b5ca966bf6ea9d05",

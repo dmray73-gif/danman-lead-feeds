@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:41:19.293455Z",
+ "updated": "2026-12-21T04:02:31.386577Z",
  "windowDays": 21,
  "count": 60,
  "about": "Real company names from the last 21 days of Utah planning agendas and permits. Public records only.",
@@ -7,7 +7,7 @@
   {
    "source": "arcgis:utah-county",
    "lastItems": "never",
-   "error": ""
+   "error": "no layers in service https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer keys: documentInfo,maxImageWidth,maxRecordCount,description,datesInUnknownTimezone,supportsQueryDomains,units,maxSelectionCou"
   },
   {
    "source": "pdf:summit-county",
@@ -17,7 +17,7 @@
   {
    "source": "socrata:salt-lake-city",
    "lastItems": "never",
-   "error": "HTTP 404 https://api.us.socrata.com/api/catalog/v1"
+   "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1"
   }
  ],
  "candidates": [

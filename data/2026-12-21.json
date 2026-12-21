@@ -2,7 +2,8 @@
  "report": {
   "arcgis:utah-county": {
    "items": 0,
-   "ok": true
+   "ok": false,
+   "error": "no layers in service https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer keys: documentInfo,maxImageWidth,maxRecordCount,description,datesInUnknownTimezone,supportsQueryDomains,units,maxSelectionCou"
   },
   "pdf:orem": {
    "items": 0,
@@ -20,103 +21,12 @@
   "socrata:salt-lake-city": {
    "items": 0,
    "ok": false,
-   "error": "HTTP 404 https://api.us.socrata.com/api/catalog/v1"
+   "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1"
   },
   "pmn": {
-   "items": 2,
+   "items": 0,
    "ok": true
   }
  },
- "items": [
-  {
-   "id": "b5ca966bf6ea9d05",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Development Review Committe",
-   "entity": "Orem",
-   "title": "12.21.2026 Development Review Committee",
-   "meetingDate": "2026-12-21",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1132245.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1536039.pdf"
-   ],
-   "score": 10,
-   "terms": [
-    "plat amendment",
-    "site plan",
-    "warehouse"
-   ],
-   "parties": [
-    {
-     "role": "company",
-     "name": "Orem Development"
-    },
-    {
-     "role": "company",
-     "name": "Municipality Entity Orem Public Body Development"
-    }
-   ],
-   "sizes": [
-    "2026 room"
-   ],
-   "companies": [
-    "Orem Development",
-    "Municipality Entity Orem Public Body Development",
-    "Type Municipality Entity Orem Public Body Development"
-   ],
-   "snippets": [
-    "bsite Division of Archives and Records Service 7669 /pmn/sitemap/noticeemail/1132245.html Orem Development Review Committe 12.21.2026 Development Review Committee 12.21.2026 Development Review Committee Subscribe to Public Body General Info",
-    "Development Review Committee Subscribe to Public Body General Information Government Type Municipality Entity Orem Public Body Development Review Committe Notice Information Add Notice to Calendar Notice Title 12.21.2026 Development Review",
-    "mmittee Notice Type(s) Meeting Event Start Date & Time December 21, 2026 11:00 AM Description/Agenda 1. Admin Site Plan - P.099005 - Fiber install in the area of 1077 W 600 North 2. Admin Site Plan - P.099073 Part 1 - F",
-    "AM Description/Agenda 1. Admin Site Plan - P.099005 - Fiber install in the area of 1077 W 600 North 2. Admin Site Plan - P.099073 Part 1 - Fiber install in the area of 1042 W Center St 3. Admin Site Plan - P.099073 Par",
-    "7 W 600 North 2. Admin Site Plan - P.099073 Part 1 - Fiber install in the area of 1042 W Center St 3. Admin Site Plan - P.099073 Part 2 - Fiber install in the area of 1042 W Center St 4. Admin Site Plan - Storage Corn",
-    "2 W Center St 3. Admin Site Plan - P.099073 Part 2 - Fiber install in the area of 1042 W Center St 4. Admin Site Plan - Storage Corner Landscaping - Located generally at 1641 W 1200 North 5. Plat Amendment - Pearson P"
-   ],
-   "foundAt": "2026-12-21"
-  },
-  {
-   "id": "5b64d5e482308441",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "City Council",
-   "entity": "Midway",
-   "title": "Midway City Council Meeting",
-   "meetingDate": "2026-12-22",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1132243.html",
-   "files": [],
-   "score": 8,
-   "terms": [
-    "office building"
-   ],
-   "parties": [
-    {
-     "role": "company",
-     "name": "Essential Infrastructure Group LLC"
-    },
-    {
-     "role": "company",
-     "name": "Midway City Office Building"
-    },
-    {
-     "role": "company",
-     "name": "Meeting Location Midway City Office Building"
-    }
-   ],
-   "sizes": [],
-   "companies": [
-    "Essential Infrastructure Group LLC",
-    "Midway City Office Building",
-    "Meeting Location Midway City Office Building",
-    "Information Meeting Location Midway City Office Building"
-   ],
-   "snippets": [
-    ". 4. Warrants - Discuss and possibly approve warrants for American Eagle Ready Mix and Essential Infrastructure Group LLC. 5. Adjournment Notice of Special Accommodations (ADA) For those individuals needing special assistance in accor",
-    "n accordance with the Americans with Disabilities Act, please contact Brad Wilson at the Midway City Office Building, at 75 North 100 West, Midway, UT 84049, 1-435-654-3223 x118, or by email at: bwilson@midwaycityut.gov. The order of in",
-    "le electronically. Instructions can be found at www.midwaycityut.gov. Meeting Information Meeting Location Midway City Office Building 75 North 100 West Midway, UT 84049 Show in Apple Maps Show in Google Maps Contact Name Brad Wilson Contac",
-    "stance in accordance with the Americans with Disabilities Act, please contact Brad Wilson at the Midway City Office Building, at 75 North 100 West, Midway, UT 84049, 1-435-654-3223 x118, or by email at: bwilson@midwayci",
-    "onically. Instructions can be found at www.midwaycityut.gov. Meeting Information Meeting Location Midway City Office Building 75 North 100 West Midway, UT 84049 Show in Apple Maps Show in Google Maps Contact Name Brad Wi"
-   ],
-   "foundAt": "2026-12-21"
-  }
- ]
+ "items": []
 }
