@@ -8,7 +8,8 @@ from .arcgis import GUESS, DATEPREF
 
 def find(src):
     if src.get("dataset"): return src["dataset"], src.get("datasetName", "")
-    r = get("https://api.us.socrata.com/api/catalog/v1", params={"domains": src["domain"], "search_context": src["domain"], "q": src.get("q", "building permits"), "limit": 20})
+    r = get(f"https://{src['domain']}/api/catalog/v1", params={"q": src.get("q", "building permits"), "limit": 20}) or \
+        get("https://api.us.socrata.com/api/catalog/v1", params={"domains": src["domain"], "q": src.get("q", "building permits"), "limit": 20})
     if not r: return None, ""
     m = re.compile(src.get("nameMatch", r"permit"), re.I)
     for res in r.json().get("results", []):

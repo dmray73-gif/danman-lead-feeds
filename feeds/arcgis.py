@@ -25,8 +25,10 @@ def layers(src):
     js = _json(u)
     if not js: return []
     L = [l for l in (js.get("layers") or []) if not l.get("subLayerIds")]
+    if not L: err("no layers in service", u, "keys:", ",".join(list(js.keys())[:12]), "tables:", ",".join(t.get("name", "") for t in (js.get("tables") or [])[:6])); return [f"{u}/{t['id']}" for t in (js.get("tables") or []) if re.search(src.get("layerMatch", r"permit"), t.get("name", ""), re.I)]
     m = re.compile(src.get("layerMatch", r"permit"), re.I)
     pick = [l for l in L if m.search(l.get("name", ""))] or L[:1]
+    save("state/arcgis_layers.json", dict(load("state/arcgis_layers.json", {}), **{u: [l.get("name", "") + " #" + str(l.get("id")) for l in L][:40]}))
     return [f"{u}/{l['id']}" for l in pick]
 
 def describe(lu, src):
@@ -53,6 +55,7 @@ def pull(src, days=45):
     for lu in layers(src):
         d = describe(lu, src)
         if not d or not d["dateField"]: continue
+        n0 = len(out)
         where = src.get("where") or f"{d['dateField']} >= DATE '{since}'"
         off = 0
         while True:
@@ -71,4 +74,5 @@ def pull(src, days=45):
                             "issuedDate": dt, "url": src.get("link", lu), "raw": {k: v for k, v in a.items() if v not in (None, "")}, "foundAt": today()})
             if not js.get("exceededTransferLimit") or not feats: break
             off += len(feats)
+        if len(out) == n0: log("arcgis", src["name"], lu, "0 rows since", since, "on", d["dateField"])
     log("arcgis", src["name"], len(out)); return out

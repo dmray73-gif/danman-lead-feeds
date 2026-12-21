@@ -17,6 +17,8 @@ def pull_html(src):
     if not r: return []
     text = BeautifulSoup(r.text, "html.parser").get_text("\n")
     lines = [" ".join(l.split()) for l in text.splitlines()]
+    dbg = load("state/html_debug.json", {}); dbg[src["name"]] = {"checked": today(), "bytes": len(r.text), "lines": len(lines), "sample": [l for l in lines if l][:25],
+        "frames": [f.get("src", "") for f in BeautifulSoup(r.text, "html.parser").find_all(["iframe", "embed", "object"])][:5]}; save("state/html_debug.json", dbg)
     want = re.compile(src.get("lineMatch", r"new construction|new single|single family detached|multi|townho|duplex|commercial.*new|new commercial"), re.I)
     new, rows = [], []
     for l in lines:
