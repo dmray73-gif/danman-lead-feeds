@@ -7,13 +7,13 @@ def main():
     P.load=lambda n,d: {} if n=="state/pdf_seen.json" else real(n,d)
     for s in src["pdf"]:
         if s["name"] not in("ogden",): continue
-        s=dict(s,maxFiles=11 if s["name"]!="orem" else 40)
+        s=dict(s,maxFiles=23 if s["name"]!="orem" else 40)
         if s["name"]=="orem":
             g=P.guess_urls; P.guess_urls=lambda x,back=2:g(x,11)
         common.ERRS.clear(); items=P.pull(s); info[s["name"]]=[i["url"] for i in items]; info["errs"]=common.ERRS[:10]
         for it in items:
             for raw,p,what in C.permit_names(it):
-                if p.get("date","")<"2026-01-01": continue
+                if p.get("date","")<"2025-01-01": continue
                 k=C.norm(raw); r=rows.setdefault(k,{"company":raw,"phone":"","jobs":[]})
                 r["phone"]=r["phone"] or p.get("phone","")
                 r["jobs"].append({"d":p["date"],"what":what[:130],"val":p.get("valuation",""),"at":p.get("address",""),"city":it["jurisdiction"],"permit":p.get("permit",""),"url":it["url"]})
