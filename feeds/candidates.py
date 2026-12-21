@@ -95,6 +95,7 @@ def score(row):
 
 NEWB = re.compile(r"new construction|new single|new multi|multi-?family|townho|duplex|new commercial|commercial.*new construction", re.I)
 MINOR = re.compile(r"re-?roof|roofing|solar|mechanical|furnace|electrical|plumbing|water heater|garage|deck|fence|pool|sign\b|demo|accessory|battery|batteries", re.I)
+NOTBLDG = re.compile(r"water tank|light pole|footings only|retaining wall|monument|cell tower|antenna", re.I)
 BUILDJOB = re.compile(r"\bSFR\b|\bMFR\b|single family|multi-?family|dwelling|town ?home|duplex|apartment|new home|new house|addition|rebuild|commercial|tenant|\bTI\b|shell|warehouse|office", re.I)
 NOTCO = re.compile(r"owner|homeowner|\bself\b|^n/?a$|^none$|^tbd$|^$", re.I)
 
@@ -105,7 +106,8 @@ def permit_names(it):
     P = it.get("permits") or [x for x in map(parse_orem, it.get("lines") or []) if x]
     for p in P:
         c = " ".join(str(p.get("contractor", "")).split()); what = (p.get("type", "") + " " + p.get("description", "")).strip()
-        if NOTCO.search(c) or MINOR.search(what) or not BUILDJOB.search(what): continue   # siding, foundation repair, carports ... are not builders
+        big = "New Build" in what and float(p.get("valuation") or 0) >= 200000   # a whole new building; its text may mention a garage or deck
+        if NOTCO.search(c) or NOTBLDG.search(what) or (MINOR.search(what) and not big) or not BUILDJOB.search(what): continue   # siding, foundation repair, carports ... are not builders
         yield c, p, what
 
 def builder_lookups(feed, since):
@@ -164,18 +166,20 @@ def build(days=21, limit=60):
         for raw, p, what in permit_names(it):
             try: val = float(p.get("valuation") or 0)
             except ValueError: val = 0
-            name = clean(raw) or (raw if val >= 100000 and 3 <= len(raw) <= 60 and not JUNK.search(raw) else "")
+            name = raw.strip(" ,.;") if (BIZ.search(raw) or val >= 100000) and 3 <= len(raw) <= 60 and not JUNK.search(raw) else ""
+            if name.isupper(): name = " ".join(w if w.strip(".,") in ("LLC", "LC", "II", "III") or len(w.strip(".")) == 1 else w.title() for w in name.split())
             key = norm(name) if name else ""
             if len(key) < 4: continue
             r = rows.setdefault(key, {"company": name, "roles": set(), "kinds": set(), "units": 0, "projects": []})
             r["roles"].add("contractor"); r["kinds"].add("permit")
+            if p.get("phone"): r["phone"] = p["phone"]
             if len(r["projects"]) < 4:
                 r["projects"].append({"what": what[:120], "where": ", ".join(x for x in (p.get("address"), it.get("jurisdiction")) if x), "date": p.get("date", ""),
                                       "size": "$" + format(int(val), ",") if val else "", "kind": "permit", "permit": p.get("permit", ""), "url": it.get("url", "")})
     out = []
     for key, r in rows.items():
         r["score"] = score(r)
-        out.append({"key": key, "company": r["company"], "roles": sorted(r["roles"]), "units": r["units"], "score": r["score"], "projects": r["projects"]})
+        out.append({"key": key, "company": r["company"], "roles": sorted(r["roles"]), "units": r["units"], "score": r["score"], **({"phone": r["phone"]} if r.get("phone") else {}), "projects": r["projects"]})
     out.sort(key=lambda x: (-x["score"], -x["units"], x["company"].lower()))
     out = out[:limit]
     save("data/candidates.json", {"updated": datetime.datetime.utcnow().isoformat() + "Z", "windowDays": days, "count": len(out),
