@@ -1,0 +1,905 @@
+{
+ "report": {
+  "arcgis:utah-county": {
+   "items": 0,
+   "ok": false,
+   "error": "no layers in service https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer keys: tables,layers,mapName,serviceDescription layers: [] tables: "
+  },
+  "pdf:orem": {
+   "items": 0,
+   "ok": false,
+   "error": "HTTP 404 https://orem.gov/building-permits/ | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permit-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permits-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/11/Building-Permit-Octobe"
+  },
+  "pdf:riverton": {
+   "items": 2,
+   "ok": true
+  },
+  "pdf:summit-county": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:ogden": {
+   "items": 2,
+   "ok": true
+  },
+  "socrata:salt-lake-city": {
+   "items": 0,
+   "ok": false,
+   "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1 | blocked or unreachable: https://opendata.utah.gov/api/views.json"
+  },
+  "pmn": {
+   "items": 5,
+   "ok": true
+  }
+ },
+ "items": [
+  {
+   "id": "a99743c116840637",
+   "source": "pdf:riverton",
+   "kind": "permit-report",
+   "jurisdiction": "Riverton",
+   "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-november-2026.xlsx?t=202612011142100",
+   "permits": [
+    {
+     "date": "2026-11-24",
+     "permit": "",
+     "type": "Building Permit",
+     "description": "re roof home",
+     "contractor": "Damselfly Inprovement, LLC.",
+     "address": "14149 South Mill Canyon Peak Drive",
+     "subdivision": "FOOTHILLS C",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-11-09",
+     "permit": "",
+     "type": "Building Permit",
+     "description": "Carports",
+     "contractor": "AKD Inc dba Custom Carport",
+     "address": "4761 W 13400 S",
+     "subdivision": "",
+     "valuation": "232282"
+    },
+    {
+     "date": "2026-11-17",
+     "permit": "",
+     "type": "Building Permit",
+     "description": "remodel bathroom",
+     "contractor": "Alpha Construction Services LLC",
+     "address": "12061 South 2740 West",
+     "subdivision": "VICTORIAN STATION 5",
+     "valuation": "17404"
+    },
+    {
+     "date": "2026-11-03",
+     "permit": "",
+     "type": "Building Permit",
+     "description": "gas meter replacement",
+     "contractor": "Titan Heating and Air Conditioning",
+     "address": "12432 South Meadow Spring Lane",
+     "subdivision": "SPRING CREEK COMMERCIAL",
+     "valuation": "10000"
+    },
+    {
+     "date": "2026-11-16",
+     "permit": "",
+     "type": "Building-MFR Permit",
+     "description": "5-plex Townhome",
+     "contractor": "Edge Construction LLC",
+     "address": "2816-4317, 2817-4325, 2818-4331, 2819-4335, 2820-4341 W Atwell St.",
+     "subdivision": "",
+     "valuation": "1293604"
+    },
+    {
+     "date": "2026-11-02",
+     "permit": "",
+     "type": "Building-MFR Permit",
+     "description": "5-plex Townhome",
+     "contractor": "Edge Construction LLC",
+     "address": "3001-4454, 3002-4450, 3003-4446, 3004-4442, 3005-4438 W Atwell St.",
+     "subdivision": "",
+     "valuation": "1293604"
+    },
+    {
+     "date": "2026-11-09",
+     "permit": "",
+     "type": "Building-SFR Permit",
+     "description": "SFR",
+     "contractor": "Edge Construction LLC",
+     "address": "4373 West Ledger Drive",
+     "subdivision": "",
+     "valuation": "399863"
+    },
+    {
+     "date": "2026-11-23",
+     "permit": "",
+     "type": "Commercial Tenant Finish Permit",
+     "description": "TI",
+     "contractor": "Wasatch Framers, Inc.",
+     "address": "3988 W 13400 S   Suite 300",
+     "subdivision": "",
+     "valuation": "60825"
+    },
+    {
+     "date": "2026-11-09",
+     "permit": "",
+     "type": "Detached Garage",
+     "description": "new detached garage",
+     "contractor": "Diamond D Specialties/Dave Johnson Construction",
+     "address": "1410 West Camden Fields Court",
+     "subdivision": "",
+     "valuation": "50519"
+    },
+    {
+     "date": "2026-11-24",
+     "permit": "",
+     "type": "Mechanical Permit",
+     "description": "furnace and AC replacement",
+     "contractor": "Yes! Heating, Air, Plumbing and Electric",
+     "address": "11823 South Westfold Way",
+     "subdivision": "WESTFOLD",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-11-10",
+     "permit": "",
+     "type": "Mechanical Permit",
+     "description": "Replace 4 RTU's on Dollar Tree",
+     "contractor": "Holbrook Service LLC",
+     "address": "3651 W Market Center Dr   Suite 300",
+     "subdivision": "RIVERTON DEPOT",
+     "valuation": "11300"
+    },
+    {
+     "date": "2026-11-23",
+     "permit": "",
+     "type": "Roofing-Permit",
+     "description": "re-roof home",
+     "contractor": "Forge Direct, LLC.",
+     "address": "3583 West Johnson Creek Cove",
+     "subdivision": "JOHNSON CREEK",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-11-10",
+     "permit": "",
+     "type": "Solar Electrical-Permit",
+     "description": "Adding batteries to existing system",
+     "contractor": "Sun Atlas Power, LLC",
+     "address": "11818 S Kinney Circle",
+     "subdivision": "SUMMERHILL",
+     "valuation": "3000"
+    }
+   ],
+   "lines": [],
+   "foundAt": "2026-12-22"
+  },
+  {
+   "id": "4dc18a5c34172769",
+   "source": "pdf:riverton",
+   "kind": "permit-report",
+   "jurisdiction": "Riverton",
+   "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570",
+   "permits": [
+    {
+     "date": "2026-10-29",
+     "permit": "19179",
+     "type": "Building- Commercial",
+     "description": "Rostrum Remodel for ADA access",
+     "contractor": "Stallings Construction, Inc.",
+     "address": "11970 S 1940 W",
+     "subdivision": "",
+     "valuation": "89520"
+    },
+    {
+     "date": "2026-10-20",
+     "permit": "19153",
+     "type": "Building Permit",
+     "description": "siding replacement",
+     "contractor": "Damselfly Inprovement, LLC.",
+     "address": "13071 South 1765 West",
+     "subdivision": "PUEBLO DEL MONTANA 1",
+     "valuation": "15999"
+    },
+    {
+     "date": "2026-10-27",
+     "permit": "19136",
+     "type": "Building Permit",
+     "description": "remodel home",
+     "contractor": "LSC Construction/Lakeshore Siding, LLC.",
+     "address": "12433 Soutn Riverton Drive",
+     "subdivision": "RIVERTON CHASE 8",
+     "valuation": "27052"
+    },
+    {
+     "date": "2026-10-12",
+     "permit": "19127",
+     "type": "Building Permit",
+     "description": "Foundation underpinning",
+     "contractor": "Groundworks Colorado, LLC",
+     "address": "2179 W Carriage Ln",
+     "subdivision": "WESTERN CHARM 2",
+     "valuation": "17349"
+    },
+    {
+     "date": "2026-10-26",
+     "permit": "19110",
+     "type": "Building Permit",
+     "description": "fire rebuild",
+     "contractor": "ATI Restoration, LLC.",
+     "address": "2549 West 12420 South",
+     "subdivision": "MOUNTAIN VIEW 13",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-09",
+     "permit": "19096",
+     "type": "Building Permit",
+     "description": "Foundation underpinning",
+     "contractor": "Groundworks Colorado, LLC",
+     "address": "11892 S 2540 W",
+     "subdivision": "WESTFOLD",
+     "valuation": "12504"
+    },
+    {
+     "date": "2026-11-16",
+     "permit": "19174",
+     "type": "Building-MFR Permit",
+     "description": "5-plex Townhome",
+     "contractor": "Edge Construction LLC",
+     "address": "2816-4317, 2817-4325, 2818-4331, 2819-4335, 2820-4341 W Atwell St.",
+     "subdivision": "",
+     "valuation": "1293604"
+    },
+    {
+     "date": "2026-11-02",
+     "permit": "19131",
+     "type": "Building-MFR Permit",
+     "description": "5-plex Townhome",
+     "contractor": "Edge Construction LLC",
+     "address": "3001-4454, 3002-4450, 3003-4446, 3004-4442, 3005-4438 W Atwell St.",
+     "subdivision": "",
+     "valuation": "1293604"
+    },
+    {
+     "date": "2026-10-26",
+     "permit": "19102",
+     "type": "Building-MFR Permit",
+     "description": "5-plex Townhome",
+     "contractor": "Edge Construction LLC",
+     "address": "3006-4434, 3007-4430, 3008-4426, 3009-4422, 3010-4418 W Atwell St.",
+     "subdivision": "",
+     "valuation": "1293604"
+    },
+    {
+     "date": "2026-10-19",
+     "permit": "19089",
+     "type": "Building-MFR Permit",
+     "description": "5-plex Townhome",
+     "contractor": "Edge Construction LLC",
+     "address": "3011-4412, 3012-4408, 3013-4404, 3014-4398, 3015-4396 W Atwell St.",
+     "subdivision": "",
+     "valuation": "1293604"
+    },
+    {
+     "date": "2026-11-09",
+     "permit": "19145",
+     "type": "Building-SFR Permit",
+     "description": "SFR",
+     "contractor": "Edge Construction LLC",
+     "address": "4373 West Ledger Drive",
+     "subdivision": "",
+     "valuation": "399863"
+    },
+    {
+     "date": "2026-10-19",
+     "permit": "19083",
+     "type": "Building-SFR Permit",
+     "description": "SFR",
+     "contractor": "Edge Construction LLC",
+     "address": "4361 West Ledger Drive",
+     "subdivision": "",
+     "valuation": "434973"
+    },
+    {
+     "date": "2026-11-09",
+     "permit": "19130",
+     "type": "Detached Garage",
+     "description": "new detached garage",
+     "contractor": "Diamond D Specialties/Dave Johnson Construction",
+     "address": "1410 West Camden Fields Court",
+     "subdivision": "",
+     "valuation": "50519"
+    },
+    {
+     "date": "2026-10-22",
+     "permit": "19107",
+     "type": "Detached Garage",
+     "description": "new detached garage",
+     "contractor": "Donald Steffensen",
+     "address": "1681 West Melba Lane",
+     "subdivision": "MEADOW MANOR",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-08",
+     "permit": "19113",
+     "type": "Electrical Permit",
+     "description": "electrical service upgrade",
+     "contractor": "SALT CITY ELECTRICAL, LLC.",
+     "address": "13990 South Ben Lomond Peak Drive",
+     "subdivision": "FOOTHILLS A",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-22",
+     "permit": "19167",
+     "type": "Mechanical Permit",
+     "description": "furnace, ac replacement",
+     "contractor": "Yes! Heating, Air, Plumbing and Electric",
+     "address": "12054 South Shannel Circle",
+     "subdivision": "WEST FIELD DOWNS 3",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-22",
+     "permit": "19159",
+     "type": "Mechanical Permit",
+     "description": "Furnace, A/C replacement",
+     "contractor": "Yes! Heating, Air, Plumbing and Electric",
+     "address": "3054 Hayden Ridge Way",
+     "subdivision": "HERITAGE FARMS 3",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-22",
+     "permit": "19156",
+     "type": "Mechanical Permit",
+     "description": "furnace, water heater and 2 AC's replacement",
+     "contractor": "One Stop Heating and Air Conditioning, LLC.",
+     "address": "13477 South Palawan Way",
+     "subdivision": "PHEASANT POINT 1",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-14",
+     "permit": "19137",
+     "type": "Mechanical Permit",
+     "description": "RTU replacement",
+     "contractor": "Any Hour, Inc.",
+     "address": "2898 West 12600 South",
+     "subdivision": "SILVERWOLF BUSINESS",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-07",
+     "permit": "19106",
+     "type": "Mechanical Permit",
+     "description": "50g water heater replacement",
+     "contractor": "UEAC-AIR COMFORT-SAME DAY HTG&AIR",
+     "address": "13106 South Blaze Court",
+     "subdivision": "RIVERTON RANCH 2",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-21",
+     "permit": "19158",
+     "type": "Roofing-Permit",
+     "description": "re-roof home",
+     "contractor": "Chalk Line Remodeling and Construction, LLC.",
+     "address": "14118 South Ben Lomond Peak Drive",
+     "subdivision": "FOOTHILLS B",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-16",
+     "permit": "19152",
+     "type": "Roofing-Permit",
+     "description": "re-roof home",
+     "contractor": "",
+     "address": "2045 West 13730 South",
+     "subdivision": "DENSLEY ESTATES 3",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-13",
+     "permit": "19129",
+     "type": "Roofing-Permit",
+     "description": "re-roof home",
+     "contractor": "RGM Roofing, LLC.",
+     "address": "2473 West 12600 South",
+     "subdivision": "",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-08",
+     "permit": "19114",
+     "type": "Roofing-Permit",
+     "description": "re-roof home",
+     "contractor": "RGM Roofing, LLC.",
+     "address": "14097 South Lowe Peak Drive",
+     "subdivision": "FOOTHILLS C",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-08",
+     "permit": "19109",
+     "type": "Roofing-Permit",
+     "description": "re-roof home",
+     "contractor": "Damselfly Inprovement, LLC.",
+     "address": "1070 West Greasewood Drive",
+     "subdivision": "SUMMERHILL",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-02",
+     "permit": "19085",
+     "type": "Roofing-Permit",
+     "description": "re-roof home",
+     "contractor": "Old Pine Roofing, LLC.",
+     "address": "3241 West 12075 South",
+     "subdivision": "DOVE'S LANDING C-1",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-10-01",
+     "permit": "19024",
+     "type": "Roofing-Permit",
+     "description": "re-roof home",
+     "contractor": "Happi Roofing, LLC.",
+     "address": "13701 South 2860 West",
+     "subdivision": "PLEASANT GREEN 2",
+     "valuation": "0"
+    },
+    {
+     "date": "2026-11-10",
+     "permit": "19157",
+     "type": "Solar Electrical-Permit",
+     "description": "Adding batteries to existing system",
+     "contractor": "Sun Atlas Power, LLC",
+     "address": "11818 S Kinney Circle",
+     "subdivision": "SUMMERHILL",
+     "valuation": "3000"
+    },
+    {
+     "date": "2026-10-30",
+     "permit": "19144",
+     "type": "Solar Electrical-Permit",
+     "description": "Adding batteries to existing system & Tesla Collar 1624171-xx-y",
+     "contractor": "Energy Savers Insulation LLC/Solar & ESS",
+     "address": "3849 W Sand Oak Cir",
+     "subdivision": "",
+     "valuation": "24500"
+    },
+    {
+     "date": "2026-10-27",
+     "permit": "19139",
+     "type": "Solar Electrical-Permit",
+     "description": "Solar panels",
+     "contractor": "Smart Wave Solar LLC.",
+     "address": "1872 W Western Charm Dr",
+     "subdivision": "WESTERN CHARM 1",
+     "valuation": "13269"
+    },
+    {
+     "date": "2026-10-14",
+     "permit": "19090",
+     "type": "Solar Electrical-Permit",
+     "description": "Solar panels, battery system & Tesla collar 1624171-xx-y",
+     "contractor": "Smart Wave Solar LLC.",
+     "address": "4737 W Salish Cir",
+     "subdivision": "WESTERN SPRINGS 4",
+     "valuation": "28101"
+    }
+   ],
+   "lines": [],
+   "foundAt": "2026-12-22"
+  },
+  {
+   "id": "e143ce09675ed4e9",
+   "source": "pdf:ogden",
+   "kind": "permit-report",
+   "jurisdiction": "Ogden",
+   "url": "https://www.ogdencity.gov/DocumentCenter/View/42554/NOVEMBER-2026",
+   "permits": [
+    {
+     "date": "2026-11-23",
+     "permit": "BLDC003484-2025",
+     "type": "Building Commercial New Build",
+     "description": "UTA Mt Ogden admin building. Canopy permit BLDC003700-2026",
+     "contractor": "BIG-D CONSTRUCTION CORP.",
+     "phone": "(801) 661-7366",
+     "address": "135 W 17Th St",
+     "valuation": "13746913.00"
+    },
+    {
+     "date": "2026-11-17",
+     "permit": "BLDC003776-2026",
+     "type": "Building Commercial New Build",
+     "description": "BD0 160: WARM & DARK SHELL NEW BUILD - CONCURRENT SITE PLAN REVIEW",
+     "contractor": "E K BAILEY CONSTRUCTION INC",
+     "phone": "(801) 782-4748",
+     "address": "160 Depot Dr",
+     "valuation": "3500000.00"
+    },
+    {
+     "date": "2026-11-16",
+     "permit": "BLDC003799-2026",
+     "type": "Building Commercial Remodel",
+     "description": "",
+     "contractor": "Welch Equipment Company, Inc.",
+     "phone": "(385) 475-9046",
+     "address": "450 N Depot Dr",
+     "valuation": "200000.00"
+    },
+    {
+     "date": "2026-11-12",
+     "permit": "BLDC003874-2026",
+     "type": "Building Commercial Remodel",
+     "description": "Interior remodel (walls, electrical, mechanical) *Air Force Recruiter's Office*",
+     "contractor": "T3 Construction, Inc",
+     "phone": "(801) 205-7878",
+     "address": "2355 Washington Blvd",
+     "valuation": "61000.00"
+    },
+    {
+     "date": "2026-11-10",
+     "permit": "BLDR016712-2026",
+     "type": "Building Residential New Build",
+     "description": "Two-plex Townhomes at the Vibe. 2544 & 2548 Adams Ave",
+     "contractor": "Imagine Contracting Group, LLC",
+     "phone": "(801) 598-3063",
+     "address": "2544 Adams Ave",
+     "valuation": "750000.00"
+    },
+    {
+     "date": "2026-11-30",
+     "permit": "BLDR016812-2026",
+     "type": "Building Residential New Build",
+     "description": "Three-plex Townhomes at The Vibe. 548 E, 544 E, and 540 E 2555 S",
+     "contractor": "Imagine Contracting Group, LLC",
+     "phone": "(801) 598-3063",
+     "address": "548 E 2555 S",
+     "valuation": "750000.00"
+    }
+   ],
+   "lines": [],
+   "foundAt": "2026-12-22"
+  },
+  {
+   "id": "b53f004437b90798",
+   "source": "pdf:ogden",
+   "kind": "permit-report",
+   "jurisdiction": "Ogden",
+   "url": "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026",
+   "permits": [
+    {
+     "date": "2026-10-15",
+     "permit": "BLDC003679-2026",
+     "type": "Building Commercial New Build",
+     "description": "* Ogden Metals *Building a new 9600 sq. ft. metal building to replace the existing building that burned down with site improvements. Site plan under USECERT0005",
+     "contractor": "Superior Excavation & Construction LLC",
+     "phone": "(435) 890-5118",
+     "address": "770 W 17Th St",
+     "valuation": "900000.00"
+    },
+    {
+     "date": "2026-10-05",
+     "permit": "BLDC003689-2026",
+     "type": "Building Commercial New Build",
+     "description": "11,491 SF Lumber Storage + 1,447 SF Storage (Wheelwright Lumber)",
+     "contractor": "RANDALL BROTHERS CONSTRUCTION, INC.",
+     "phone": "(801) 664-7379",
+     "address": "3127 Midland Dr",
+     "valuation": "550000.00"
+    },
+    {
+     "date": "2026-10-06",
+     "permit": "BLDC003701-2026",
+     "type": "Building Commercial Remodel",
+     "description": "Remodel of two existing restrooms located within LDS Churchouse.",
+     "contractor": "SAUNDERS CONSTRUCTION",
+     "phone": "(801) 528-2975",
+     "address": "770 15Th St",
+     "valuation": "180000.00"
+    },
+    {
+     "date": "2026-10-30",
+     "permit": "BLDC003704-2026",
+     "type": "Building Commercial Remodel",
+     "description": "Remodel of two existing restrooms located within LDS Churchouse.",
+     "contractor": "Jeff McNeill & Sons Construction Inc",
+     "phone": "(801) 381-8710",
+     "address": "1050 21St St",
+     "valuation": "117000.00"
+    },
+    {
+     "date": "2026-10-29",
+     "permit": "BLDC003741-2026",
+     "type": "Building Commercial New Build",
+     "description": "BDO-315 WARM & DARK SHELL Concurrent Site Plan Review",
+     "contractor": "E K BAILEY CONSTRUCTION INC",
+     "phone": "(801) 782-4748",
+     "address": "315 N 530 W 207",
+     "valuation": "3500000.00"
+    },
+    {
+     "date": "2026-10-08",
+     "permit": "BLDC003820-2026",
+     "type": "Building Commercial Tenant Improvement",
+     "description": "Commercial ice cream shop buildout, including interior partition walls, plumbing, and electrical.",
+     "contractor": "UP NORTH LLC",
+     "phone": "(801) 544-4261",
+     "address": "2328 Kiesel Ave",
+     "valuation": "70000.00"
+    },
+    {
+     "date": "2026-10-30",
+     "permit": "BLDC003830-2026",
+     "type": "Building Commercial Remodel",
+     "description": "Remodel of existing production line to accommodate updated equipment",
+     "contractor": "STACEY CONSTRUCTION",
+     "phone": "(801) 621-6210",
+     "address": "475 W 13Th St",
+     "valuation": "750000.00"
+    },
+    {
+     "date": "2026-10-28",
+     "permit": "BLDC003842-2026",
+     "type": "Building Commercial Tenant Improvement",
+     "description": "Building out an sewing room to an existing space",
+     "contractor": "BRL Construction LLC DBA REDFORD CONSTRUCTION",
+     "phone": "(480) 612-5626",
+     "address": "2022 Harrison Blvd",
+     "valuation": "15000.00"
+    },
+    {
+     "date": "2026-10-02",
+     "permit": "BLDR016031-2026",
+     "type": "Building Residential New Build",
+     "description": "7- plex with 2 car garages, Canyon Road Flats Townhomes BLD A, Units 1-7",
+     "contractor": "DRM Construction",
+     "phone": "(801) 686-2006",
+     "address": "1405 S 1500 E",
+     "valuation": "1320000.00"
+    },
+    {
+     "date": "2026-10-02",
+     "permit": "BLDR016032-2026",
+     "type": "Building Residential New Build",
+     "description": "7- plex with 2 car garages, Canyon Road Flats Townhomes BLD B, Units 23-29",
+     "contractor": "DRM Construction",
+     "phone": "(801) 686-2006",
+     "address": "1518 Canyon Rd",
+     "valuation": "1320000.00"
+    }
+   ],
+   "lines": [],
+   "foundAt": "2026-12-22"
+  },
+  {
+   "id": "52582980a789b633",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Hinckley Mayor and Council",
+   "entity": "Hinckley",
+   "title": "Request for Bids - Water Improvement Project",
+   "meetingDate": "2026-12-21",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132547.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536363.pdf"
+   ],
+   "score": 5,
+   "terms": [
+    "site plan"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "System Design"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "System Design"
+   ],
+   "snippets": [
+    "nt projects of similar scope and size, demonstrating technical expertise and experience. System Design 2. System Design a. Provide a general site plan outlining system design proposals. 3. Cost Estimate a. Provide a cost estimate",
+    ", demonstrating technical expertise and experience. System Design 2. System Design a. Provide a general site plan outlining system design proposals. 3. Cost Estimate a. Provide a cost estimate for the total pro"
+   ],
+   "foundAt": "2026-12-22"
+  },
+  {
+   "id": "7da6c8a5d9a8a8dc",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Big Water Planning and Zoning Board",
+   "entity": "Big Water",
+   "title": "Public Notice of an Open Seat on Planning and Zoning",
+   "meetingDate": "2026-12-21",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132535.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536359.pdf"
+   ],
+   "score": 3,
+   "terms": [
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "or zoning materials. Responsibilities - Attend monthly meetings and public hearings. - Review zoning and subdivision applications. - Recommend changes to the General Plan and land-use ordinances. - Uphold the Utah",
+    "g materials. �������� Responsibilities • Attend monthly meetings and public hearings. • Review zoning and subdivision applications. • Recommend changes to the General Plan and land-use ordinances. • Uphold the Uta"
+   ],
+   "foundAt": "2026-12-22"
+  },
+  {
+   "id": "8b9d633714307f4b",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Land Use Authority",
+   "entity": "Brigham City",
+   "title": "Notice of Ordinance",
+   "meetingDate": "2026-12-21",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132533.html",
+   "files": [],
+   "score": 9,
+   "terms": [
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Brigham City Land"
+    },
+    {
+     "role": "company",
+     "name": "Entity Brigham City Public Body Land"
+    },
+    {
+     "role": "company",
+     "name": "Brigham Land"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Brigham City Land",
+    "Entity Brigham City Public Body Land",
+    "Brigham Land"
+   ],
+   "snippets": [
+    "bsite Division of Archives and Records Service 6467 /pmn/sitemap/noticeemail/1132533.html Brigham City Land Use Authority Notice of Ordinance Notice of Ordinance Subscribe to Public Body General Information Government Type Municipality Enti",
+    "ce of Ordinance Subscribe to Public Body General Information Government Type Municipality Entity Brigham City Public Body Land Use Authority Notice Information Add Notice to Calendar Notice Title Notice of Ordinance Notice Type(s) Notice Ev",
+    "rder for the City of Brigham City, Box Elder County, State of Utah, do hereby certify the Brigham Land Use Authority adopted the following Ordinance: * Ordinance 26-23 - Amending the Staker Parson - Brigham City Parcel Re-Alignment Subdivi",
+    "d the following Ordinance: * Ordinance 26-23 - Amending the Staker Parson - Brigham City Parcel Re-Alignment Subdivision Notice of Special Accommodations (ADA) In compliance with the Americans with Disabilities Act, per"
+   ],
+   "foundAt": "2026-12-22"
+  },
+  {
+   "id": "48148b48f4181a00",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Tooele County",
+   "title": "Tooele County Planning Commission- Public Hearing",
+   "meetingDate": "2027-01-06",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132593.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536515.pdf"
+   ],
+   "score": 24,
+   "terms": [
+    "church",
+    "commercial",
+    "conditional use",
+    "dwelling",
+    "industrial",
+    "lots",
+    "multi-family",
+    "planned unit development",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Lincoln Culinary"
+    },
+    {
+     "role": "company",
+     "name": "Tooele County Community Development"
+    },
+    {
+     "role": "company",
+     "name": "Tooele County Land"
+    },
+    {
+     "role": "company",
+     "name": "Tooele County Administration Building"
+    },
+    {
+     "role": "company",
+     "name": "Tooele County Building"
+    },
+    {
+     "role": "company",
+     "name": "RURAL RESIDENTIAL DISTRICTS Tooele County Land"
+    },
+    {
+     "role": "company",
+     "name": "MULTIPLE RESIDENTIAL DISTRICTS Tooele County Land"
+    },
+    {
+     "role": "company",
+     "name": "INDUSTRIES ZONING DISTRICTS Tooele County Land"
+    },
+    {
+     "role": "company",
+     "name": "COMMERCIAL TOURISM Tooele County Land"
+    }
+   ],
+   "sizes": [
+    "8,000 sq. ft",
+    "1,200 sq. ft",
+    "30 dwelling units"
+   ],
+   "companies": [
+    "Lincoln Culinary",
+    "Tooele County Community Development",
+    "Tooele County Land",
+    "Tooele County Administration Building",
+    "Tooele County Building",
+    "RURAL RESIDENTIAL DISTRICTS Tooele County Land",
+    "MULTIPLE RESIDENTIAL DISTRICTS Tooele County Land",
+    "INDUSTRIES ZONING DISTRICTS Tooele County Land",
+    "COMMERCIAL TOURISM Tooele County Land",
+    "Community Development"
+   ],
+   "snippets": [
+    "amendment to “Exemption from Area Requirements” in Chapters 15, 16, 17 and 17A Summary: Lincoln Culinary is proposing a code amendment to allow bona fide divisions or partiti ons of land that are exempt from minimum area requirements to",
+    "ability Act, individuals needing special accommodations during this meeting should notify Tooele County Community Development, at (435) 843-3160 prior to the meeting. Notice of Electronic or Telephone Participation https://www.youtube.com/@",
+    "074 (435) 843-3160 https://tooeleco.gov/index.php NOTI CE OF PUBLIC HEARING • SUBJECT: Tooele County Land Use Ordinance 2026-153 • PROJECT SUMMARY: Land Use Code Amendment to “Exemption from Area Requirements” in Chapters 15, 16, 17 and",
+    "435-843-3160. The future meeting regarding this application will also be posted at the Tooele County Building, posted on the Tooele County Website and Utah Public Notice Website. Tooele County Planning Commission Agenda Item Summary",
+    "ymbols. 15-5-2. Uses. 15-5-3. Use tables. 15-5-3.1 Agriculture, forestry and keeping of animals. 15-5-3.2 Commercial and industrial uses. 15-5-3.3 Dwellings, living quarters and long or short-term residences. 15-5-",
+    "ymbols. 16-4-2. Uses. 16-4-3. Use tables. 16-4-3.1 Agriculture, forestry and keeping of animals. 16-4-3.2 Commercial and industrial uses. 16-4-3.3 Dwellings, living quarters and long or short-term residences. 16-4-",
+    "ion does not apply, it is indicated in the appropriate column by a dash, “ -“. (Ord. 2005-30, 11/22/05) COMMERCIAL, INDUSTRIAL, AND HAZARDOUS INDUSTRIES ZONING DISTRICTS Tooele County Land Use Ordinance 17-5 17-3-",
+    "17-4-1. Uses conditionally exempt fro m frontage, width, and area requirements o f t he zoning district. In commercial, industrial and hazardous industries zoning districts, a bona fide division or partition of land"
+   ],
+   "foundAt": "2026-12-22"
+  },
+  {
+   "id": "8e62c03400d6fbdb",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Vernal",
+   "title": "Notice of Public Hearing - EPA Brownfields Cleanup Grant",
+   "meetingDate": "2027-01-06",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132621.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536577.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "email"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "email"
+   ],
+   "snippets": [
+    "gov Public Notice Website Division of Archives and Records Service 630 /pmn/sitemap/noticeemail/1132621.html Vernal City Council Notice of Public Hearing - EPA Brownfields Cleanup Grant Notice of Public Hearing - EPA Brownfields Cleanup Gra",
+    "erials, provide comments, and learn more about future redevelopment opportunities for this important downtown commercial site (former Basin Laundry). Submitting Comments: Written comments on the draft application a",
+    ", and learn more about future redevelopment opportunities for this important downtown commercial site (former Basin Laundry). Submitting Comments: Written comments on the draft"
+   ],
+   "foundAt": "2026-12-22"
+  }
+ ]
+}

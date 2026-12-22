@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:07:23.277136Z",
+ "updated": "2026-12-22T17:51:21.272483Z",
  "windowDays": 21,
  "count": 60,
  "about": "Real company names from the last 21 days of Utah planning agendas and permits. Public records only.",
@@ -255,6 +255,326 @@
    ]
   },
   {
+   "key": "big d construction",
+   "company": "Big-D Construction Corp",
+   "roles": [
+    "company",
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "phone": "(801) 661-7366",
+   "projects": [
+    {
+     "what": "Building Commercial New Build UTA Mt Ogden admin building. Canopy permit BLDC003700-2026",
+     "where": "135 W 17Th St, Ogden",
+     "date": "2026-11-23",
+     "size": "$13,746,913",
+     "kind": "permit",
+     "permit": "BLDC003484-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/42554/NOVEMBER-2026"
+    },
+    {
+     "what": "December 9, 2026 Alta town Council Meeting and Public Hearing",
+     "where": "Alta",
+     "date": "2026-12-09",
+     "size": "8 rooms",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128883.html"
+    },
+    {
+     "what": "City Council Meeting",
+     "where": "Saratoga Springs",
+     "date": "2026-12-08",
+     "size": "",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128313.html"
+    }
+   ]
+  },
+  {
+   "key": "brl construction dba redford construction",
+   "company": "BRL Construction LLC DBA REDFORD CONSTRUCTION",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "phone": "(480) 612-5626",
+   "projects": [
+    {
+     "what": "Building Commercial Tenant Improvement Building out an sewing room to an existing space",
+     "where": "2022 Harrison Blvd, Ogden",
+     "date": "2026-10-28",
+     "size": "$15,000",
+     "kind": "permit",
+     "permit": "BLDC003842-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026"
+    }
+   ]
+  },
+  {
+   "key": "drm construction",
+   "company": "DRM Construction",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "phone": "(801) 686-2006",
+   "projects": [
+    {
+     "what": "Building Residential New Build 7- plex with 2 car garages, Canyon Road Flats Townhomes BLD A, Units 1-7",
+     "where": "1405 S 1500 E, Ogden",
+     "date": "2026-10-02",
+     "size": "$1,320,000",
+     "kind": "permit",
+     "permit": "BLDR016031-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026"
+    },
+    {
+     "what": "Building Residential New Build 7- plex with 2 car garages, Canyon Road Flats Townhomes BLD B, Units 23-29",
+     "where": "1518 Canyon Rd, Ogden",
+     "date": "2026-10-02",
+     "size": "$1,320,000",
+     "kind": "permit",
+     "permit": "BLDR016032-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026"
+    }
+   ]
+  },
+  {
+   "key": "e k bailey construction",
+   "company": "E K Bailey Construction Inc",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "phone": "(801) 782-4748",
+   "projects": [
+    {
+     "what": "Building Commercial New Build BD0 160: WARM & DARK SHELL NEW BUILD - CONCURRENT SITE PLAN REVIEW",
+     "where": "160 Depot Dr, Ogden",
+     "date": "2026-11-17",
+     "size": "$3,500,000",
+     "kind": "permit",
+     "permit": "BLDC003776-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/42554/NOVEMBER-2026"
+    },
+    {
+     "what": "Building Commercial New Build BDO-315 WARM & DARK SHELL Concurrent Site Plan Review",
+     "where": "315 N 530 W 207, Ogden",
+     "date": "2026-10-29",
+     "size": "$3,500,000",
+     "kind": "permit",
+     "permit": "BLDC003741-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026"
+    }
+   ]
+  },
+  {
+   "key": "edge construction",
+   "company": "Edge Construction LLC",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "projects": [
+    {
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "where": "2816-4317, 2817-4325, 2818-4331, 2819-4335, 2820-4341 W Atwell St., Riverton",
+     "date": "2026-11-16",
+     "size": "$1,293,604",
+     "kind": "permit",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-november-2026.xlsx?t=202612011142100"
+    },
+    {
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "where": "3001-4454, 3002-4450, 3003-4446, 3004-4442, 3005-4438 W Atwell St., Riverton",
+     "date": "2026-11-02",
+     "size": "$1,293,604",
+     "kind": "permit",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-november-2026.xlsx?t=202612011142100"
+    },
+    {
+     "what": "Building-SFR Permit SFR",
+     "where": "4373 West Ledger Drive, Riverton",
+     "date": "2026-11-09",
+     "size": "$399,863",
+     "kind": "permit",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-november-2026.xlsx?t=202612011142100"
+    },
+    {
+     "what": "Building-MFR Permit 5-plex Townhome",
+     "where": "2816-4317, 2817-4325, 2818-4331, 2819-4335, 2820-4341 W Atwell St., Riverton",
+     "date": "2026-11-16",
+     "size": "$1,293,604",
+     "kind": "permit",
+     "permit": "19174",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570"
+    }
+   ]
+  },
+  {
+   "key": "jeff mcneill sons construction",
+   "company": "Jeff McNeill & Sons Construction Inc",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "phone": "(801) 381-8710",
+   "projects": [
+    {
+     "what": "Building Commercial Remodel Remodel of two existing restrooms located within LDS Churchouse.",
+     "where": "1050 21St St, Ogden",
+     "date": "2026-10-30",
+     "size": "$117,000",
+     "kind": "permit",
+     "permit": "BLDC003704-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026"
+    }
+   ]
+  },
+  {
+   "key": "randall brothers construction",
+   "company": "Randall Brothers Construction, Inc",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "phone": "(801) 664-7379",
+   "projects": [
+    {
+     "what": "Building Commercial New Build 11,491 SF Lumber Storage + 1,447 SF Storage (Wheelwright Lumber)",
+     "where": "3127 Midland Dr, Ogden",
+     "date": "2026-10-05",
+     "size": "$550,000",
+     "kind": "permit",
+     "permit": "BLDC003689-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026"
+    }
+   ]
+  },
+  {
+   "key": "saunders construction",
+   "company": "Saunders Construction",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "phone": "(801) 528-2975",
+   "projects": [
+    {
+     "what": "Building Commercial Remodel Remodel of two existing restrooms located within LDS Churchouse.",
+     "where": "770 15Th St, Ogden",
+     "date": "2026-10-06",
+     "size": "$180,000",
+     "kind": "permit",
+     "permit": "BLDC003701-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026"
+    }
+   ]
+  },
+  {
+   "key": "stacey construction",
+   "company": "Stacey Construction",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "phone": "(801) 621-6210",
+   "projects": [
+    {
+     "what": "Building Commercial Remodel Remodel of existing production line to accommodate updated equipment",
+     "where": "475 W 13Th St, Ogden",
+     "date": "2026-10-30",
+     "size": "$750,000",
+     "kind": "permit",
+     "permit": "BLDC003830-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026"
+    }
+   ]
+  },
+  {
+   "key": "stallings construction",
+   "company": "Stallings Construction, Inc",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "projects": [
+    {
+     "what": "Building- Commercial Rostrum Remodel for ADA access",
+     "where": "11970 S 1940 W, Riverton",
+     "date": "2026-10-29",
+     "size": "$89,520",
+     "kind": "permit",
+     "permit": "19179",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570"
+    }
+   ]
+  },
+  {
+   "key": "superior excavation construction",
+   "company": "Superior Excavation & Construction LLC",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "phone": "(435) 890-5118",
+   "projects": [
+    {
+     "what": "Building Commercial New Build * Ogden Metals *Building a new 9600 sq. ft. metal building to replace the existing buildin",
+     "where": "770 W 17Th St, Ogden",
+     "date": "2026-10-15",
+     "size": "$900,000",
+     "kind": "permit",
+     "permit": "BLDC003679-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/41919/OCTOBER-2026"
+    }
+   ]
+  },
+  {
+   "key": "whitehaven builders",
+   "company": "Whitehaven Builders LLC",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 80,
+   "projects": [
+    {
+     "what": "Single Family Dwelling",
+     "where": "1339 N 750 East, Orem",
+     "date": "2026-10-02",
+     "size": "$497,217",
+     "kind": "permit",
+     "permit": "26-2461",
+     "url": "https://orem.gov/wp-content/uploads/2026/11/Building-Permits-2026-October.pdf"
+    },
+    {
+     "what": "Single Family Dwelling",
+     "where": "733 E 1500 North, Orem",
+     "date": "2026-10-01",
+     "size": "$606,285",
+     "kind": "permit",
+     "permit": "26-2213",
+     "url": "https://orem.gov/wp-content/uploads/2026/11/Building-Permits-2026-October.pdf"
+    }
+   ]
+  },
+  {
    "key": "adopt associated development",
    "company": "Adopt Associated Development",
    "roles": [
@@ -487,34 +807,6 @@
      "size": "30 units, 28 townhomes, 13 acres",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1128533.html"
-    }
-   ]
-  },
-  {
-   "key": "ammil development",
-   "company": "Ammil Development LLC",
-   "roles": [
-    "applicant",
-    "company"
-   ],
-   "units": 9,
-   "score": 75,
-   "projects": [
-    {
-     "what": "Planning Commission Meeting",
-     "where": "Brian Head",
-     "date": "2026-12-01",
-     "size": "400 sq. ft, 600 sq. ft, 800 sq. ft",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1126186.html"
-    },
-    {
-     "what": "Town Council Meeting - Acting as the governing body for the Redevelopment Agency",
-     "where": "Brian Head",
-     "date": "2924-06-25",
-     "size": "15,778 sq. ft, 3156 sq. ft, 4850 sq. ft",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/923219.html"
     }
    ]
   },
@@ -915,6 +1207,116 @@
    ]
   },
   {
+   "key": "ati restoration",
+   "company": "ATI Restoration, LLC",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 65,
+   "projects": [
+    {
+     "what": "Building Permit fire rebuild",
+     "where": "2549 West 12420 South, Riverton",
+     "date": "2026-10-26",
+     "size": "",
+     "kind": "permit",
+     "permit": "19110",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-october-2026.xlsx?t=202611301732570"
+    }
+   ]
+  },
+  {
+   "key": "imagine contracting group",
+   "company": "Imagine Contracting Group, LLC",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 65,
+   "phone": "(801) 598-3063",
+   "projects": [
+    {
+     "what": "Building Residential New Build Two-plex Townhomes at the Vibe. 2544 & 2548 Adams Ave",
+     "where": "2544 Adams Ave, Ogden",
+     "date": "2026-11-10",
+     "size": "$750,000",
+     "kind": "permit",
+     "permit": "BLDR016712-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/42554/NOVEMBER-2026"
+    },
+    {
+     "what": "Building Residential New Build Three-plex Townhomes at The Vibe. 548 E, 544 E, and 540 E 2555 S",
+     "where": "548 E 2555 S, Ogden",
+     "date": "2026-11-30",
+     "size": "$750,000",
+     "kind": "permit",
+     "permit": "BLDR016812-2026",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/42554/NOVEMBER-2026"
+    }
+   ]
+  },
+  {
+   "key": "stout",
+   "company": "Stout",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 65,
+   "projects": [
+    {
+     "what": "New Commercial Build",
+     "where": "866 N 400 West, Orem",
+     "date": "2026-10-26",
+     "size": "$4,361,890",
+     "kind": "permit",
+     "permit": "26-2387",
+     "url": "https://orem.gov/wp-content/uploads/2026/11/Building-Permits-2026-October.pdf"
+    }
+   ]
+  },
+  {
+   "key": "torchlight",
+   "company": "Torchlight LLC",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 65,
+   "projects": [
+    {
+     "what": "Single Family Dwelling",
+     "where": "1643 N Mountain Oaks, Orem",
+     "date": "2026-10-27",
+     "size": "$763,316",
+     "kind": "permit",
+     "permit": "26-2822",
+     "url": "https://orem.gov/wp-content/uploads/2026/11/Building-Permits-2026-October.pdf"
+    }
+   ]
+  },
+  {
+   "key": "wasatch framers",
+   "company": "Wasatch Framers, Inc",
+   "roles": [
+    "contractor"
+   ],
+   "units": 0,
+   "score": 65,
+   "projects": [
+    {
+     "what": "Commercial Tenant Finish Permit TI",
+     "where": "3988 W 13400 S   Suite 300, Riverton",
+     "date": "2026-11-23",
+     "size": "$60,825",
+     "kind": "permit",
+     "permit": "",
+     "url": "https://www.rivertonutah.gov/departments/building/permit-reports/building-permit-report-november-2026.xlsx?t=202612011142100"
+    }
+   ]
+  },
+  {
    "key": "cfp capital",
    "company": "CFP Capital",
    "roles": [
@@ -989,319 +1391,58 @@
      "url": "https://www.utah.gov/pmn/sitemap/notice/1127469.html"
     }
    ]
-  },
-  {
-   "key": "microsoft",
-   "company": "Microsoft Corporation",
-   "roles": [
-    "company"
-   ],
-   "units": 74,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Public Notice-Ordinance for 21 South Master Development Agreement 2nd Amendment",
-     "where": "West Haven City",
-     "date": "2026-12-16",
-     "size": "17 units, 74 units, 4.52 acres",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1130781.html"
-    }
-   ]
-  },
-  {
-   "key": "ag stoddard family",
-   "company": "AG Stoddard Family LLC",
-   "roles": [
-    "company"
-   ],
-   "units": 71,
-   "score": 60,
-   "projects": [
-    {
-     "what": "December 12, 2026 Planning Commission Packet",
-     "where": "West Point",
-     "date": "2026-12-10",
-     "size": "30 units, 28 townhomes, 13 acres",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1128533.html"
-    }
-   ]
-  },
-  {
-   "key": "edm partners",
-   "company": "EDM Partners",
-   "roles": [
-    "company"
-   ],
-   "units": 71,
-   "score": 60,
-   "projects": [
-    {
-     "what": "December 12, 2026 Planning Commission Packet",
-     "where": "West Point",
-     "date": "2026-12-10",
-     "size": "30 units, 28 townhomes, 13 acres",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1128533.html"
-    }
-   ]
-  },
-  {
-   "key": "lawrence garner",
-   "company": "Lawrence Garner LLC",
-   "roles": [
-    "company"
-   ],
-   "units": 71,
-   "score": 60,
-   "projects": [
-    {
-     "what": "December 12, 2026 Planning Commission Packet",
-     "where": "West Point",
-     "date": "2026-12-10",
-     "size": "30 units, 28 townhomes, 13 acres",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1128533.html"
-    }
-   ]
-  },
-  {
-   "key": "brian head development",
-   "company": "Brian Head Development",
-   "roles": [
-    "company"
-   ],
-   "units": 9,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Planning Commission Meeting",
-     "where": "Brian Head",
-     "date": "2026-12-01",
-     "size": "400 sq. ft, 600 sq. ft, 800 sq. ft",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1126186.html"
-    }
-   ]
-  },
-  {
-   "key": "clyde capital",
-   "company": "Clyde Capital",
-   "roles": [
-    "applicant"
-   ],
-   "units": 5,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Planning Commission",
-     "where": "Springville",
-     "date": "2026-12-08",
-     "size": "70,000 square feet, 1.36 acres, 10.5 units",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
-    }
-   ]
-  },
-  {
-   "key": "condie construction",
-   "company": "Condie Construction",
-   "roles": [
-    "company"
-   ],
-   "units": 5,
-   "score": 60,
-   "projects": [
-    {
-     "what": "City Council Meeting Agenda",
-     "where": "Pleasant Grove",
-     "date": "2026-12-08",
-     "size": "5 lot, 1.98 acres, 61,020 square feet",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1128495.html"
-    }
-   ]
-  },
-  {
-   "key": "grove business park development",
-   "company": "Grove Business Park Development",
-   "roles": [
-    "company"
-   ],
-   "units": 5,
-   "score": 60,
-   "projects": [
-    {
-     "what": "City Council Meeting Agenda",
-     "where": "Pleasant Grove",
-     "date": "2026-12-08",
-     "size": "5 lot, 1.98 acres, 61,020 square feet",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1128495.html"
-    }
-   ]
-  },
-  {
-   "key": "grove iv development",
-   "company": "Grove IV Development",
-   "roles": [
-    "company"
-   ],
-   "units": 5,
-   "score": 60,
-   "projects": [
-    {
-     "what": "City Council Meeting Agenda",
-     "where": "Pleasant Grove",
-     "date": "2026-12-08",
-     "size": "5 lot, 1.98 acres, 61,020 square feet",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1128495.html"
-    }
-   ]
-  },
-  {
-   "key": "springville community development",
-   "company": "Springville Community Development",
-   "roles": [
-    "company"
-   ],
-   "units": 5,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Planning Commission",
-     "where": "Springville",
-     "date": "2026-12-08",
-     "size": "70,000 square feet, 1.36 acres, 10.5 units",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
-    }
-   ]
-  },
-  {
-   "key": "wood springs cottages development",
-   "company": "Wood Springs Cottages Development",
-   "roles": [
-    "company"
-   ],
-   "units": 5,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Planning Commission",
-     "where": "Springville",
-     "date": "2026-12-08",
-     "size": "70,000 square feet, 1.36 acres, 10.5 units",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
-    }
-   ]
-  },
-  {
-   "key": "albion development",
-   "company": "Albion Development",
-   "roles": [
-    "company"
-   ],
-   "units": 4,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Lehi City Planning Commission Agenda",
-     "where": "Lehi",
-     "date": "2026-12-10",
-     "size": "4 lot, 37 acres, 1.099 acres",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1127047.html"
-    }
-   ]
-  },
-  {
-   "key": "grow development",
-   "company": "Grow Development",
-   "roles": [
-    "company"
-   ],
-   "units": 4,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Planning Commission Meeting",
-     "where": "Plain City",
-     "date": "2026-12-10",
-     "size": "",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1129521.html"
-    },
-    {
-     "what": "Lehi City Planning Commission Agenda",
-     "where": "Lehi",
-     "date": "2026-12-10",
-     "size": "4 lot, 37 acres, 1.099 acres",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1127047.html"
-    }
-   ]
-  },
-  {
-   "key": "pinnacle cluster development",
-   "company": "Pinnacle Cluster Development",
-   "roles": [
-    "company"
-   ],
-   "units": 3,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Enoch City Notice of Public Hearing",
-     "where": "Enoch",
-     "date": "2027-01-13",
-     "size": "3 lot",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1129923.html"
-    }
-   ]
-  },
-  {
-   "key": "velocity development",
-   "company": "Velocity Development",
-   "roles": [
-    "company"
-   ],
-   "units": 3,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Enoch City Notice of Public Hearing",
-     "where": "Enoch",
-     "date": "2027-01-13",
-     "size": "3 lot",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1129923.html"
-    }
-   ]
-  },
-  {
-   "key": "administration community development",
-   "company": "Administration Community Development",
-   "roles": [
-    "company"
-   ],
-   "units": 0,
-   "score": 55,
-   "projects": [
-    {
-     "what": "Notice of Fiscal Year 2026 Annual Financial Audit",
-     "where": "Kaysville",
-     "date": "2026-12-18",
-     "size": "",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1132107.html"
-    }
-   ]
   }
  ],
- "builderLookups": []
+ "builderLookups": [
+  {
+   "date": "2026-10-29",
+   "permit": "261225",
+   "type": "Residential: Single Family Detached (New Construction) (IRC), Residential: Accessory Dwelling Unit (IRC)(Internal)",
+   "area": "SB",
+   "apn": "ESSCVC-51",
+   "address": "1302 Mahaogany Way",
+   "jurisdiction": "Summit County",
+   "source": "pdf:summit-county",
+   "url": "https://www.summitcountyutah.gov/558/Issued-Building-Permits",
+   "alsoAt": [
+    "1282 Mahaogany Way",
+    "1268 Mahaogany Way",
+    "1312 Artemisia Way",
+    "1294 Artemisia Way"
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "permit": "261723",
+   "type": "Residential: Single Family Detached (New Construction) (IRC)",
+   "area": "SB",
+   "apn": "PERB-2",
+   "address": "7138 Bugle Trl",
+   "jurisdiction": "Summit County",
+   "source": "pdf:summit-county",
+   "url": "https://www.summitcountyutah.gov/558/Issued-Building-Permits"
+  },
+  {
+   "date": "2026-10-23",
+   "permit": "261595",
+   "type": "Residential: Single Family Detached (New Construction) (IRC)",
+   "area": "SS",
+   "apn": "AC-63",
+   "address": "7695 N Fire Ring Glade",
+   "jurisdiction": "Summit County",
+   "source": "pdf:summit-county",
+   "url": "https://www.summitcountyutah.gov/558/Issued-Building-Permits"
+  },
+  {
+   "date": "2026-10-21",
+   "permit": "261167",
+   "type": "Residential: Single Family Detached (New Construction) (IRC)",
+   "area": "SB",
+   "apn": "SL-A-42",
+   "address": "1228 E Oakridge Rd S",
+   "jurisdiction": "Summit County",
+   "source": "pdf:summit-county",
+   "url": "https://www.summitcountyutah.gov/558/Issued-Building-Permits"
+  }
+ ]
 }
