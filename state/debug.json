@@ -11,7 +11,19 @@
    "https://www.ogdencity.gov/DocumentCenter/View/38286/APRIL-2026",
    "https://www.ogdencity.gov/DocumentCenter/View/37930/MARCH-2026",
    "https://www.ogdencity.gov/DocumentCenter/View/37636/FEBRUARY-2026",
-   "https://www.ogdencity.gov/DocumentCenter/View/37160/JANUARY-2026"
+   "https://www.ogdencity.gov/DocumentCenter/View/37160/JANUARY-2026",
+   "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025",
+   "https://www.ogdencity.gov/DocumentCenter/View/36301/NOVEMBER-2025",
+   "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-",
+   "https://www.ogdencity.gov/DocumentCenter/View/35606/SEPTEMBER-2025",
+   "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025",
+   "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025",
+   "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits",
+   "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits",
+   "https://www.ogdencity.gov/DocumentCenter/View/33626/April-2025-Permits",
+   "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits",
+   "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits",
+   "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
   ],
   "errs": []
  },
@@ -37,6 +49,15 @@
      "city": "Ogden",
      "permit": "BLDC003700-2026",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/40731/JULY-2026"
+    },
+    {
+     "d": "2025-02-14",
+     "what": "Building Commercial Remodel Comm- McKay Dee Remodel, ICU Expansion",
+     "val": "12100000.00",
+     "at": "4401 Harrison Blvd Administrator",
+     "city": "Ogden",
+     "permit": "BLDC002913-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
     }
    ]
   },
@@ -97,6 +118,15 @@
      "city": "Ogden",
      "permit": "BLDC003627-2026",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/38286/APRIL-2026"
+    },
+    {
+     "d": "2025-07-14",
+     "what": "Building Commercial New Build Counter- Comm- New Build 330 Stewart Dr (Concurrent Site Plan)",
+     "val": "5000000.00",
+     "at": "330 Stewart Dr",
+     "city": "Ogden",
+     "permit": "BLDC003019-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
     }
    ]
   },
@@ -112,6 +142,15 @@
      "city": "Ogden",
      "permit": "BLDC003799-2026",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/42554/NOVEMBER-2026"
+    },
+    {
+     "d": "2025-09-18",
+     "what": "Building Commercial Remodel VLM - Vertical Lift Module- ** special inspection required**",
+     "val": "100000.00",
+     "at": "450 N Depot Dr",
+     "city": "Ogden",
+     "permit": "BLDC003312-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35606/SEPTEMBER-2025"
     }
    ]
   },
@@ -208,6 +247,24 @@
      "city": "Ogden",
      "permit": "BLDC003556-2026",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/39624/MAY-2026"
+    },
+    {
+     "d": "2025-06-03",
+     "what": "Building Commercial Tenant Improvement Online- Comm- Interior renovations of 3 clinics on the 2nd level of the Medical Office Buil",
+     "val": "1079000.00",
+     "at": "4403 Harrison Blvd # 2645",
+     "city": "Ogden",
+     "permit": "BLDC002843-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    },
+    {
+     "d": "2025-02-11",
+     "what": "Building Commercial Tenant Improvement Online- Comm- Equipment replacement and room expansion for McKay Dee Hospital Cath Lab 4.",
+     "val": "435402.00",
+     "at": "4401 Harrison Blvd Administrator",
+     "city": "Ogden",
+     "permit": "BLDC002896-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
     }
    ]
   },
@@ -364,6 +421,15 @@
      "city": "Ogden",
      "permit": "BLDC003766-2026",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/41407/SEPTEMBER-2026"
+    },
+    {
+     "d": "2025-12-23",
+     "what": "Building Commercial Remodel COMM- ROOF REPAIRS **STRUCTURAL**",
+     "val": "10000.00",
+     "at": "154 25Th St",
+     "city": "Ogden",
+     "permit": "BLDC003482-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
     }
    ]
   },
@@ -427,6 +493,51 @@
      "city": "Ogden",
      "permit": "BLDC003648-2026",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/39624/MAY-2026"
+    },
+    {
+     "d": "2025-10-24",
+     "what": "Building Commercial Tenant Improvement",
+     "val": "179791.00",
+     "at": "801 Depot Dr",
+     "city": "Ogden",
+     "permit": "BLDC003390-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    },
+    {
+     "d": "2025-10-27",
+     "what": "Building Commercial Tenant Improvement Yaya Foods WP6 Suite 4 Sewer Connection & Treatment",
+     "val": "288000.00",
+     "at": "450 N Depot Dr",
+     "city": "Ogden",
+     "permit": "BLDC003396-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    },
+    {
+     "d": "2025-10-28",
+     "what": "Building Commercial Tenant Improvement",
+     "val": "213252.00",
+     "at": "525 N 530 W # 1",
+     "city": "Ogden",
+     "permit": "BLDC003405-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    },
+    {
+     "d": "2025-05-09",
+     "what": "Building Commercial Tenant Improvement",
+     "val": "38000.00",
+     "at": "372 24Th St",
+     "city": "Ogden",
+     "permit": "BLDC003152-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    },
+    {
+     "d": "2025-03-18",
+     "what": "Building Commercial Tenant Improvement",
+     "val": "54204.00",
+     "at": "1150 Depot Dr Ste 275",
+     "city": "Ogden",
+     "permit": "BLDC003080-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
     }
    ]
   },
@@ -502,6 +613,24 @@
      "city": "Ogden",
      "permit": "BLDC003267-2025",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/39930/JUNE-2026"
+    },
+    {
+     "d": "2025-08-29",
+     "what": "Building Commercial Remodel",
+     "val": "192000.00",
+     "at": "235 28Th St",
+     "city": "Ogden",
+     "permit": "BLDC003345-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    },
+    {
+     "d": "2025-08-29",
+     "what": "Building Commercial Remodel",
+     "val": "192000.00",
+     "at": "251 28Th St",
+     "city": "Ogden",
+     "permit": "BLDC003349-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
     }
    ]
   },
@@ -589,6 +718,60 @@
      "city": "Ogden",
      "permit": "BLDC003550-2026",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/37636/FEBRUARY-2026"
+    },
+    {
+     "d": "2025-08-22",
+     "what": "Building Commercial Tenant Improvement Focus Manufacturing Building Prep ( F1/F2) -Widening the OH Dr & dock",
+     "val": "596334.00",
+     "at": "550 Depot Dr",
+     "city": "Ogden",
+     "permit": "BLDC003284-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    },
+    {
+     "d": "2025-04-04",
+     "what": "Building Commercial Tenant Improvement",
+     "val": "63923.00",
+     "at": "450 N Depot Dr",
+     "city": "Ogden",
+     "permit": "BLDC003101-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33626/April-2025-Permits"
+    },
+    {
+     "d": "2025-03-12",
+     "what": "Building Commercial Remodel",
+     "val": "480000.00",
+     "at": "766 Depot Dr 8",
+     "city": "Ogden",
+     "permit": "BLDC002936-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
+    },
+    {
+     "d": "2025-03-04",
+     "what": "Building Commercial Tenant Improvement",
+     "val": "200000.00",
+     "at": "450 N Depot Dr",
+     "city": "Ogden",
+     "permit": "BLDC002991-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
+    },
+    {
+     "d": "2025-02-10",
+     "what": "Building Commercial Tenant Improvement COMMERCIAL TENANT IMPROVEMENT (YAYA FOODS SUITE 1)",
+     "val": "200000.00",
+     "at": "450 N Depot Dr",
+     "city": "Ogden",
+     "permit": "BLDC002914-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
+    },
+    {
+     "d": "2025-02-24",
+     "what": "Building Commercial Tenant Improvement",
+     "val": "150000.00",
+     "at": "801 Depot Dr",
+     "city": "Ogden",
+     "permit": "BLDC002967-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
     }
    ]
   },
@@ -643,6 +826,15 @@
      "city": "Ogden",
      "permit": "BLDR015454-2026",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/39624/MAY-2026"
+    },
+    {
+     "d": "2025-05-08",
+     "what": "Building Commercial New Build Online- Comm- Two Story Office Building",
+     "val": "1800000.00",
+     "at": "1404 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003011-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
     }
    ]
   },
@@ -742,6 +934,69 @@
      "city": "Ogden",
      "permit": "BLDC003463-2025",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/38286/APRIL-2026"
+    },
+    {
+     "d": "2025-12-18",
+     "what": "Building Commercial New Build",
+     "val": "150000.00",
+     "at": "2501 Wall Ave",
+     "city": "Ogden",
+     "permit": "BLDC003458-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-11-13",
+     "what": "Building Commercial Remodel",
+     "val": "150000.00",
+     "at": "543 25Th St",
+     "city": "Ogden",
+     "permit": "BLDC003397-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36301/NOVEMBER-2025"
+    },
+    {
+     "d": "2025-07-02",
+     "what": "Building Commercial Remodel Addition of 20' x 54' mixing rooms for Merical",
+     "val": "75000.00",
+     "at": "2549 Washington Blvd 240",
+     "city": "Ogden",
+     "permit": "BLDC003234-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
+    },
+    {
+     "d": "2025-06-03",
+     "what": "Building Commercial Remodel online- COMM- THE PROJECT CONSISTS OF A TENANT IMPROVEMENT OF A SINGLE-FAMILY RESIDENCE ABOVE 1 LEVEL ",
+     "val": "900000.00",
+     "at": "2454 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC002593-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    },
+    {
+     "d": "2025-03-06",
+     "what": "Building Commercial Remodel 30' x 60' Drying Room for MeriCal (Concurrent SPR)",
+     "val": "75000.00",
+     "at": "986 W 2Nd St 12A Bay 3",
+     "city": "Ogden",
+     "permit": "BLDC003030-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
+    },
+    {
+     "d": "2025-01-22",
+     "what": "Building Commercial Remodel COMMERCIAL REMODEL (WEBER HUMAN SERVICES)",
+     "val": "500000.00",
+     "at": "210 27Th St",
+     "city": "Ogden",
+     "permit": "BLDC002884-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
+    },
+    {
+     "d": "2025-01-09",
+     "what": "Building Commercial Remodel Online- Comm- Interior remodel of Clinic area",
+     "val": "750000.00",
+     "at": "237 26Th St",
+     "city": "Ogden",
+     "permit": "BLDC002887-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
     }
    ]
   },
@@ -970,6 +1225,15 @@
      "city": "Ogden",
      "permit": "BLDC003507-2026",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/37636/FEBRUARY-2026"
+    },
+    {
+     "d": "2025-06-18",
+     "what": "Building Commercial New Build Online- Comm- Construction of a new 4,088 S.F. single-story, wood-framed, seminary building.",
+     "val": "1125000.00",
+     "at": "1015 9Th St",
+     "city": "Ogden",
+     "permit": "BLDC002826-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
     }
    ]
   },
@@ -1075,6 +1339,1416 @@
      "city": "Ogden",
      "permit": "BLDC003502-2026",
      "url": "https://www.ogdencity.gov/DocumentCenter/View/37160/JANUARY-2026"
+    }
+   ]
+  },
+  {
+   "company": "MOUNTAIN VALLEY MECHANICAL, INC.",
+   "phone": "(801) 322-6680",
+   "jobs": [
+    {
+     "d": "2025-12-19",
+     "what": "Building Commercial Remodel",
+     "val": "500000.00",
+     "at": "2186 Lincoln Ave",
+     "city": "Ogden",
+     "permit": "BLDC003036-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    }
+   ]
+  },
+  {
+   "company": "GLADWELL CONSTRUCTION LLC",
+   "phone": "(801) 391-4879",
+   "jobs": [
+    {
+     "d": "2025-12-11",
+     "what": "Building Commercial Remodel Comm- Municipal Building 3rd Floor Remodel",
+     "val": "100000.00",
+     "at": "2549 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003407-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-10-24",
+     "what": "Building Commercial Remodel COMM- Small Remodel and addition of Ballistic Glass and Wall systems",
+     "val": "500000.00",
+     "at": "1875 Monroe Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003095-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    },
+    {
+     "d": "2025-07-07",
+     "what": "Building Commercial Remodel ADDITION OF INTERIOR STAIR FROM 2ND TO 3RD FLOOR",
+     "val": "50000.00",
+     "at": "237 26Th St",
+     "city": "Ogden",
+     "permit": "BLDC003067-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
+    }
+   ]
+  },
+  {
+   "company": "KANYON CONSTRUCTION L.L.C.",
+   "phone": "(801) 866-4809",
+   "jobs": [
+    {
+     "d": "2025-12-03",
+     "what": "Building Commercial Remodel",
+     "val": "75000.00",
+     "at": "2444 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003435-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-05-15",
+     "what": "Building Residential New Build DYLANS TOWNHOMES - 3 UNITS 1271 S - 1275 S - 1279 S",
+     "val": "675000.00",
+     "at": "1271 S 985 E",
+     "city": "Ogden",
+     "permit": "BLDR012468-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    },
+    {
+     "d": "2025-05-15",
+     "what": "Building Residential New Build DYLANS TOWNHOMES - 4 UNITS 1255 S - 1259 S - 1263 S - 1267 S",
+     "val": "900000.00",
+     "at": "1255 S 985 E",
+     "city": "Ogden",
+     "permit": "BLDR013412-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    },
+    {
+     "d": "2025-05-15",
+     "what": "Building Residential New Build DYLANS TOWNHOMES - 7 UNITS 972 E - 976 E - 980 E - 984 E - 988 E - 992 E - 996 E",
+     "val": "1575000.00",
+     "at": "972 E 1250 S",
+     "city": "Ogden",
+     "permit": "BLDR013413-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Paradox Construction LLC",
+   "phone": "(801) 814-0841",
+   "jobs": [
+    {
+     "d": "2025-12-19",
+     "what": "Building Commercial Tenant Improvement",
+     "val": "100000.00",
+     "at": "4341 Harrison Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003445-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-05-01",
+     "what": "Building Commercial New Build Online- Comm- New Storage Units (Concurrent Site Plan)",
+     "val": "3400000.00",
+     "at": "650 W 21St St",
+     "city": "Ogden",
+     "permit": "BLDC002980-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "D.R. Horton Inc.",
+   "phone": "(801) 571-7101",
+   "jobs": [
+    {
+     "d": "2025-12-15",
+     "what": "Building Residential New Build Midtown Townhomes Building 6006 Lots 20-23",
+     "val": "823092.00",
+     "at": "1421 S 470 E",
+     "city": "Ogden",
+     "permit": "BLDR012774-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-12-15",
+     "what": "Building Residential New Build Midtown Townhomes Building 6007 Lots 24-28",
+     "val": "1028865.00",
+     "at": "438 E 1435 S",
+     "city": "Ogden",
+     "permit": "BLDR012775-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-12-15",
+     "what": "Building Residential New Build Midtown Townhomes Building 6008 lots 29-33",
+     "val": "1052030.00",
+     "at": "416 E 1435 S",
+     "city": "Ogden",
+     "permit": "BLDR012783-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-12-15",
+     "what": "Building Residential New Build Midtown Townhomes Building 6009 Lots 134-138",
+     "val": "1052030.00",
+     "at": "1442 S 410 E",
+     "city": "Ogden",
+     "permit": "BLDR012784-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-12-15",
+     "what": "Building Residential New Build Midtown Townhomes Building 6013 Lots 154-158",
+     "val": "904000.00",
+     "at": "1442 S 470 E",
+     "city": "Ogden",
+     "permit": "BLDR012840-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-12-15",
+     "what": "Building Residential New Build Midtown Townhomes Building 6014 Lots 159-163",
+     "val": "904000.00",
+     "at": "1422 S 470 E",
+     "city": "Ogden",
+     "permit": "BLDR012841-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-12-15",
+     "what": "Building Residential New Build SFD- Midtown Townhomes Building 6012 Lots 149-153",
+     "val": "1052030.00",
+     "at": "1441 S 470 E",
+     "city": "Ogden",
+     "permit": "BLDR012865-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-12-15",
+     "what": "Building Residential New Build Midtown Townhomes Building 6010 lots 139-143",
+     "val": "1028865.00",
+     "at": "1439 S 440 E",
+     "city": "Ogden",
+     "permit": "BLDR014475-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-12-15",
+     "what": "Building Residential New Build Midtown Townhomes Building 6011 LOTS 144-148",
+     "val": "1028865.00",
+     "at": "1440 S 440 E",
+     "city": "Ogden",
+     "permit": "BLDR014476-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-07-11",
+     "what": "Building Residential New Build Midtown Townhomes Lots 64-68 (1402-1418, Lot 164-168)",
+     "val": "904000.00",
+     "at": "1418 S 470 E",
+     "city": "Ogden",
+     "permit": "BLDR012842-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
+    },
+    {
+     "d": "2025-06-03",
+     "what": "Building Residential New Build Midtown Townhomes 4 PLEX Building Lot 112-115",
+     "val": "823092.00",
+     "at": "417 E 1415 S",
+     "city": "Ogden",
+     "permit": "BLDR012445-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    },
+    {
+     "d": "2025-06-18",
+     "what": "Building Residential New Build Midtown Townhomes 3 PLEX Building Lot 105-107 Bldg 6002",
+     "val": "617319.00",
+     "at": "437 14Th St",
+     "city": "Ogden",
+     "permit": "BLDR013243-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    },
+    {
+     "d": "2025-06-09",
+     "what": "Building Residential New Build Midtown Townhomes 4 PLEX Building lot 108-111",
+     "val": "823092.00",
+     "at": "451 14Th St",
+     "city": "Ogden",
+     "permit": "BLDR013244-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    },
+    {
+     "d": "2025-06-09",
+     "what": "Building Residential New Build Midtown Townhome 4 PLEX Building Lots 101-104",
+     "val": "823092.00",
+     "at": "419 14Th St",
+     "city": "Ogden",
+     "permit": "BLDR013245-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    },
+    {
+     "d": "2025-05-22",
+     "what": "Building Residential New Build Midtown Townhomes 4 PLEX Building Lot 16-19",
+     "val": "823092.00",
+     "at": "433 E 1415 S",
+     "city": "Ogden",
+     "permit": "BLDR012769-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "OGDEN DECKS",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2025-12-11",
+     "what": "Building Residential Addition",
+     "val": "8320.00",
+     "at": "456 13Th St",
+     "city": "Ogden",
+     "permit": "BLDR014770-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    },
+    {
+     "d": "2025-04-15",
+     "what": "Building Residential Addition",
+     "val": "26066.00",
+     "at": "1657 24Th St",
+     "city": "Ogden",
+     "permit": "BLDR013163-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33626/April-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "PRECISION CONTRACTING & DEVELOPMENT, INC.",
+   "phone": "(801) 766-4575",
+   "jobs": [
+    {
+     "d": "2025-12-15",
+     "what": "Building Residential New Build Single Family 2-story Unfinished basement detached garage",
+     "val": "423000.00",
+     "at": "862 Cahoon Cir",
+     "city": "Ogden",
+     "permit": "BLDR014798-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36680/DECEMBER-2025"
+    }
+   ]
+  },
+  {
+   "company": "LEON CUSTOMS, LLC",
+   "phone": "(636) 373-2641",
+   "jobs": [
+    {
+     "d": "2025-11-18",
+     "what": "Building Commercial Remodel COMM- REMODEL PER APPROVED PLANS",
+     "val": "7000.00",
+     "at": "2327 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003046-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36301/NOVEMBER-2025"
+    }
+   ]
+  },
+  {
+   "company": "Ron J Peterson Construction Inc",
+   "phone": "(801) 786-8577",
+   "jobs": [
+    {
+     "d": "2025-11-14",
+     "what": "Building Commercial Remodel",
+     "val": "5000.00",
+     "at": "3483 Airport Rd",
+     "city": "Ogden",
+     "permit": "BLDC003422-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36301/NOVEMBER-2025"
+    }
+   ]
+  },
+  {
+   "company": "Kendall Kustom Remodeling LLC",
+   "phone": "(385) 775-9777",
+   "jobs": [
+    {
+     "d": "2025-11-18",
+     "what": "Building Commercial Remodel",
+     "val": "10000.00",
+     "at": "3586 Brinker Ave # 110",
+     "city": "Ogden",
+     "permit": "BLDC003427-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/36301/NOVEMBER-2025"
+    }
+   ]
+  },
+  {
+   "company": "Dunkley Excavating Inc",
+   "phone": "(801) 394-6222",
+   "jobs": [
+    {
+     "d": "2025-10-08",
+     "what": "Building Commercial New Build New construction metal building. Concurrent Site Plan Review",
+     "val": "200000.00",
+     "at": "695 W 17Th St",
+     "city": "Ogden",
+     "permit": "BLDC003162-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    }
+   ]
+  },
+  {
+   "company": "M-13 CONSTRUCTION, INC",
+   "phone": "(801) 489-3215",
+   "jobs": [
+    {
+     "d": "2025-10-08",
+     "what": "Building Commercial Tenant Improvement Tenant improvement for a fun center/trampoline park.",
+     "val": "500000.00",
+     "at": "145 Harrisville Rd",
+     "city": "Ogden",
+     "permit": "BLDC003239-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    }
+   ]
+  },
+  {
+   "company": "GASO Electric, LLC",
+   "phone": "(469) 261-1799",
+   "jobs": [
+    {
+     "d": "2025-10-23",
+     "what": "Building Commercial Tenant Improvement CONCURRENT SUBMITTAL - TENANT IMPROVEMENT (TORTILLA FACTORY)",
+     "val": "50000.00",
+     "at": "335 Patterson St",
+     "city": "Ogden",
+     "permit": "BLDC003276-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    }
+   ]
+  },
+  {
+   "company": "RKT HOLDING COMPANY, INC.",
+   "phone": "(801) 388-3605",
+   "jobs": [
+    {
+     "d": "2025-10-14",
+     "what": "Building Commercial Remodel Remodeling the old cyclery shop into a coffee shop with roastery.",
+     "val": "175000.00",
+     "at": "1895 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003325-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    },
+    {
+     "d": "2025-01-30",
+     "what": "Building Commercial Remodel online- Comm- Converting old pizza kitchen along with a vacant office space with river patio into a bb",
+     "val": "50000.00",
+     "at": "1895 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC002902-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Pitcher Plumbing LLC",
+   "phone": "(801) 392-3192",
+   "jobs": [
+    {
+     "d": "2025-10-08",
+     "what": "Building Commercial Tenant Improvement Comm- Adding a Bar to empty space. -add bathrooms to basement and 1st floor",
+     "val": "100000.00",
+     "at": "166 25Th St",
+     "city": "Ogden",
+     "permit": "BLDC003347-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    }
+   ]
+  },
+  {
+   "company": "Alco Construction, LLC",
+   "phone": "(801) 725-2906",
+   "jobs": [
+    {
+     "d": "2025-10-30",
+     "what": "Building Commercial Remodel Interior space will be remodeled into offices, food production, and warehouse",
+     "val": "900000.00",
+     "at": "550 Depot Dr",
+     "city": "Ogden",
+     "permit": "BLDC003362-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    }
+   ]
+  },
+  {
+   "company": "Tuff Shed",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2025-10-28",
+     "what": "Building Commercial Addition COMM- Proposed 13x20 storage shed. No water/ electric included.",
+     "val": "18461.00",
+     "at": "3415 S 1575 W",
+     "city": "Ogden",
+     "permit": "BLDC003418-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    }
+   ]
+  },
+  {
+   "company": "DUNCAN FRAZIER, LLC",
+   "phone": "(385) 238-8002",
+   "jobs": [
+    {
+     "d": "2025-10-22",
+     "what": "Building Residential Addition Adding onto the back of the home to create a little more living area. and more flow to the home and ",
+     "val": "200000.00",
+     "at": "480 15Th St",
+     "city": "Ogden",
+     "permit": "BLDR014309-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35920/OCTOBER-2025-"
+    }
+   ]
+  },
+  {
+   "company": "Menlove Development Inc",
+   "phone": "(801) 228-8350",
+   "jobs": [
+    {
+     "d": "2025-09-24",
+     "what": "Building Commercial New Build Office/caretaker residence to service existing and future self-storage unit buildings.",
+     "val": "618920.00",
+     "at": "1435 W 3300 S Rear",
+     "city": "Ogden",
+     "permit": "BLDC002908-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35606/SEPTEMBER-2025"
+    }
+   ]
+  },
+  {
+   "company": "Peterson Build Co.",
+   "phone": "(801) 829-8480",
+   "jobs": [
+    {
+     "d": "2025-09-09",
+     "what": "Building Commercial Tenant Improvement Brand new never occupied commercial space. We will be building an ice cream store.",
+     "val": "50000.00",
+     "at": "1327 Wall Ave",
+     "city": "Ogden",
+     "permit": "BLDC003251-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35606/SEPTEMBER-2025"
+    }
+   ]
+  },
+  {
+   "company": "TOM STUART CONSTRUCTION, LLC",
+   "phone": "(801) 936-3446",
+   "jobs": [
+    {
+     "d": "2025-09-19",
+     "what": "Building Commercial Remodel Commercial tenant improvement that includes an office, food assembly area freezer/refrigeration, & war",
+     "val": "6500000.00",
+     "at": "558 W Stockman Way",
+     "city": "Ogden",
+     "permit": "BLDC003280-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35606/SEPTEMBER-2025"
+    },
+    {
+     "d": "2025-08-29",
+     "what": "Building Commercial New Build COMMERCIAL BDO 755 CORE & SHELL (CONCURRENT SUBMITTAL)",
+     "val": "8000000.00",
+     "at": "755 N Depot Dr",
+     "city": "Ogden",
+     "permit": "BLDC002023-2023",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    },
+    {
+     "d": "2025-08-18",
+     "what": "Building Commercial Remodel",
+     "val": "102000.00",
+     "at": "3695 Airport Rd",
+     "city": "Ogden",
+     "permit": "BLDC003221-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    },
+    {
+     "d": "2025-06-24",
+     "what": "Building Commercial Tenant Improvement New office and restrooms going into an existing building",
+     "val": "150000.00",
+     "at": "626 W Stockman Way",
+     "city": "Ogden",
+     "permit": "BLDC003217-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "NEW LOOK SIDING, L.L.C.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2025-09-10",
+     "what": "Building Commercial Remodel Building D North Side utility enclosure South Side roof over utility area",
+     "val": "8840.24",
+     "at": "425 Park Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003358-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35606/SEPTEMBER-2025"
+    },
+    {
+     "d": "2025-08-13",
+     "what": "Building Commercial Remodel Building E - Utility Room Enclosures, North side & South side.",
+     "val": "8840.00",
+     "at": "425 Park Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003295-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    },
+    {
+     "d": "2025-07-28",
+     "what": "Building Commercial Remodel Building D - LP Siding Remove and haul away existing vinyl siding, brick and insulation Provide and in",
+     "val": "199061.00",
+     "at": "425 Park Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003296-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
+    }
+   ]
+  },
+  {
+   "company": "M & S BUILDERS INC",
+   "phone": "(801) 834-8398",
+   "jobs": [
+    {
+     "d": "2025-09-11",
+     "what": "Building Residential New Build Permanently set single family modular home on crawlspace foundation",
+     "val": "200000.00",
+     "at": "633 W 24Th St",
+     "city": "Ogden",
+     "permit": "BLDR012222-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35606/SEPTEMBER-2025"
+    }
+   ]
+  },
+  {
+   "company": "TJ Construction & Remodeling",
+   "phone": "(801) 663-1346",
+   "jobs": [
+    {
+     "d": "2025-09-04",
+     "what": "Building Residential Addition Addition to North/West side of home on main floor and basement. Adding master bedroom, on main and t",
+     "val": "150000.00",
+     "at": "5062 Cheyenne Cir",
+     "city": "Ogden",
+     "permit": "BLDR014020-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35606/SEPTEMBER-2025"
+    }
+   ]
+  },
+  {
+   "company": "Adkins Construction Company LLC",
+   "phone": "(801) 230-3134",
+   "jobs": [
+    {
+     "d": "2025-08-07",
+     "what": "Building Commercial Remodel Tenant Improvement w/ exterior canopies & site work. Old permit BLDC001453-2021",
+     "val": "250000.00",
+     "at": "3208 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC002539-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    }
+   ]
+  },
+  {
+   "company": "LYNC Construction, LLC",
+   "phone": "(801) 388-8432",
+   "jobs": [
+    {
+     "d": "2025-08-05",
+     "what": "Building Commercial Tenant Improvement New Roof Top Unit, additional rooftop structural bracing. For new, proposed paint booth. In",
+     "val": "60000.00",
+     "at": "2549 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003111-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    }
+   ]
+  },
+  {
+   "company": "PLACE SERVICES INCORPORATED",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2025-08-11",
+     "what": "Building Commercial Remodel Install new interior and exterior doors, security doors.",
+     "val": "110171.00",
+     "at": "1959 Wall Ave",
+     "city": "Ogden",
+     "permit": "BLDC003196-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    }
+   ]
+  },
+  {
+   "company": "CEMENT HEADS, INC.",
+   "phone": "(801) 725-4990",
+   "jobs": [
+    {
+     "d": "2025-08-27",
+     "what": "Building Commercial Remodel Waste Water treatment vault prior to sewer disposal",
+     "val": "249000.00",
+     "at": "2549 Washington Blvd 240",
+     "city": "Ogden",
+     "permit": "BLDC003244-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    }
+   ]
+  },
+  {
+   "company": "R E BAILEY CONSTRUCTION INC",
+   "phone": "(801) 745-3929",
+   "jobs": [
+    {
+     "d": "2025-08-29",
+     "what": "Building Commercial Remodel We will Be Reinforcing our Existing stack Support structures, As per VAA blueprints, Both east and wes",
+     "val": "100000.00",
+     "at": "2890 Reeves Ave",
+     "city": "Ogden",
+     "permit": "BLDC003321-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    }
+   ]
+  },
+  {
+   "company": "Blake Mathews Construction Inc",
+   "phone": "(801) 721-9226",
+   "jobs": [
+    {
+     "d": "2025-08-08",
+     "what": "Building Residential New Build New Duplex (Lots 61 & 62) 4875 - UNIT #61 4869 - UNIT #62",
+     "val": "1165000.00",
+     "at": "4875 Nightingale Ln",
+     "city": "Ogden",
+     "permit": "BLDR013449-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    },
+    {
+     "d": "2025-08-12",
+     "what": "Building Residential New Build New Duplex (Lots 65 & 66) 4849 - UNIT 65 4843 - UNIT 66",
+     "val": "1195000.00",
+     "at": "4849 Nightingale Ln",
+     "city": "Ogden",
+     "permit": "BLDR013718-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/35252/AUGUST-2025"
+    }
+   ]
+  },
+  {
+   "company": "Ask&Partners",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2025-07-11",
+     "what": "Building Commercial Remodel Install customer supplied above ground, in line grease trap. route three compartment sink drain into t",
+     "val": "2000.00",
+     "at": "1662 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003209-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
+    }
+   ]
+  },
+  {
+   "company": "PJF Corp",
+   "phone": "(801) 430-5079",
+   "jobs": [
+    {
+     "d": "2025-07-03",
+     "what": "Building Commercial Remodel Interior remodel and small exterior canopy and small site work for Young Hyundai.",
+     "val": "1580000.00",
+     "at": "3315 Wall Ave",
+     "city": "Ogden",
+     "permit": "BLDC003219-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
+    }
+   ]
+  },
+  {
+   "company": "SOVCO CONSTRUCTION LLC DBA Rhino Foundation",
+   "phone": "(801) 492-3503",
+   "jobs": [
+    {
+     "d": "2025-07-22",
+     "what": "Building Commercial Remodel",
+     "val": "16766.00",
+     "at": "1455 Valley Dr",
+     "city": "Ogden",
+     "permit": "BLDC003290-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
+    }
+   ]
+  },
+  {
+   "company": "Somerset Construction, LLC",
+   "phone": "(801) 773-7339",
+   "jobs": [
+    {
+     "d": "2025-07-08",
+     "what": "Building Residential New Build 648 28TH ST - 4-Plex Sycamore Townhomes",
+     "val": "1257143.00",
+     "at": "650 28Th St",
+     "city": "Ogden",
+     "permit": "BLDR013022-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
+    },
+    {
+     "d": "2025-07-08",
+     "what": "Building Residential New Build 642, 644, 646 28TH ST - 3-Plex Sycamore Townhomes",
+     "val": "942857.00",
+     "at": "644 28Th St",
+     "city": "Ogden",
+     "permit": "BLDR013026-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34887/JULY-2025"
+    },
+    {
+     "d": "2025-05-15",
+     "what": "Building Commercial Tenant Improvement",
+     "val": "57000.00",
+     "at": "1345 Wall Ave",
+     "city": "Ogden",
+     "permit": "BLDC003119-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "CROCKETT & KOEHLER, L.C.",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2025-06-19",
+     "what": "Building Commercial New Build ONline- Comm- Fluence - 225 Unit Apart. Dev. (420 2nd St) (Original DEVEL000447-2022)",
+     "val": "36000000.00",
+     "at": "440 2Nd St",
+     "city": "Ogden",
+     "permit": "BLDC002664-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "T.A.A.G. PROFESSIONAL CLEANING & WINDOWS LLC",
+   "phone": "(801) 710-7840",
+   "jobs": [
+    {
+     "d": "2025-06-03",
+     "what": "Building Commercial Remodel online- Comm- A remodel of two main level units. Units to be split in half with kitchenette added, flo",
+     "val": "250000.00",
+     "at": "529 23Rd St",
+     "city": "Ogden",
+     "permit": "BLDC002733-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Smith Stone and Cabinet Inc.",
+   "phone": "(801) 309-0334",
+   "jobs": [
+    {
+     "d": "2025-06-04",
+     "what": "Building Commercial New Build Online- Comm- Building 7 new buildings - 3 building Types",
+     "val": "1500000.00",
+     "at": "1438 W 3300 S",
+     "city": "Ogden",
+     "permit": "BLDC002955-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "ONE UP ACOUSTICS INC",
+   "phone": "(801) 471-4403",
+   "jobs": [
+    {
+     "d": "2025-06-13",
+     "what": "Building Commercial Remodel",
+     "val": "40000.00",
+     "at": "1250 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003000-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "C S CONSTRUCTION & DEVELOPMENT INC",
+   "phone": "(801) 941-4855",
+   "jobs": [
+    {
+     "d": "2025-06-03",
+     "what": "Building Commercial Remodel Comm- Add on to existing offices in building",
+     "val": "150000.00",
+     "at": "1590 Wall Ave",
+     "city": "Ogden",
+     "permit": "BLDC003034-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "DTL BUILDERS INC",
+   "phone": "(801) 285-5665",
+   "jobs": [
+    {
+     "d": "2025-06-03",
+     "what": "Building Commercial Remodel (WINCO) Replace existing cake counter, cabinet and rolling order cart in the bakery department.",
+     "val": "40000.00",
+     "at": "205 W 12Th St",
+     "city": "Ogden",
+     "permit": "BLDC003083-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "MASTEC NETWORK SOLUTIONS LLC",
+   "phone": "(235) 886-1428",
+   "jobs": [
+    {
+     "d": "2025-06-12",
+     "what": "Building Commercial Addition COMM- ADDTION PER APPROVED PLANS",
+     "val": "250000.00",
+     "at": "526 W 17Th St",
+     "city": "Ogden",
+     "permit": "BLDC003183-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Westates Companies",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2025-06-02",
+     "what": "Building Residential New Build 6 PLEX - 36 UNIT TOWNHOME DEVELOPMENT **OGDEN TOWNS** 6 PLEX",
+     "val": "6756570.00",
+     "at": "335 7Th St",
+     "city": "Ogden",
+     "permit": "BLDR012964-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    },
+    {
+     "d": "2025-05-28",
+     "what": "Building Residential New Build 5 PLEX - 36 UNIT TOWNHOME DEVELOPMENT **OGDEN TOWNS** 5 PLEX",
+     "val": "6756570.00",
+     "at": "335 7Th St",
+     "city": "Ogden",
+     "permit": "BLDR012863-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    },
+    {
+     "d": "2025-05-09",
+     "what": "Building Residential New Build 4 PLEX - 36 UNIT TOWNHOME DEVELOPMENT **OGDEN TOWNS** 4 PLEX",
+     "val": "6756570.00",
+     "at": "335 7Th St",
+     "city": "Ogden",
+     "permit": "BLDR012965-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Black & Tan Construction",
+   "phone": "(801) 791-5289",
+   "jobs": [
+    {
+     "d": "2025-06-26",
+     "what": "Building Residential Addition",
+     "val": "15000.00",
+     "at": "926 Maxfield Dr",
+     "city": "Ogden",
+     "permit": "BLDR013618-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34698/June-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Group Cap Construction LLC",
+   "phone": "(678) 923-9320",
+   "jobs": [
+    {
+     "d": "2025-05-30",
+     "what": "Building Commercial Remodel 9 PLEX REMODEL (INTERIOR REMODEL & FIBER CEMENT SIDING)",
+     "val": "255000.00",
+     "at": "846 25Th St",
+     "city": "Ogden",
+     "permit": "BLDC002223-2023",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "THE BISON GROUP, INC.",
+   "phone": "(801) 652-2899",
+   "jobs": [
+    {
+     "d": "2025-05-19",
+     "what": "Building Commercial Remodel COmm- level-2 alteration to existing space",
+     "val": "10000.00",
+     "at": "4605 Harrison Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003029-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    },
+    {
+     "d": "2025-03-24",
+     "what": "Building Commercial Remodel COMMERCIAL REMODEL (BANK OF UTAH)",
+     "val": "250000.00",
+     "at": "2605 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC002989-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "LOTUS GENERAL, LLC",
+   "phone": "(801) 834-0456",
+   "jobs": [
+    {
+     "d": "2025-05-01",
+     "what": "Building Commercial New Build Riverwalk Phase 3 Apartment Building 5 (18 Units) 1872 Lincoln Ave, Ogden UT 84401",
+     "val": "3200000.00",
+     "at": "1872 Lincoln Ave",
+     "city": "Ogden",
+     "permit": "BLDC003049-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    },
+    {
+     "d": "2025-04-29",
+     "what": "Building Commercial New Build Riverwalk Phase 3 Apartment Building 1 (65 Units) 121 18th St Ogden UT, 84401",
+     "val": "12400000.00",
+     "at": "121 18Th St",
+     "city": "Ogden",
+     "permit": "BLDC003041-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33626/April-2025-Permits"
+    },
+    {
+     "d": "2025-04-28",
+     "what": "Building Commercial New Build Riverwalk Phase 3 Commercial Building 2. 133 18th St Ogden UT 84401",
+     "val": "700000.00",
+     "at": "133 18Th St",
+     "city": "Ogden",
+     "permit": "BLDC003047-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33626/April-2025-Permits"
+    },
+    {
+     "d": "2025-04-29",
+     "what": "Building Commercial New Build Riverwalk Phase 3 Apartment Building 3 (48 Units) 145 18th St Ogden UT 84401",
+     "val": "8900000.00",
+     "at": "145 18Th St",
+     "city": "Ogden",
+     "permit": "BLDC003048-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33626/April-2025-Permits"
+    },
+    {
+     "d": "2025-04-29",
+     "what": "Building Commercial New Build Riverwalk Phase 3 Apartment Building 6 (6 Units) 1864 Lincoln Ave, Ogden UT, 84401",
+     "val": "1100000.00",
+     "at": "1864 Lincoln Ave",
+     "city": "Ogden",
+     "permit": "BLDC003050-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33626/April-2025-Permits"
+    },
+    {
+     "d": "2025-02-11",
+     "what": "Building Commercial Remodel online- Comm- Convert 3 existing apartment units to ADA units. (Unit #206, Unit #306, and Unit #406)",
+     "val": "37600.00",
+     "at": "1895 Wall Ave",
+     "city": "Ogden",
+     "permit": "BLDC002952-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Case, Lowe & Hart, Inc.",
+   "phone": "(801) 399-5821",
+   "jobs": [
+    {
+     "d": "2025-05-15",
+     "what": "Building Commercial Remodel COMM- remodel of existing building for new warehousing",
+     "val": "800000.00",
+     "at": "2815 Industrial Dr",
+     "city": "Ogden",
+     "permit": "BLDC003082-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "QUALITY FIRST CONSTRUCTION, LLC",
+   "phone": "(385) 382-4014",
+   "jobs": [
+    {
+     "d": "2025-05-14",
+     "what": "Building Commercial Tenant Improvement TI project to convert location for restaurant use. (Elevated Bagel)",
+     "val": "17000.00",
+     "at": "2347 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC003087-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "ZWICK CONSTRUCTION COMPANY",
+   "phone": "(801) 484-1746",
+   "jobs": [
+    {
+     "d": "2025-05-02",
+     "what": "Building Commercial Addition Core & Shell and Site Work. (Williams International)",
+     "val": "4700000.00",
+     "at": "3450 Sam Williams Dr",
+     "city": "Ogden",
+     "permit": "BLDC003129-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/34236/May-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "ELEVATED LUXURY HOMES, LLC",
+   "phone": "(385) 227-1709",
+   "jobs": [
+    {
+     "d": "2025-04-23",
+     "what": "Building Commercial New Build",
+     "val": "225000.00",
+     "at": "1090 S 400 W Clubhouse",
+     "city": "Ogden",
+     "permit": "BLDC002323-2023",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33626/April-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "TOPAZ INDUSTRIES, LLC",
+   "phone": "(801) 649-7971",
+   "jobs": [
+    {
+     "d": "2025-04-15",
+     "what": "Building Commercial Remodel Triplex- 2x4 framing, drywall, painting and new flooring for the basement unit",
+     "val": "7500.00",
+     "at": "785 28Th St",
+     "city": "Ogden",
+     "permit": "BLDC003016-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33626/April-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Bizy Contacting LLC",
+   "phone": "(801) 400-1198",
+   "jobs": [
+    {
+     "d": "2025-04-15",
+     "what": "Building Commercial Remodel Repair damage per engineered plans from a vehicle hitting the corner of the building.",
+     "val": "10000.00",
+     "at": "231 W 12Th St",
+     "city": "Ogden",
+     "permit": "BLDC003135-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33626/April-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Castle Creek Homes",
+   "phone": "(801) 525-0681",
+   "jobs": [
+    {
+     "d": "2025-03-31",
+     "what": "Building Residential New Build Lot #6 & 7 Liberty Cove - Duplex - 364 N & 358 N 125 West",
+     "val": "540000.00",
+     "at": "147 W North St",
+     "city": "Ogden",
+     "permit": "BLDR012823-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
+    },
+    {
+     "d": "2025-02-26",
+     "what": "Building Residential New Build Lot 2 & 3 Liberty Cove - Duplex - 242 W & 236 W 360 N (147 W. North St?)",
+     "val": "540000.00",
+     "at": "105 W North St",
+     "city": "Ogden",
+     "permit": "BLDR012377-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "CNR CONSTRUCTION",
+   "phone": "(801) 628-4844",
+   "jobs": [
+    {
+     "d": "2025-03-26",
+     "what": "Building Commercial Remodel Tenant Improvement w/ exterior canopies & site work. Old permit BLDC001453-2021",
+     "val": "250000.00",
+     "at": "3208 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC002539-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
+    },
+    {
+     "d": "2025-03-06",
+     "what": "Building Commercial Addition ONline- Comm- Add to existing building new retail space and storage",
+     "val": "125000.00",
+     "at": "3457 Wall Ave",
+     "city": "Ogden",
+     "permit": "BLDC002924-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Black Bahr Construction LLC",
+   "phone": "(801) 808-4679",
+   "jobs": [
+    {
+     "d": "2025-03-14",
+     "what": "Building Commercial Remodel",
+     "val": "250000.00",
+     "at": "2456 Washington Blvd",
+     "city": "Ogden",
+     "permit": "BLDC002881-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "KILKENNY ENTERPRISES LLC",
+   "phone": "(801) 455-2868",
+   "jobs": [
+    {
+     "d": "2025-03-12",
+     "what": "Building Commercial Tenant Improvement",
+     "val": "5800.00",
+     "at": "2433 Adams Ave",
+     "city": "Ogden",
+     "permit": "BLDC003037-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "RICH DEVELOPMENT INC",
+   "phone": "(801) 510-7007",
+   "jobs": [
+    {
+     "d": "2025-03-19",
+     "what": "Building Commercial New Build",
+     "val": "85000.00",
+     "at": "407 W 12Th St",
+     "city": "Ogden",
+     "permit": "BLDC003062-2025",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/33056/March-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "RB HALL CONSTRUCTION L.L.C.",
+   "phone": "(801) 317-3903",
+   "jobs": [
+    {
+     "d": "2025-02-27",
+     "what": "Building Commercial Remodel Online - Comm- Guitar fabrication shop and showroom - Remodel MEP upgrades & Structural, interior wall",
+     "val": "150000.00",
+     "at": "2701 Wall Ave",
+     "city": "Ogden",
+     "permit": "BLDC002127-2023",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "HHI CORPORATION",
+   "phone": "(385) 333-4330",
+   "jobs": [
+    {
+     "d": "2025-02-04",
+     "what": "Building Commercial Tenant Improvement online- Comm- Remodel an existing room to serve as the new Etch Room for PCC.",
+     "val": "535543.00",
+     "at": "2710 Commerce Way",
+     "city": "Ogden",
+     "permit": "BLDC002933-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "J.R.S. Construction LLC",
+   "phone": "(801) 920-5870",
+   "jobs": [
+    {
+     "d": "2025-02-19",
+     "what": "Building Commercial Remodel Online- Comm- Tenant Improvement interior remodel.",
+     "val": "205000.00",
+     "at": "1145 Wall Ave Ste A",
+     "city": "Ogden",
+     "permit": "BLDC002947-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Mike Bastian",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2025-02-26",
+     "what": "Building Residential New Build 4 & 5 Liberty Cove Duplex EAST - 376 N and 370 N",
+     "val": "540000.00",
+     "at": "105 W North St",
+     "city": "Ogden",
+     "permit": "BLDR012379-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32799/February-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Wall Brothers Construction LLC",
+   "phone": "(801) 726-8558",
+   "jobs": [
+    {
+     "d": "2025-01-29",
+     "what": "Building Commercial New Build Online- Comm- Commercial / Flex Warehouse Building - Building B, New Build *Concurrent Site Plan Rev",
+     "val": "1980000.00",
+     "at": "1224 W 3300 S",
+     "city": "Ogden",
+     "permit": "BLDC001821-2022",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "BREEN HOMES LLC",
+   "phone": "",
+   "jobs": [
+    {
+     "d": "2025-01-27",
+     "what": "Building Commercial Remodel COMM- Remodel of a 4plex after a fire to bring it up to code and livable . MEP & Structural",
+     "val": "350000.00",
+     "at": "2539 Adams Ave",
+     "city": "Ogden",
+     "permit": "BLDC002318-2023",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "ONSITE DEVELOPMENT, INC.",
+   "phone": "(801) 391-2438",
+   "jobs": [
+    {
+     "d": "2025-01-21",
+     "what": "Building Commercial Remodel Online- COMM- Installation of automatic car wash equipment in existing bay. Will be connected to power",
+     "val": "94000.00",
+     "at": "3212 Wall Ave",
+     "city": "Ogden",
+     "permit": "BLDC002690-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Jacobsen Construction Company, Inc.",
+   "phone": "(801) 973-0550",
+   "jobs": [
+    {
+     "d": "2025-01-28",
+     "what": "Building Commercial Remodel Online- Comm- Remodel of existing Pulmonary Clinic to add three new exam rooms and shared offices.",
+     "val": "223651.00",
+     "at": "4401 Harrison Blvd Administrator",
+     "city": "Ogden",
+     "permit": "BLDC002691-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Kier Construction Corporation",
+   "phone": "(385) 469-7998",
+   "jobs": [
+    {
+     "d": "2025-01-08",
+     "what": "Building Commercial Addition Online- COMM- Front expansion to existing airport terminal.",
+     "val": "4000000.00",
+     "at": "3909 Airport Rd # Terminal Bldg",
+     "city": "Ogden",
+     "permit": "BLDC002858-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "ASHCO CONSTRUCTION INC",
+   "phone": "(801) 259-2259",
+   "jobs": [
+    {
+     "d": "2025-01-23",
+     "what": "Building Commercial Tenant Improvement online- Comm- Interior basic T.I. and Wingnutz Expansion",
+     "val": "100000.00",
+     "at": "2332 Kiesel Ave",
+     "city": "Ogden",
+     "permit": "BLDC002923-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Reinbuilt Corporation",
+   "phone": "(206) 499-3022",
+   "jobs": [
+    {
+     "d": "2025-01-22",
+     "what": "Building Commercial New Build",
+     "val": "3581000.00",
+     "at": "368 12Th St",
+     "city": "Ogden",
+     "permit": "BLDC002954-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Gabe's G Construction LLC",
+   "phone": "(385) 288-2042",
+   "jobs": [
+    {
+     "d": "2025-01-02",
+     "what": "Building Residential New Build online- SFD- Single family 2-story residence.",
+     "val": "250000.00",
+     "at": "905 W 26Th St",
+     "city": "Ogden",
+     "permit": "BLDR011950-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
+    }
+   ]
+  },
+  {
+   "company": "Black Timber Builders",
+   "phone": "(801) 645-7625",
+   "jobs": [
+    {
+     "d": "2025-01-06",
+     "what": "Building Residential Addition New Addition space for Kitchen/ Dinning, and Master bed/bath",
+     "val": "160000.00",
+     "at": "3649 Tyler Ave",
+     "city": "Ogden",
+     "permit": "BLDR012390-2024",
+     "url": "https://www.ogdencity.gov/DocumentCenter/View/32528/January-2025-Permits"
     }
    ]
   }
