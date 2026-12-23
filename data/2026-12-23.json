@@ -1,0 +1,580 @@
+{
+ "report": {
+  "arcgis:utah-county": {
+   "items": 0,
+   "ok": false,
+   "error": "no layers in service https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer keys: tables,layers,mapName,serviceDescription layers: [] tables: "
+  },
+  "pdf:orem": {
+   "items": 0,
+   "ok": false,
+   "error": "HTTP 404 https://orem.gov/building-permits/ | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permit-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permits-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/11/Building-Permit-Octobe"
+  },
+  "pdf:riverton": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:summit-county": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:ogden": {
+   "items": 0,
+   "ok": true
+  },
+  "socrata:salt-lake-city": {
+   "items": 0,
+   "ok": false,
+   "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1 | blocked or unreachable: https://opendata.utah.gov/api/views.json"
+  },
+  "pmn": {
+   "items": 9,
+   "ok": true
+  }
+ },
+ "items": [
+  {
+   "id": "3575da992d98afa0",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Grantsville City Council",
+   "entity": "Grantsville",
+   "title": "Notice of Ordinance Adoption",
+   "meetingDate": "2026-12-22",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132765.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536961.pdf",
+    "https://www.utah.gov/pmn/files/1536963.pdf",
+    "https://www.utah.gov/pmn/files/1536965.pdf",
+    "https://www.utah.gov/pmn/files/1536967.pdf"
+   ],
+   "score": 46,
+   "terms": [
+    "apartment",
+    "church",
+    "clinic",
+    "commercial",
+    "conditional use",
+    "condominium",
+    "dwelling",
+    "hotel",
+    "industrial",
+    "lots",
+    "medical",
+    "multifamily",
+    "phase",
+    "planned unit development",
+    "pud",
+    "school",
+    "site plan",
+    "subdivision",
+    "units",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Grantsville City Land Use Development"
+    },
+    {
+     "role": "company",
+     "name": "Rural Residential"
+    },
+    {
+     "role": "company",
+     "name": "Grantsville Land"
+    },
+    {
+     "role": "company",
+     "name": "Publishing Company"
+    },
+    {
+     "role": "company",
+     "name": "Land Use Development"
+    },
+    {
+     "role": "company",
+     "name": "Group Homes"
+    },
+    {
+     "role": "company",
+     "name": "Transitional Treatment Homes"
+    },
+    {
+     "role": "company",
+     "name": "Municipal Ordinances Governing Elderly Residential"
+    },
+    {
+     "role": "company",
+     "name": "Municipal Ordinances Governing Residential"
+    },
+    {
+     "role": "company",
+     "name": "And Transitional Treatment Homes"
+    },
+    {
+     "role": "company",
+     "name": "Completed Prior To Issuance Of Building"
+    }
+   ],
+   "sizes": [
+    "6.34 acres",
+    "0.5 acres",
+    "5,000 sq. ft",
+    "249 beds",
+    "500 square feet",
+    "10 acres"
+   ],
+   "companies": [
+    "Grantsville City Land Use Development",
+    "Rural Residential",
+    "Grantsville Land",
+    "Publishing Company",
+    "Land Use Development",
+    "Group Homes",
+    "Transitional Treatment Homes",
+    "Municipal Ordinances Governing Elderly Residential",
+    "Municipal Ordinances Governing Residential",
+    "And Transitional Treatment Homes",
+    "Completed Prior To Issuance Of Building",
+    "C Construction",
+    "Be Completed Prior To Issuance Of Building",
+    "Community Development",
+    "Facility C C C C C Group",
+    "Small C C C C C Group"
+   ],
+   "snippets": [
+    "pted the following ordinances: - Ordinance 2026-31 amends Chapters 2, 8, and 16 of the Grantsville City Land Use Development and Management Code to establish Animal Rescue as a conditional use in the C-S zoning district, establishing sta",
+    "g of approximately 6.34 acres of property located at 848 North Cooley Street from RR-2.5 (Rural Residential) to RR-1 (Rural Residential) for the proposed Storybook Subdivision. - Ordinance 2026-37 amends Chapter 8-5 of the Grantsville Ci",
+    "sion review and approval. All references shall align with the applicable chapters of the Grantsville Land Use Code. 7. Enforcement and Changes to the Use (Completed) Any increase above 75 animals requires Planning Commission amendment re",
+    "uring - - - C P P - Moving and Storage - - - C P P - Paint Manufacturing - - - - - P - Publishing Company - - - C P P - Railcar fabrication, repair and cleaning - - - - - C C Recycling Collection Station - - - C P P - Recycling Proces",
+    "g ordinances: - Ordinance 2026-31 amends Chapters 2, 8, and 16 of the Grantsville City Land Use Development and Management Code to establish Animal Rescue as a conditional use in the C-S zoning district, establishing standards for the op",
+    "y 8.1 Home Occupations 8.2 Congregate Care Facilities 8.3 Nursing Care Facilities 8.4 Group Homes 8.5 Transitional Treatment Homes 8.6 Municipal Ordinances Governing Elderly Residential Facilities 8.7 Municipal Ordinances Governing R",
+    "he business; (d) The expected hours of operation of the business; and (e) If the business is conducted in an apartment, the application must also be approved by the apartment management. (4) Upon receipt of an applicat",
+    "business; and (e) If the business is conducted in an apartment, the application must also be approved by the apartment management. (4) Upon receipt of an application for a home occupation, the Community Development Di",
+    "jects having multiple occupancy non-residential structures with over four separate occupants or uses and all apartment or condominium structures or developments having more than two residential units, shall be first re",
+    "ty impacts to surrounding properties. An animal rescue under this section shall not include or operate as a commercial kennel, veterinary hospital, breeding facility, retail pet store, private boarding operation, or a"
+   ],
+   "foundAt": "2026-12-23"
+  },
+  {
+   "id": "179b70d1fcc87b43",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Toquerville City Council",
+   "entity": "Toquerville",
+   "title": "Ordinances Approved by City Council",
+   "meetingDate": "2026-12-22",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132749.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536937.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "phase",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [
+    "200.07 acres"
+   ],
+   "companies": [],
+   "snippets": [
+    "ted the following ordinances: ORDINANCE 2025.09 AN ORDINANCE VACATING A PORTION OF THE ALMOND HEIGHTS PARK SUBDIVISION. On September 2nd, 2026, the City Council of Toquerville City adopted the following ordinances",
+    "ORDINANCE 2026.21 AN ORDINANCE VACATING A PORTION OF A MUNICIPAL UTILITY EASEMENT LOCATED IN BOULDER RIDGE SUBDIVISION, PHASE 1, LOT 4. ORDINANCE 2026.22 AN ORDINANCE AMENDING TITLE 10, CHAPTER 17, SECTION 4 OF TH",
+    "d the following ordinances: ORDINANCE 2025.09 AN ORDINANCE V ACATING A PORTION OF THE ALMOND HEIGHTS PARK SUBDIVISION. On September 2nd, 2026, the City Council of Toquerville City adopted the following ordinances",
+    "ORDINANCE 2026.21 AN ORDINANCE V ACATING A PORTION OF A MUNICIPAL UTILITY EASEMENT LOCATED IN BOULDER RIDGE SUBDIVISION, PHASE 1, LOT 4. ORDINANCE 2026.22 AN ORDINANCE AMENDING TITLE 10, CHAPTER 17, SECTION 4 OF TH"
+   ],
+   "foundAt": "2026-12-23"
+  },
+  {
+   "id": "65952b7a78be0217",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Iron County Rural Planning Organization Rural Transportation Executive Council",
+   "entity": "Five County Association of Governments",
+   "title": "Iron County RPO Executive Council Meeting",
+   "meetingDate": "2027-01-06",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132667.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536715.pdf",
+    "https://www.utah.gov/pmn/files/1536853.pdf",
+    "https://www.utah.gov/pmn/files/1536859.pdf"
+   ],
+   "score": 5,
+   "terms": [
+    "medical",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "Valley Estates is possibly for sale. Iron County explained the alignment should stay north of the existing subdivision to preserve a frontage road. No decision was made. 8. Next Meeting ● Date: January 6, 2027"
+   ],
+   "foundAt": "2026-12-23"
+  },
+  {
+   "id": "9de1a24ebde8b2bb",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Virgin Town Planning and Zoning Commission",
+   "entity": "Virgin",
+   "title": "public hearing notice",
+   "meetingDate": "2027-01-12",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132735.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536877.pdf",
+    "https://www.utah.gov/pmn/files/1536879.pdf",
+    "https://www.utah.gov/pmn/files/1536881.pdf"
+   ],
+   "score": 31,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "dwelling",
+    "final plat",
+    "lots",
+    "medical",
+    "multi-family",
+    "plat amendment",
+    "preliminary plat",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "owner",
+     "name": "PROPERTY ADDRESS"
+    },
+    {
+     "role": "applicant",
+     "name": "I. BACKGROUND Luke Godfrey"
+    },
+    {
+     "role": "company",
+     "name": "Rural Residential"
+    },
+    {
+     "role": "company",
+     "name": "Sunrise Engineering"
+    },
+    {
+     "role": "company",
+     "name": "I. BACKGROUND The Residential"
+    },
+    {
+     "role": "company",
+     "name": "B. Manufactured Homes"
+    },
+    {
+     "role": "company",
+     "name": "One Building"
+    },
+    {
+     "role": "company",
+     "name": "APPROVAL"
+    },
+    {
+     "role": "company",
+     "name": "International Residential"
+    },
+    {
+     "role": "company",
+     "name": "Uniform Building CodeInternational Building"
+    },
+    {
+     "role": "company",
+     "name": "Virgin Uniform Land"
+    },
+    {
+     "role": "company",
+     "name": "International Building"
+    }
+   ],
+   "sizes": [
+    "12,000 sq ft",
+    "19,999 sq ft",
+    "43,559 sq ft",
+    "43,560 sq ft",
+    "1 acre",
+    "1 unit"
+   ],
+   "companies": [
+    "PROPERTY ADDRESS",
+    "I. BACKGROUND Luke Godfrey",
+    "Rural Residential",
+    "Sunrise Engineering",
+    "I. BACKGROUND The Residential",
+    "B. Manufactured Homes",
+    "One Building",
+    "APPROVAL",
+    "International Residential",
+    "Uniform Building CodeInternational Building",
+    "Virgin Uniform Land",
+    "International Building",
+    "Town Planner Sunrise Engineering",
+    "APPROVAL. Building",
+    "C. DRAINAGE REPORT. Development",
+    "Utility Company"
+   ],
+   "snippets": [
+    "G,HAVING AN AREA OF 75748 OR SQUARE FEET, 1.739 ACRES LEGAL DESCRIPTION OWNER / DEVELOPER:PROPERTY ADDRESS =VIRGIN, UTAH 84779CORNER OF MILL STREET & WATER STREETPROPERTY INFOPORTION OF PARCEL # V-3-A-1-ALUKE GODFREYPHONE: (435) 229-4126200",
+    "keeping animals and fowl on lots within recorded subdivisions in the Residential (R) and Rural Residential (RR) zones. Notice of Special Accommodations (ADA) In compliance with the ADA, individuals needing special accommodations (including",
+    "nance No. 2027-XX TO: Virgin Town Planning Commission FROM: Ryker Steglich, Town Planner, Sunrise Engineering DATE: December 21, 2026 SUBJECT: Supplementary Subdivision Regulations and Animal Standards (VMC Chapters 16.8 and 16.18) MEETING",
+    "h site plan review under Section 16.2.18, which may occupy one (1) lot for each complex. B. Manufactured Homes – A manufactured home may not be excluded from any land use zone or area in which a single-family residence would be permitted,",
+    "applicable to a single-family residence within that zone or area. 16.8.08 Yard Space for One Building OnlySetbacks: General Rules A. MEASUREMENT. Setbacks required by the zone in which a lot is located are measured from the property lin",
+    "walls, and hedges must conform to the provisions of Section 16.8.28 of this Chapter. 3. APPROVAL. Building approval from Zoning Administrator and or Planning and Zoning is required for all fences, walls, entryway or driveway entrance st",
+    "it to be removed; and Deposit the material in a receptacle designed and provided to receive the material. COMMERCIAL HANDBILLS AND LEAFLETS. A person distributing commercial handbills, leaflets, bound or other adver",
+    "cle designed and provided to receive the material. COMMERCIAL HANDBILLS AND LEAFLETS. A person distributing commercial handbills, leaflets, bound or other advertising shall first obtain a permit from the Town Clerk.",
+    "ther advertising shall first obtain a permit from the Town Clerk. The Clerk may grant a permit to distribute commercial handbills upon receipt of a sample of the item; a statement of the manner in which it will be dis",
+    "wn fee schedule. Failure to comply with this Section shall result in revocation of the distribution permit. Commercial handbills may only be distributed by one (1) of two (2) methods: By securing the commercial handb"
+   ],
+   "foundAt": "2026-12-23"
+  },
+  {
+   "id": "641fbdc1347554c8",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Spanish Fork",
+   "title": "Spanish Fork City - Planning Commission",
+   "meetingDate": "2027-01-06",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132777.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536985.pdf"
+   ],
+   "score": 11,
+   "terms": [
+    "industrial",
+    "lots",
+    "preliminary plat",
+    "subdivision",
+    "warehouse"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [
+    "Community Development"
+   ],
+   "snippets": [
+    "onform with Utah Code. 4. Action Items 4.1 Hales Subdivision This proposal involves the approval of a Preliminary Plat for the development of two industrial lots located at 2040 West 3800 North. 4.2 Adoption o",
+    "peals.12-16-2026.pdf 4. Action Items 4.1 Hales Subdivision This proposal involves the approval of a Preliminary Plat for the development of two industrial lots located at 2040 West 3800 North. report.pc.hales",
+    "ns regarding the City's Appeal Authority in order to conform with Utah Code. 4. Action Items 4.1 Hales Subdivision This proposal involves the approval of a Preliminary Plat for the development of two industrial l",
+    "y in order to conform with Utah Code. memo.title15.appeals.12-16-2026.pdf 4. Action Items 4.1 Hales Subdivision This proposal involves the approval of a Preliminary Plat for the development of two industrial"
+   ],
+   "foundAt": "2026-12-23"
+  },
+  {
+   "id": "25e973d11759efb5",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Landmarks Commission",
+   "entity": "Ogden",
+   "title": "Public Notice",
+   "meetingDate": "2026-12-23",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132829.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537133.pdf"
+   ],
+   "score": 5,
+   "terms": [
+    "dwelling",
+    "lots",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Ogden Municipal Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Ogden Municipal Building",
+    "Zone Ogden Unified Development"
+   ],
+   "snippets": [
+    "ings on Wednesday, January 6, 2027, at 5:00 p.m. in the City Council Chambers, 3rd Floor, Ogden Municipal Building, 2549 Washington Boulevard, Ogden, Utah, to consider the following items: - A zone change from R-1-6 to R-2S for property at",
+    ". - Revisions to the draft Plan Ogden general plan relating to downtown housing, cottage lots, and accessory dwelling units. - Revision to the draft Zone Ogden Unified Development Code relating to accessory dwelling un",
+    "accessory dwelling units. - Revision to the draft Zone Ogden Unified Development Code relating to accessory dwelling units. The proposals may be viewed at the Ogden Municipal Building, 2549 Washington Boulevard, durin",
+    "• Revisions to the draft Plan Ogden general plan relating to downtown housing, cottage lots, and accessory dwelling units. • Revision to the draft Zone Ogden Unified Development Code relating to accessory dwelling u",
+    "accessory dwelling units. • Revision to the draft Zone Ogden Unified Development Code relating to accessory dwelling units. The proposals may be viewed at the Ogden Municipal Building, 2549 Washington Boulevard, duri"
+   ],
+   "foundAt": "2026-12-23"
+  },
+  {
+   "id": "8c1a122f9d3b0cd6",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Plain City",
+   "title": "Planning Commission Public Hearing",
+   "meetingDate": "2027-01-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132801.html",
+   "files": [],
+   "score": 4,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Tammy Folkman Land"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Tammy Folkman Land"
+   ],
+   "snippets": [
+    "s to receive public comment on the following item. Plain City Business Park, Development Agreement (Perry Commercial) approx. 3182 W 2600 N all interested persons are invited to attend and comment. Written com"
+   ],
+   "foundAt": "2026-12-23"
+  },
+  {
+   "id": "e6108c3bb1bebb69",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Elk Ridge",
+   "title": "Notice of Public Hearing",
+   "meetingDate": "2027-01-07",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132739.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536897.pdf"
+   ],
+   "score": 3,
+   "terms": [
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [
+    "1 lot"
+   ],
+   "companies": [],
+   "snippets": [
+    "ring on Thursday, January 7, 2027, at 7:00 pm for the purpose of hearing public comment regarding Riley Acres Subdivision, a 1 lot subdivision located at 600 E Fremont Way parcel52:010:0064. All interested persons shall",
+    "uary 7, 2027, at 7:00 pm for the purpose of hearing public comment regarding Riley Acres Subdivision, a 1 lot subdivision located at 600 E Fremont Way parcel52:010:0064. All interested persons shall be given an opportuni"
+   ],
+   "foundAt": "2026-12-23"
+  },
+  {
+   "id": "2a84cd8507f9bb7a",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Vineyard",
+   "title": "Vineyard Planning Commission 01/06/2027",
+   "meetingDate": "2027-01-06",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132757.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536955.pdf",
+    "https://www.utah.gov/pmn/files/1536957.pdf"
+   ],
+   "score": 28,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "dwelling",
+    "final plat",
+    "industrial",
+    "lots",
+    "phase",
+    "site plan",
+    "subdivision",
+    "townhome",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Vineyard City"
+    },
+    {
+     "role": "company",
+     "name": "Remaining Land"
+    },
+    {
+     "role": "company",
+     "name": "Local Land"
+    },
+    {
+     "role": "company",
+     "name": "Procedures For Amending Land"
+    },
+    {
+     "role": "company",
+     "name": "On Adoption Or Amendments Of Land"
+    },
+    {
+     "role": "company",
+     "name": "Municipal Land"
+    },
+    {
+     "role": "company",
+     "name": "Planned Development"
+    },
+    {
+     "role": "company",
+     "name": "Or Development"
+    },
+    {
+     "role": "company",
+     "name": "Model Homes"
+    },
+    {
+     "role": "company",
+     "name": "Phased Development"
+    },
+    {
+     "role": "company",
+     "name": "Post Construction"
+    },
+    {
+     "role": "company",
+     "name": "Vineyard Land"
+    }
+   ],
+   "sizes": [
+    "288 units",
+    "114 units",
+    "61 units",
+    "76 square feet",
+    "5,000 square feet",
+    "1,000 square feet"
+   ],
+   "companies": [
+    "Vineyard City",
+    "Remaining Land",
+    "Local Land",
+    "Procedures For Amending Land",
+    "On Adoption Or Amendments Of Land",
+    "Municipal Land",
+    "Planned Development",
+    "Or Development",
+    "Model Homes",
+    "Phased Development",
+    "Post Construction",
+    "Vineyard Land",
+    "Agreement May Be Required A Planned Development",
+    "Council. The Planned Development",
+    "Posting A Guarantee Or Receiving A Building"
+   ],
+   "snippets": [
+    "and agenda were posted on the Utah Public Notice Website and Vineyard Website, posted at Vineyard City Hall, and delivered electronically to city staff and each member of the Planning Commission. AGENDA NOTICING COMPLETED ON: 12/22/2",
+    "parking, setbacks, design, occupancy, utilities, and related development standards. 2. Remaining Land Use Provisions: Addresses the remaining SB 284 land use requirements, excluding water-right exactions 3. Water-Right Exactions: Addre",
+    "tah Municipal Code 10-20-801; and WHEREAS, the Utah Legislature enacted Senate Bill 284, Local Land and Water Modifications, during the 2026 General Session, which the Governor signed on March 18, 2026, and which amends and enacts provis",
+    "e Applicant of the Planner’s decision on the Application. Section 7: Section 15.10.070 “Procedures For Amending Land Use Ordinances, Zoning Districts Maps, And Other Official Maps Amendments” of the Vineyard Zoning Code is amended as fo",
+    "). Section 8: Section 15.18.030 “Required Notice Of Public Hearings And Public Meetings On Adoption Or Amendments Of Land Use Ordinances, Including This Ordinance And Zoning Districts Map” of the Vineyard Zoning Code is amended as follow",
+    "as required by §Section 10-9A, U.C.A., 1953, as amended.Utah Code Title 10, Chapter 20, Municipal Land Use, Development, and Management Act, as amended. 14.10.030 Notice Required For Public Hearings And Public Meetings To Consider An A",
+    "HEARING 2.1. Changes to the Vineyard City Zoning Code FOI (Flex Office and Industry) and RC Zones (Regional Commercial) Planner Paul Douglass presented context for the Public Hearing. No Public Hearing comments were",
+    "S ITEMS 3.2. Changes to the Vineyard City Zoning Code FOI (Flex Office and Industry) and RC Zones (Regional Commercial) Commissioners discussed impact on neighboring businesses, permitted use verses conditional",
+    "nt explained that the amendments would increase economic development opportunities and attract complementary commercial, retail, and hospitality uses. Commission members discussed the distinction between permitted and",
+    "velopment opportunities and could help attract supporting retail, food and beverage, hospitality, and other commercial uses to the area. Commission members discussed whether public assembly should be classified as a p"
+   ],
+   "foundAt": "2026-12-23"
+  }
+ ]
+}

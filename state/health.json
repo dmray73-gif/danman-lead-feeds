@@ -8,41 +8,41 @@
  "pdf:orem": {
   "lastItems": "2026-12-15",
   "lastCount": 1,
-  "lastRun": "2026-12-22",
-  "lastError": "2026-12-22",
+  "lastRun": "2026-12-23",
+  "lastError": "2026-12-23",
   "error": "HTTP 404 https://orem.gov/building-permits/ | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permit-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permits-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/11/Building-Permit-Octobe"
  },
  "pdf:riverton": {
   "lastItems": "2026-12-22",
   "lastCount": 2,
-  "lastRun": "2026-12-22"
+  "lastRun": "2026-12-23"
  },
  "accela:salt-lake-city": {
   "lastRun": "2026-12-20"
  },
  "pmn": {
-  "lastItems": "2026-12-22",
-  "lastCount": 5,
-  "lastRun": "2026-12-22"
+  "lastItems": "2026-12-23",
+  "lastCount": 9,
+  "lastRun": "2026-12-23"
  },
  "arcgis:utah-county": {
-  "lastRun": "2026-12-22",
-  "lastError": "2026-12-22",
+  "lastRun": "2026-12-23",
+  "lastError": "2026-12-23",
   "error": "no layers in service https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer keys: tables,layers,mapName,serviceDescription layers: [] tables: "
  },
  "pdf:summit-county": {
-  "lastRun": "2026-12-22",
+  "lastRun": "2026-12-23",
   "lastItems": "2026-12-21",
   "lastCount": 1
  },
  "socrata:salt-lake-city": {
-  "lastError": "2026-12-22",
+  "lastError": "2026-12-23",
   "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1 | blocked or unreachable: https://opendata.utah.gov/api/views.json",
-  "lastRun": "2026-12-22"
+  "lastRun": "2026-12-23"
  },
  "pdf:ogden": {
   "lastItems": "2026-12-22",
   "lastCount": 2,
-  "lastRun": "2026-12-22"
+  "lastRun": "2026-12-23"
  }
 }
