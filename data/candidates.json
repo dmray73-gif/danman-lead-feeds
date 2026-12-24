@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:32:44.413711Z",
+ "updated": "2026-12-24T17:32:24.938451Z",
  "windowDays": 21,
  "count": 60,
  "about": "Real company names from the last 21 days of Utah planning agendas and permits. Public records only.",
@@ -598,44 +598,6 @@
    ]
   },
   {
-   "key": "crown homes",
-   "company": "CROWN Homes",
-   "roles": [
-    "company"
-   ],
-   "units": 371,
-   "score": 75,
-   "projects": [
-    {
-     "what": "Regular City Council Meeting December 2, 2026",
-     "where": "Vernal",
-     "date": "2026-12-02",
-     "size": "257 units, 258 homes, 371 townhomes",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1127193.html"
-    }
-   ]
-  },
-  {
-   "key": "tower construction",
-   "company": "Tower Construction",
-   "roles": [
-    "company"
-   ],
-   "units": 371,
-   "score": 75,
-   "projects": [
-    {
-     "what": "Regular City Council Meeting December 2, 2026",
-     "where": "Vernal",
-     "date": "2026-12-02",
-     "size": "257 units, 258 homes, 371 townhomes",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1127193.html"
-    }
-   ]
-  },
-  {
    "key": "and transitional treatment homes",
    "company": "And Transitional Treatment Homes",
    "roles": [
@@ -734,8 +696,7 @@
    "key": "firelight development",
    "company": "Firelight Development",
    "roles": [
-    "applicant",
-    "developer"
+    "applicant"
    ],
    "units": 0,
    "score": 70,
@@ -747,14 +708,6 @@
      "size": "",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1129519.html"
-    },
-    {
-     "what": "12.02.2026 City Council Meeting",
-     "where": "Toquerville",
-     "date": "2026-12-02",
-     "size": "200.07 acres",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1127279.html"
     }
    ]
   },
@@ -782,8 +735,7 @@
    "key": "hoopes construction",
    "company": "Hoopes Construction",
    "roles": [
-    "applicant",
-    "company"
+    "applicant"
    ],
    "units": 0,
    "score": 70,
@@ -795,14 +747,6 @@
      "size": "",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1128129.html"
-    },
-    {
-     "what": "Regular Meeting Agenda",
-     "where": "Washington City",
-     "date": "2026-12-02",
-     "size": "",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1126112.html"
     },
     {
      "what": "Public Hearing - Conditional Use Permit C-26-11 - 743 E Hayfield Way, #1",
@@ -942,44 +886,6 @@
      "size": "232 acres, 40 acres",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1126569.html"
-    }
-   ]
-  },
-  {
-   "key": "wave development",
-   "company": "Wave Development",
-   "roles": [
-    "company"
-   ],
-   "units": 28,
-   "score": 67,
-   "projects": [
-    {
-     "what": "Agenda",
-     "where": "Kanab",
-     "date": "2026-12-01",
-     "size": "15 apartment, 1800 sq.ft, 50 acres",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1127099.html"
-    }
-   ]
-  },
-  {
-   "key": "z7 development",
-   "company": "Z7 DEVELOPMENT LLC",
-   "roles": [
-    "owner"
-   ],
-   "units": 28,
-   "score": 67,
-   "projects": [
-    {
-     "what": "Agenda",
-     "where": "Kanab",
-     "date": "2026-12-01",
-     "size": "15 apartment, 1800 sq.ft, 50 acres",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1127099.html"
     }
    ]
   },
@@ -1265,44 +1171,6 @@
    ]
   },
   {
-   "key": "mhtn architects",
-   "company": "MHTN Architects",
-   "roles": [
-    "company"
-   ],
-   "units": 371,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Regular City Council Meeting December 2, 2026",
-     "where": "Vernal",
-     "date": "2026-12-02",
-     "size": "257 units, 258 homes, 371 townhomes",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1127193.html"
-    }
-   ]
-  },
-  {
-   "key": "think architecture",
-   "company": "Think Architecture",
-   "roles": [
-    "company"
-   ],
-   "units": 288,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Planning Commission Meeting",
-     "where": "Vineyard",
-     "date": "2026-12-02",
-     "size": "288 units, 114 units, 91 homes",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1127469.html"
-    }
-   ]
-  },
-  {
    "key": "microsoft",
    "company": "Microsoft Corporation",
    "roles": [
@@ -1356,6 +1224,120 @@
      "size": "30 units, 28 townhomes, 13 acres",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1128533.html"
+    }
+   ]
+  },
+  {
+   "key": "lawrence garner",
+   "company": "Lawrence Garner LLC",
+   "roles": [
+    "company"
+   ],
+   "units": 71,
+   "score": 60,
+   "projects": [
+    {
+     "what": "December 12, 2026 Planning Commission Packet",
+     "where": "West Point",
+     "date": "2026-12-10",
+     "size": "30 units, 28 townhomes, 13 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128533.html"
+    }
+   ]
+  },
+  {
+   "key": "clyde capital",
+   "company": "Clyde Capital",
+   "roles": [
+    "applicant"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Planning Commission",
+     "where": "Springville",
+     "date": "2026-12-08",
+     "size": "70,000 square feet, 1.36 acres, 10.5 units",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
+    }
+   ]
+  },
+  {
+   "key": "condie construction",
+   "company": "Condie Construction",
+   "roles": [
+    "company"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "City Council Meeting Agenda",
+     "where": "Pleasant Grove",
+     "date": "2026-12-08",
+     "size": "5 lot, 1.98 acres, 61,020 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128495.html"
+    }
+   ]
+  },
+  {
+   "key": "grove business park development",
+   "company": "Grove Business Park Development",
+   "roles": [
+    "company"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "City Council Meeting Agenda",
+     "where": "Pleasant Grove",
+     "date": "2026-12-08",
+     "size": "5 lot, 1.98 acres, 61,020 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128495.html"
+    }
+   ]
+  },
+  {
+   "key": "grove iv development",
+   "company": "Grove IV Development",
+   "roles": [
+    "company"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "City Council Meeting Agenda",
+     "where": "Pleasant Grove",
+     "date": "2026-12-08",
+     "size": "5 lot, 1.98 acres, 61,020 square feet",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128495.html"
+    }
+   ]
+  },
+  {
+   "key": "springville community development",
+   "company": "Springville Community Development",
+   "roles": [
+    "company"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Planning Commission",
+     "where": "Springville",
+     "date": "2026-12-08",
+     "size": "70,000 square feet, 1.36 acres, 10.5 units",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
     }
    ]
   }
