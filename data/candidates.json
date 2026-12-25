@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:32:24.938451Z",
+ "updated": "2026-12-25T17:32:18.127754Z",
  "windowDays": 21,
  "count": 60,
  "about": "Real company names from the last 21 days of Utah planning agendas and permits. Public records only.",
@@ -928,44 +928,6 @@
    ]
   },
   {
-   "key": "am trail construction",
-   "company": "AM Trail Construction",
-   "roles": [
-    "company"
-   ],
-   "units": 20,
-   "score": 67,
-   "projects": [
-    {
-     "what": "Notice of Public Hearing",
-     "where": "Elk Ridge",
-     "date": "2026-12-03",
-     "size": "80 acres, 20 lot",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1126268.html"
-    }
-   ]
-  },
-  {
-   "key": "millhaven development",
-   "company": "Millhaven Development",
-   "roles": [
-    "company"
-   ],
-   "units": 20,
-   "score": 67,
-   "projects": [
-    {
-     "what": "Notice of Public Hearing",
-     "where": "Elk Ridge",
-     "date": "2026-12-03",
-     "size": "80 acres, 20 lot",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1126268.html"
-    }
-   ]
-  },
-  {
    "key": "mike platt development",
    "company": "Mike Platt Development",
    "roles": [
@@ -1338,6 +1300,44 @@
      "size": "70,000 square feet, 1.36 acres, 10.5 units",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
+    }
+   ]
+  },
+  {
+   "key": "wood springs cottages development",
+   "company": "Wood Springs Cottages Development",
+   "roles": [
+    "company"
+   ],
+   "units": 5,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Planning Commission",
+     "where": "Springville",
+     "date": "2026-12-08",
+     "size": "70,000 square feet, 1.36 acres, 10.5 units",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1128519.html"
+    }
+   ]
+  },
+  {
+   "key": "albion development",
+   "company": "Albion Development",
+   "roles": [
+    "company"
+   ],
+   "units": 4,
+   "score": 60,
+   "projects": [
+    {
+     "what": "Lehi City Planning Commission Agenda",
+     "where": "Lehi",
+     "date": "2026-12-10",
+     "size": "4 lot, 37 acres, 1.099 acres",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1127047.html"
     }
    ]
   }

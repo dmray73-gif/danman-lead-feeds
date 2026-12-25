@@ -1,0 +1,136 @@
+{
+ "report": {
+  "arcgis:utah-county": {
+   "items": 0,
+   "ok": false,
+   "error": "no layers in service https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer keys: tables,layers,mapName,serviceDescription layers: [] tables: "
+  },
+  "pdf:orem": {
+   "items": 0,
+   "ok": false,
+   "error": "HTTP 404 https://orem.gov/building-permits/ | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permit-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permits-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/11/Building-Permit-Octobe"
+  },
+  "pdf:riverton": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:summit-county": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:ogden": {
+   "items": 0,
+   "ok": true
+  },
+  "socrata:salt-lake-city": {
+   "items": 0,
+   "ok": false,
+   "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1 | blocked or unreachable: https://opendata.utah.gov/api/views.json"
+  },
+  "pmn": {
+   "items": 2,
+   "ok": true
+  }
+ },
+ "items": [
+  {
+   "id": "f5dc8a1b9e817bba",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Weber County Commission",
+   "entity": "Weber County",
+   "title": "Weber County Commission Meeting",
+   "meetingDate": "2026-12-29",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132955.html",
+   "files": [],
+   "score": 9,
+   "terms": [
+    "office building",
+    "phase"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Weber Public Defender Group"
+    },
+    {
+     "role": "company",
+     "name": "Broken Heart Rodeo Company"
+    },
+    {
+     "role": "company",
+     "name": "Wadman Corporation"
+    },
+    {
+     "role": "company",
+     "name": "CCG LLC"
+    },
+    {
+     "role": "company",
+     "name": "Junction Office Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Weber Public Defender Group",
+    "Broken Heart Rodeo Company",
+    "Wadman Corporation",
+    "CCG LLC",
+    "Junction Office Building"
+   ],
+   "snippets": [
+    "e agenda-please limit comments to 3 minutes- F. Presentation- Presentation from the Weber Public Defender Group. Presenter: Jim Retallick G. Consent Items- 1. Request for approval of purchase orders in the amount of $130,588.01",
+    "phanie Russell 6. Request for approval of an agreement by and between Weber County and Wadman Corporation for general contracting services associated with the Weber Center renovation project. Presenter: Scott Mendoza 7. Request for",
+    "Scott Mendoza 7. Request for approval of an agreement by and between Weber County and CCG LLC for design services and the supply of office furnishings associated with the Weber Center Renovation Project. Presenter: Scott Mendoza 8.",
+    "and between Weber County and Boyer Ogden Mall, L.C., for the lease of office space in the Junction Office Building located at 372 E. 24th Street, Ogden, Utah. Presenter: Scott Mendoza I. Adjourn- CERTIFI",
+    "reement by and between Weber County and Boyer Ogden Mall, L.C., for the lease of office space in the Junction Office Building located at 372 E. 24th Street, Ogden, Utah. Presenter: Scott Mendoza I. Adjourn-",
+    "en Spike Event Center. 6. Request for approval of Change Order #7 for the 12th Street Project, Phase 4. H. Action Items 1. Presentation for EMS cost, quality and access. Presenter: Britt Clark, Webe"
+   ],
+   "foundAt": "2026-12-25"
+  },
+  {
+   "id": "5a756be797be435b",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Summit County Council",
+   "entity": "Summit County Entity Website http://www.summitcounty.org",
+   "title": "SCC PH  Latitudes/MPD/NMU-1 Rezone",
+   "meetingDate": "2027-01-13",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132975.html",
+   "files": [],
+   "score": 11,
+   "terms": [
+    "commercial",
+    "mixed-use"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Clive Bridgwater"
+    },
+    {
+     "role": "company",
+     "name": "Master Planned Development"
+    },
+    {
+     "role": "company",
+     "name": "Bridgwater Consulting Group"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Clive Bridgwater",
+    "Master Planned Development",
+    "Bridgwater Consulting Group"
+   ],
+   "snippets": [
+    "ntial and commercial space, located at 6417 N Pace Frontage Rd, Silver Summit; Applicant: Clive Bridgwater - Bridgwater Consulting Group; Administrative Process. Project #25-001, 25-002, and 25-003. Amir Caus, AICP, Senior Planner. Notice",
+    "772 302 472 Public hearing and possible action regarding Ordinance 1028 for the Rezone/Master Planned Development (MPD) of Parcel SCBP-10-2AM from the Community Commercial (CC) Zone to the Neighborhood Mixed-Use 1 (NMU-1) Zone. The Rezon",
+    "l space, located at 6417 N Pace Frontage Rd, Silver Summit; Applicant: Clive Bridgwater - Bridgwater Consulting Group; Administrative Process. Project #25-001, 25-002, and 25-003. Amir Caus, AICP, Senior Planner. Notice of Special Accommod",
+    "rding Ordinance 1028 for the Rezone/Master Planned Development (MPD) of Parcel SCBP-10-2AM from the Community Commercial (CC) Zone to the Neighborhood Mixed-Use 1 (NMU-1) Zone. The Rezone/MPD would allow for a mixed-use",
+    "ixed-Use 1 (NMU-1) Zone. The Rezone/MPD would allow for a mixed-use development that includes residential and commercial space, located at 6417 N Pace Frontage Rd, Silver Summit; Applicant: Clive Bridgwater - Bridgwater"
+   ],
+   "foundAt": "2026-12-25"
+  }
+ ]
+}
