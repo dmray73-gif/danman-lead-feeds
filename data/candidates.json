@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:15:19.136182Z",
+ "updated": "2026-12-28T21:05:46.760960Z",
  "windowDays": 21,
  "count": 60,
  "about": "Real company names from the last 21 days of Utah planning agendas and permits. Public records only.",
@@ -1344,51 +1344,45 @@
  ],
  "builderLookups": [
   {
-   "date": "2026-10-29",
-   "permit": "261225",
-   "type": "Residential: Single Family Detached (New Construction) (IRC), Residential: Accessory Dwelling Unit (IRC)(Internal)",
-   "area": "SB",
-   "apn": "ESSCVC-51",
-   "address": "1302 Mahaogany Way",
-   "jurisdiction": "Summit County",
-   "source": "pdf:summit-county",
-   "url": "https://www.summitcountyutah.gov/558/Issued-Building-Permits",
-   "alsoAt": [
-    "1282 Mahaogany Way",
-    "1268 Mahaogany Way",
-    "1312 Artemisia Way",
-    "1294 Artemisia Way"
-   ]
-  },
-  {
-   "date": "2026-10-28",
-   "permit": "261723",
+   "date": "2026-10-20",
+   "permit": "261956",
    "type": "Residential: Single Family Detached (New Construction) (IRC)",
    "area": "SB",
-   "apn": "PERB-2",
-   "address": "7138 Bugle Trl",
+   "apn": "PHP-II-12",
+   "address": "5786 Hawks Meadow Ln",
    "jurisdiction": "Summit County",
    "source": "pdf:summit-county",
    "url": "https://www.summitcountyutah.gov/558/Issued-Building-Permits"
   },
   {
-   "date": "2026-10-23",
-   "permit": "261595",
+   "date": "2026-10-20",
+   "permit": "261456",
    "type": "Residential: Single Family Detached (New Construction) (IRC)",
-   "area": "SS",
-   "apn": "AC-63",
-   "address": "7695 N Fire Ring Glade",
+   "area": "SB",
+   "apn": "DC-54",
+   "address": "8199 N Sunrise Loop",
    "jurisdiction": "Summit County",
    "source": "pdf:summit-county",
    "url": "https://www.summitcountyutah.gov/558/Issued-Building-Permits"
   },
   {
-   "date": "2026-10-21",
-   "permit": "261167",
+   "date": "2026-10-20",
+   "permit": "261032",
+   "type": "Residential: Single Family Detached (New Construction) (IRC)",
+   "area": "NS",
+   "apn": "FM-D-119",
+   "address": "951 Hidden Cir",
+   "jurisdiction": "Summit County",
+   "source": "pdf:summit-county",
+   "url": "https://www.summitcountyutah.gov/558/Issued-Building-Permits"
+  },
+  {
+   "date": "2026-10-14",
+   "permit": "261819",
    "type": "Residential: Single Family Detached (New Construction) (IRC)",
    "area": "SB",
-   "apn": "SL-A-42",
-   "address": "1228 E Oakridge Rd S",
+   "apn": "PSH-35",
+   "address": "2987 Hills Ridge Rd",
    "jurisdiction": "Summit County",
    "source": "pdf:summit-county",
    "url": "https://www.summitcountyutah.gov/558/Issued-Building-Permits"

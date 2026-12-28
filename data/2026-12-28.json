@@ -1,0 +1,211 @@
+{
+ "report": {
+  "arcgis:utah-county": {
+   "items": 0,
+   "ok": false,
+   "error": "no layers in service https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer keys: tables,layers,mapName,serviceDescription layers: [] tables: "
+  },
+  "pdf:orem": {
+   "items": 0,
+   "ok": false,
+   "error": "HTTP 404 https://orem.gov/building-permits/ | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permit-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permits-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/11/Building-Permit-Octobe"
+  },
+  "pdf:riverton": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:summit-county": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:ogden": {
+   "items": 0,
+   "ok": true
+  },
+  "socrata:salt-lake-city": {
+   "items": 0,
+   "ok": false,
+   "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1 | blocked or unreachable: https://opendata.utah.gov/api/views.json"
+  },
+  "pmn": {
+   "items": 3,
+   "ok": true
+  }
+ },
+ "items": [
+  {
+   "id": "30d799bb6cd68e30",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Big Water Planning and Zoning Board",
+   "entity": "Big Water",
+   "title": "Planning and Zoning Regular January Meeting",
+   "meetingDate": "2027-01-04",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133109.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537467.pdf",
+    "https://www.utah.gov/pmn/files/1537469.pdf"
+   ],
+   "score": 18,
+   "terms": [
+    "commercial",
+    "dwelling",
+    "hotel",
+    "industrial",
+    "multi-family",
+    "school"
+   ],
+   "parties": [
+    {
+     "role": "property owner",
+     "name": "Occupant Exemption 175t Commercial Temporary Structures 176t"
+    },
+    {
+     "role": "company",
+     "name": "Residential Land"
+    },
+    {
+     "role": "company",
+     "name": "Mobile Homes"
+    },
+    {
+     "role": "company",
+     "name": "Truck Campers And Motor Homes"
+    },
+    {
+     "role": "company",
+     "name": "NOT FOR ADOPTION Row Land"
+    },
+    {
+     "role": "company",
+     "name": "Multi-Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Row Land"
+    },
+    {
+     "role": "company",
+     "name": "Mixed Residential"
+    },
+    {
+     "role": "company",
+     "name": "Long-Tenn Residential"
+    },
+    {
+     "role": "company",
+     "name": "Location Of Mobile Homes"
+    },
+    {
+     "role": "company",
+     "name": "R-2 Residential"
+    },
+    {
+     "role": "company",
+     "name": "R-4 Residential"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Occupant Exemption 175t Commercial Temporary Structures 176t",
+    "Residential Land",
+    "Mobile Homes",
+    "Truck Campers And Motor Homes",
+    "NOT FOR ADOPTION Row Land",
+    "Multi-Family Residential",
+    "Row Land",
+    "Mixed Residential",
+    "Long-Tenn Residential",
+    "Location Of Mobile Homes",
+    "R-2 Residential",
+    "R-4 Residential"
+   ],
+   "snippets": [
+    "on and Possible Action on Amending Table of Uses - E) Discussion and Possible Action on Residential Land Use Ordinance- F) Discussion on Establishing Zoning and Regulations for Salvage and Impound Yards- 10. NEW BUSINESS- A) Disc",
+    "nd Possible Action on Amending Zoning Code 15.24.040, 15.20.030 AND 15.20.050 Location of Mobile Homes, Travel Trailers, Recreational Vehicles, Boats, Camping Trailers, Truck Campers And Motor Homes - 11. FINAL CITIZEN COMMENTS- 12. F",
+    "ocation of Mobile Homes, Travel Trailers, Recreational Vehicles, Boats, Camping Trailers, Truck Campers And Motor Homes - 11. FINAL CITIZEN COMMENTS- 12. FINAL COMMENTS - 13. ADJOURNMENT- Notice of Special Accommodations (ADA) In c",
+    "ing Shop ? ? ? ? p p NP ? ? ? 15.23.090 99 Mortuary ? ? ? ? NP p NP ? ? ? 15.23.090 100 Multi-Family Residential Dwelling X C C C ? X ? p ? X 15.20.030 10 I Music Store ? ? ? ? p p NP ? ? ? 15.23.090 102 News Stand ? ? ? ? p p NP ? ? ?",
+    "pg 15-19 2 3 4 5 6 7 8 8 9 9 PRELIMINARY DRAFT - P&Z AND LEGAL REVIEW - NOT FOR ADOPTION Row Land use R-1 R-2 R-3 R-4 C-1 C-2 C-3 co 1-1 1-2 Source code section(s) 54 Energy generation (combustion, industrial) ? ? ? ? ? ? ? ? NP C 15.25.0",
+    "183t Public Safety Buildings (Fire and Law Enforcement) 184t Government Buildings 185t Mixed Residential/Commercial Buildings 186t Bed and Breakfast Inn 187t Exotic Animal Keeping 188t Standalone Public or Commercial Parking Lot 189t",
+    "asonal Use 173t RV Space Accessory to a Pennanent Residence 174t RV Property Owner-Occupant Exemption 175t Commercial Temporary Structures 176t Temporary Commercial Sales and Fanners Markets 177t Special Events on P",
+    "nt Residence 174t RV Property Owner-Occupant Exemption 175t Commercial Temporary Structures 176t Temporary Commercial Sales and Fanners Markets 177t Special Events on Public Rights-of-Way 178t Permanent Outdoor Art",
+    "77t Special Events on Public Rights-of-Way 178t Permanent Outdoor Art Displays/ Public Park Equipment 179t Commercial Hazardous Waste Treatment, Storage and Disposal Facilities 180t Libraries 181t Public Parks 182",
+    "183t Public Safety Buildings (Fire and Law Enforcement) 184t Government Buildings 185t Mixed Residential/Commercial Buildings 186t Bed and Breakfast Inn 187t Exotic Animal Keeping 188t Standalone Public or Commer"
+   ],
+   "foundAt": "2026-12-28"
+  },
+  {
+   "id": "adb5b4338a0afe3c",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Utah State Tax Commission",
+   "entity": "Utah State Tax Commission Entity Website https://tax.utah.gov",
+   "title": "Commission Meeting",
+   "meetingDate": "2026-12-29",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132553.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1536371.pdf",
+    "https://www.utah.gov/pmn/files/1536373.pdf",
+    "https://www.utah.gov/pmn/files/1536375.pdf",
+    "https://www.utah.gov/pmn/files/1536377.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "email"
+    },
+    {
+     "role": "applicant",
+     "name": "Written"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "email",
+    "Written"
+   ],
+   "snippets": [
+    ".gov Public Notice Website Division of Archives and Records Service 70 /pmn/sitemap/noticeemail/1132553.html Utah State Tax Commission Utah State Tax Commission Commission Meeting Commission Meeting Subscribe to Public Body General Informat",
+    "a written request no later than 12 hours before the scheduled meeting time. Written requests may be submitted by email to casper@utah.gov. If you need an accommodation under the Americans with Disabilities",
+    "number of appeals, totaling over 1053, which has created a substantial workload for our office. A lot being Commercial Appeals. The requested extension is necessary to ensure that all appeals are given fair and prop"
+   ],
+   "foundAt": "2026-12-28"
+  },
+  {
+   "id": "a51ef1cf4ac43f02",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Layton",
+   "title": "Notice of Public Hearing",
+   "meetingDate": "2027-01-07",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133133.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537507.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "commercial",
+    "industrial"
+   ],
+   "parties": [],
+   "sizes": [
+    "0.366 acres"
+   ],
+   "companies": [
+    "Economic Development"
+   ],
+   "snippets": [
+    "37 North Wasatch Drive, to review a proposal to amend the General Plan land designation from Manufacturing to Commercial and rezone 0.366 acres of property located at 1090 East Cambridge Circle (2950 North) currently zon",
+    "bridge Circle (2950 North) currently zoned M-1 (Light Manufacturing/Industrial) to CP-1 (Planned Neighborhood Commercial). If you desire further information regarding this rezone proposal, please contact the Community",
+    "North Wasatch Drive, to review a proposal to amend the General Plan land designation from Manufacturing to Commercial and rezone 0.366 acres of property located at 1090 East Cambridge Circle (2950 North) currently",
+    "ge Circle (2950 North) currently zoned M-1 (Light Manufacturing/Industrial) to CP-1 (Planned Neighborhood Commercial). If you desire further information regarding this rezone proposal, please contact the Communit"
+   ],
+   "foundAt": "2026-12-28"
+  }
+ ]
+}
