@@ -1,0 +1,247 @@
+{
+ "report": {
+  "arcgis:utah-county": {
+   "items": 0,
+   "ok": false,
+   "error": "no layers in service https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer keys: tables,layers,mapName,serviceDescription layers: [] tables: "
+  },
+  "pdf:orem": {
+   "items": 0,
+   "ok": false,
+   "error": "HTTP 404 https://orem.gov/building-permits/ | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permit-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permits-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/11/Building-Permit-Octobe"
+  },
+  "pdf:riverton": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:summit-county": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:ogden": {
+   "items": 0,
+   "ok": true
+  },
+  "socrata:salt-lake-city": {
+   "items": 0,
+   "ok": false,
+   "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1 | blocked or unreachable: https://opendata.utah.gov/api/views.json"
+  },
+  "pmn": {
+   "items": 4,
+   "ok": true
+  }
+ },
+ "items": [
+  {
+   "id": "67770b9a70d9d1bf",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Park City",
+   "title": "Regular Meeting",
+   "meetingDate": "2027-01-13",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133139.html",
+   "files": [],
+   "score": 30,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "condominium",
+    "dwelling",
+    "hotel",
+    "industrial",
+    "lots",
+    "multifamily",
+    "planned unit development",
+    "plat amendment",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Marsac Municipal Building"
+    },
+    {
+     "role": "company",
+     "name": "Consider Potential Land"
+    },
+    {
+     "role": "company",
+     "name": "Master Planned Development"
+    },
+    {
+     "role": "company",
+     "name": "Multifamily Residential"
+    },
+    {
+     "role": "company",
+     "name": "Sensitive Land"
+    },
+    {
+     "role": "company",
+     "name": "Planned Unit Development"
+    },
+    {
+     "role": "company",
+     "name": "Residential Development"
+    },
+    {
+     "role": "company",
+     "name": "Action Affordable Master Planned Development"
+    },
+    {
+     "role": "company",
+     "name": "Historic Residential"
+    },
+    {
+     "role": "company",
+     "name": "Affordable Master Planned Development"
+    }
+   ],
+   "sizes": [
+    "15,600 square feet"
+   ],
+   "companies": [
+    "Marsac Municipal Building",
+    "Consider Potential Land",
+    "Master Planned Development",
+    "Multifamily Residential",
+    "Sensitive Land",
+    "Planned Unit Development",
+    "Residential Development",
+    "Action Affordable Master Planned Development",
+    "Historic Residential",
+    "Affordable Master Planned Development"
+   ],
+   "snippets": [
+    "he Planning Commission of Park City, Utah, will hold its regular meeting in person at the Marsac Municipal Building, City Council Chambers, at 445 Marsac Avenue, Park City, Utah 84060. Meetings will also be available online and may have opt",
+    "n the General Plan Vision, Goals, and Strategies; Discuss Projects Completed in 2026; and Consider Potential Land Management Code Amendments and Projects to Recommend to the City Council for Implementation in 2027. Accessory Dwelling Uni",
+    "Listed Below May Include Discussion, Public Hearing and Action 1500 Kearns Boulevard - Master Planned Development and Conditional Use Permit - The Applicant Proposes to Redevelop Park Meadows Plaza with 41 Multifamily Residential Units a",
+    "d Conditional Use Permit - The Applicant Proposes to Redevelop Park Meadows Plaza with 41 Multifamily Residential Units and Approximately 15,600 Square Feet of Net Leasable Commercial Space, Including Retail, Office, Restaurant, and Café Sp",
+    "or the Deer Crest Master Association in the Recreation and Open Space Zoning District and Sensitive Land Overlay. PL-26-07113 (A) Public Hearing; (B) Action Deer Crest Hotel Common Area (Lots DCHS-6 and DCHS-7 in Summit County and Parce",
+    "- Condominium Plat Amendment - The Applicant Proposes to Amend the Fairway Village No. 2 Planned Unit Development for Units 14 and 15 to Reflect Existing As-Built Conditions in the Residential Development Zoning District and Sensitive Land",
+    "Park Meadows Plaza with 41 Multifamily Residential Units and Approximately 15,600 Square Feet of Net Leasable Commercial Space, Including Retail, Office, Restaurant, and Café Space in the General Commercial Zoning Distri",
+    "re Feet of Net Leasable Commercial Space, Including Retail, Office, Restaurant, and Café Space in the General Commercial Zoning District and Frontage Protection Zone. MPD, PL-25-06599; CUP, PL-26-07069 (A) Public Hearin",
+    "d by the Planning Commission on November 13, 2024, for an Addition to the Blind Dog Restaurant in the General Commercial District and Frontage Protection Zone. PL-26-07091 (A) Public Hearing; (B) Action Deer Hollow C",
+    "toric Residential -1 (HR-1), 15-2.4-2 Historic Residential-Medium Density (HRM), 15-2.5-2 Historic Recreation Commercial (HRC), 15-2.6-2 Historic Commercial Business (HBC), 15-2.13-2 Residential Development (RD), 15-2.14"
+   ],
+   "foundAt": "2026-12-29"
+  },
+  {
+   "id": "2c0d95478d66dcf5",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Layton",
+   "title": "Notice of Petition to Amend the General Plan",
+   "meetingDate": "2027-01-07",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133151.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537539.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "commercial",
+    "industrial"
+   ],
+   "parties": [],
+   "sizes": [
+    "0.366 acres"
+   ],
+   "companies": [
+    "Economic Development"
+   ],
+   "snippets": [
+    "37 North Wasatch Drive, to review a proposal to amend the General Plan land designation from Manufacturing to Commercial and rezone 0.366 acres of property located at 1090 East Cambridge Circle (2950 North) currently zon",
+    "bridge Circle (2950 North) currently zoned M-1 (Light Manufacturing/Industrial) to CP-1 (Planned Neighborhood Commercial). If you desire further information regarding this rezone proposal, please contact the Community",
+    "North Wasatch Drive, to review a proposal to amend the General Plan land designation from Manufacturing to Commercial and rezone 0.366 acres of property located at 1090 East Cambridge Circle (2950 North) currently",
+    "ge Circle (2950 North) currently zoned M-1 (Light Manufacturing/Industrial) to CP-1 (Planned Neighborhood Commercial). If you desire further information regarding this rezone proposal, please contact the Communit"
+   ],
+   "foundAt": "2026-12-29"
+  },
+  {
+   "id": "1619f6af803edf05",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Midway",
+   "title": "Planning Commission Meeting - 1/12/2027",
+   "meetingDate": "2027-01-12",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133197.html",
+   "files": [],
+   "score": 12,
+   "terms": [
+    "office building",
+    "planned unit development",
+    "plat amendment",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Michael Johnson"
+    },
+    {
+     "role": "company",
+     "name": "Notice Tags Land"
+    },
+    {
+     "role": "company",
+     "name": "Berg Engineering"
+    },
+    {
+     "role": "company",
+     "name": "Royal Wolf Springs Planned Unit Development"
+    },
+    {
+     "role": "company",
+     "name": "Midway City Office Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Michael Johnson",
+    "Notice Tags Land",
+    "Berg Engineering",
+    "Royal Wolf Springs Planned Unit Development",
+    "Midway City Office Building"
+   ],
+   "snippets": [
+    "ber 10, 2026. 2. 2027 Planning Commission Calendar 3. Berg Engineering, agent for Michael Johnson, is applying for a Plat Amendment of Royal Wolf Springs Planned Unit Development Plat 'A' Amended. If approved, the proposed amendment",
+    "e Information Add Notice to Calendar Notice Title Planning Commission Meeting - 1/12/2027 Notice Tags Land Use Notice Type(s) Meeting Event Start Date & Time January 12, 2027 06:00 PM Description/Agenda Midway City Planning Commission Meeti",
+    "ion Meeting Minutes of November 10, 2026. 2. 2027 Planning Commission Calendar 3. Berg Engineering, agent for Michael Johnson, is applying for a Plat Amendment of Royal Wolf Springs Planned Unit Development Plat 'A' Amended. If appr",
+    "3. Berg Engineering, agent for Michael Johnson, is applying for a Plat Amendment of Royal Wolf Springs Planned Unit Development Plat 'A' Amended. If approved, the proposed amendment will adjust the locations and configuration of Units",
+    "accordance with the Americans with Disabilities Act, please contact Michael Henke at the Midway City Office Building, at 75 North 100 West, Midway, UT 84049, 1-435-654-3223 x105, or by email at: mhenke@midwaycityut.gov. Notice of Electroni",
+    "ance in accordance with the Americans with Disabilities Act, please contact Michael Henke at the Midway City Office Building, at 75 North 100 West, Midway, UT 84049, 1-435-654-3223 x105, or by email at: mhenke@midwaycit",
+    "r 3. Berg Engineering, agent for Michael Johnson, is applying for a Plat Amendment of Royal Wolf Springs Planned Unit Development Plat 'A' Amended. If approved, the proposed amendment will adjust the locations and c",
+    "2. 2027 Planning Commission Calendar 3. Berg Engineering, agent for Michael Johnson, is applying for a Plat Amendment of Royal Wolf Springs Planned Unit Development Plat 'A' Amended. If approved, the proposed amen",
+    "elopment Plat 'A' Amended. If approved, the proposed amendment will adjust the locations and configuration of Units 1-5 which will also amend the common area in the development. The proposal is located at 725 West Bigler"
+   ],
+   "foundAt": "2026-12-29"
+  },
+  {
+   "id": "8b8f57595082c68f",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning and Zoning Commission",
+   "entity": "Delta",
+   "title": "Planning & Zoning Public Hearing 2",
+   "meetingDate": "2027-01-13",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133265.html",
+   "files": [],
+   "score": 3,
+   "terms": [
+    "data center"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "g is to receive and consider public comment regarding Ordinance 27-346, Amendment to Delta City's Zoning Map; Data Center Overlay (DC) Zone. /s/ Angie Dewsnup, Delta City Deputy Recorder December 29, 2026 Notice of S"
+   ],
+   "foundAt": "2026-12-29"
+  }
+ ]
+}
