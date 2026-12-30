@@ -1,0 +1,916 @@
+{
+ "report": {
+  "arcgis:utah-county": {
+   "items": 0,
+   "ok": false,
+   "error": "no layers in service https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer keys: tables,layers,mapName,serviceDescription layers: [] tables: "
+  },
+  "pdf:orem": {
+   "items": 0,
+   "ok": false,
+   "error": "HTTP 404 https://orem.gov/building-permits/ | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permit-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permits-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/11/Building-Permit-Octobe"
+  },
+  "pdf:riverton": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:summit-county": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:ogden": {
+   "items": 0,
+   "ok": true
+  },
+  "socrata:salt-lake-city": {
+   "items": 0,
+   "ok": false,
+   "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1 | blocked or unreachable: https://opendata.utah.gov/api/views.json"
+  },
+  "pmn": {
+   "items": 19,
+   "ok": true
+  }
+ },
+ "items": [
+  {
+   "id": "b959a0614b7c784f",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Cottonwood Heights",
+   "title": "CITY COUNCIL WORK SESSION AND BUSINESS MEETING AGENDAS",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133287.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537711.pdf"
+   ],
+   "score": 3,
+   "terms": [
+    "dwelling",
+    "school",
+    "units"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "Amendment for ADU's (An Ordinance Amending Title 19 of The Cottonwood Heights Code of Ordinances - Accessory Dwelling Units) 4.2 Consideration of Resolution 2026-83 - PTOS Committee Appointments (A Resolution Conse",
+    "mendment for ADU’s (An Ordinance Amending Title 19 of The Cottonwood Heights Code of Ordinances – Accessory Dwelling Units) 4.2 Consideration of Resolution 2026-83 – PTOS Committee Appointments (A Resolution Conse",
+    "ty Hall e. Lunar New Year (Arts Council) - Friday, February 5th from 5:00 p.m. to 7:00 p.m. at Butler Middle School f. Senior Concert Series at City Hall - Tuesday, February 9th at 1:30 p.m. in the Community Room g. S",
+    "y Hall e. Lunar New Year (Arts Council) – Friday, February 5th from 5:00 p.m. to 7:00 p.m. at Butler Middle School f. Senior Concert Series at City Hall – Tuesday, February 9th at 1:30 p.m. in the Community Room g."
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "e92a3e27e9bec124",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Weber County Planning Division",
+   "entity": "Weber County",
+   "title": "Weber County Planning Commission - January 5, 2027",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133309.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537753.pdf"
+   ],
+   "score": 13,
+   "terms": [
+    "conditional use",
+    "design review",
+    "lots",
+    "phase",
+    "school"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Nathan Schellenberg"
+    },
+    {
+     "role": "applicant",
+     "name": "Scott Wynn"
+    },
+    {
+     "role": "company",
+     "name": "JDC Ranch Development"
+    }
+   ],
+   "sizes": [
+    "5.75 acre",
+    "20 lots"
+   ],
+   "companies": [
+    "Nathan Schellenberg",
+    "Scott Wynn",
+    "JDC Ranch Development"
+   ],
+   "snippets": [
+    "vaporation pond) owned by Nordic Valley Water and Sewer Improvement District. Applicant: Nathan Schellenberg, Staff Presenter: Felix Lleverino 3.3 LVC120426: Consideration and action on a request for preliminary approval of Cottonwood S",
+    "oval of Cottonwood Square Phase 1 (20 lots), located at 3410 W 2550 S, Ogden. Applicant: Scott Wynn, Staff Presenter: Felix Lleverino 4. Approval of 2026 Calendar 5 Public Comment on Items not on the agenda: 6. Remarks from Planning C",
+    "trative: 3.1 DR2026-11: Request for design review approval for a charter school in the JDC Ranch Development. Proposal consists of a 30,438 square foot structure on a 5.75 acre site located at approximately 2975 W 2800 N, Plain City (Uni",
+    "ty), UT, in the R-2/R-3 Zone. Staff Presenter: Tammy Aydelotte 3.2CUP2026-08: A request for approval of a Conditional Use Permit for a public utility substation (evaporation pond) owned by Nordic Valley Water and Sew",
+    "T, in the R-2/R-3 Zone. Staff Presenter: Tammy Aydelotte 3.2CUP2026-08: A request for approval of a Conditional Use Permit for a public utility substation (evaporation pond) owned by Nordic Valley Water and Se",
+    "tion: Chair/Vice Chair 2.Minutes: 11/10/2026 and 11/17/2026 3.Administrative: 3.1 DR2026-11: Request for design review approval for a charter school in the JDC Ranch Development. Proposal consists of a 30,438 square",
+    "Chair/Vice Chair 2. Minutes: 11/10/2026 and 11/17/2026 3. Administrative: 3.1 DR2026-11: Request for design review approval for a charter school in the JDC Ranch Development. Proposal consists of a 30,438 squar"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "26a6b63548f59a81",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning and Zoning",
+   "entity": "Wayne County",
+   "title": "Planning & Zoning",
+   "meetingDate": "2027-01-13",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133361.html",
+   "files": [],
+   "score": 6,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "industrial"
+   ],
+   "parties": [],
+   "sizes": [
+    "3 acres"
+   ],
+   "companies": [],
+   "snippets": [
+    "old a public hearing to consider the following: PROPOSED CHANGE: ZONE CHANGE FROM RES / AG TO BCI (Business Commercial Industrial) with a CONDITIONAL USE PERMIT INTENDED USE: CONVENIENCE STORE & GAS STATION consistin"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "a1babff4a84a4314",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Zoning Administrator",
+   "entity": "West Jordan Entity Website https://www.westjordan.utah.gov/",
+   "title": "Administrative Hearing Meeting",
+   "meetingDate": "2027-01-04",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133355.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537819.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "conditional use"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Persons"
+    },
+    {
+     "role": "company",
+     "name": "Maddox Construction"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Persons",
+    "Maddox Construction"
+   ],
+   "snippets": [
+    "auxiliary communicative aids and services for all those citizens in need of assistance. Persons requesting these accommodations for City- sponsored public meetings, services, programs, or events should call the Recorder’s Office at (801)",
+    "Business Items a. Approve Meeting Minutes December 14, 2026 2. Public Hearing a. Maddox Construction; 5365 W Axel Park; Administrative Conditional Use Permit for Outside storage; Light Manufacturing (M-1) zone; Maddox Construction",
+    "ng Minutes December 14, 2026 2. Public Hearing a. Maddox Construction; 5365 W Axel Park; Administrative Conditional Use Permit for Outside storage; Light Manufacturing (M-1) zone; Maddox Construction (applicant) [H",
+    "PZ26-0220; parcel #26-12176-002-0000] b. Utah Veterans Massage; 8541 S. Redwood Rd. Unit D; Administrative Conditional Use Permit for Massage Therapy; P-O Zone; [Hannah Kilguss PZ26-0258; parcel 21-34-458-004-0000]",
+    "ng Minutes December 14, 2026 2. Public Hearing a. Maddox Construction; 5365 W Axel Park; Administrative Conditional Use Permit for Outside storage; Light Manufacturing (M-1) zone; Maddox Construction (applicant)",
+    "26-0220; parcel #26-12- 176-002-0000] b. Utah Veterans Massage; 8541 S. Redwood Rd. Unit D; Administrative Conditional Use Permit for Massage Therapy; P-O Zone; [Hannah Kilguss PZ26-0258; parcel 21-34-458-004-0000]"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "e8c0ad260c2fbc09",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Land Use Authority",
+   "entity": "Washington City",
+   "title": "Public Hearing - Preliminary Plat - Red Desert Commercial",
+   "meetingDate": "2027-01-06",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133371.html",
+   "files": [],
+   "score": 11,
+   "terms": [
+    "commercial",
+    "preliminary plat"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Red Rock Development"
+    },
+    {
+     "role": "company",
+     "name": "Washington City Land"
+    },
+    {
+     "role": "company",
+     "name": "Entity Washington City Public Body Land"
+    },
+    {
+     "role": "company",
+     "name": "Washington Land"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Red Rock Development",
+    "Washington City Land",
+    "Entity Washington City Public Body Land",
+    "Washington Land",
+    "Community Development"
+   ],
+   "snippets": [
+    "for Red Desert Commercial located at approximately 285 E Washington Parkway. Applicant: Red Rock Development. For additional information regarding this item, please contact the Community Development Department at (435) 656-6325 or emai",
+    "bsite Division of Archives and Records Service 8547 /pmn/sitemap/noticeemail/1133371.html Washington City Land Use Authority Public Hearing - Preliminary Plat - Red Desert Commercial Public Hearing - Preliminary Plat - Red Desert Commercial",
+    "sert Commercial Subscribe to Public Body General Information Government Type Municipality Entity Washington City Public Body Land Use Authority Notice Information Add Notice to Calendar Notice Title Public Hearing - Preliminary Plat - Red D",
+    "rt Date & Time January 6, 2027 06:00 PM Description/Agenda Notice is being given that the Washington Land Use Authority will hold a Public Hearing on Wednesday, January 6, 2027 at 6:00 P.M. hosted at Washington City Hall located at 111 Nort",
+    "ap/noticeemail/1133371.html Washington City Land Use Authority Public Hearing - Preliminary Plat - Red Desert Commercial Public Hearing - Preliminary Plat - Red Desert Commercial Subscribe to Public Body General Informat",
+    "rity Public Hearing - Preliminary Plat - Red Desert Commercial Public Hearing - Preliminary Plat - Red Desert Commercial Subscribe to Public Body General Information Government Type Municipality Entity Washington City Pu",
+    "thority Notice Information Add Notice to Calendar Notice Title Public Hearing - Preliminary Plat - Red Desert Commercial Notice Type(s) Notice Event Start Date & Time January 6, 2027 06:00 PM Description/Agenda Notice is",
+    "purpose of the following: Public Hearing and consideration to approve a Preliminary Plat for Red Desert Commercial located at approximately 285 E Washington Parkway. Applicant: Red Rock Development. For additi"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "d36c980a0f693674",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning and Zoning Committee",
+   "entity": "Milford",
+   "title": "Planning and Zoning Public Hearing Notice January 14, 2027 7 PM",
+   "meetingDate": "2027-01-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133393.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537869.pdf"
+   ],
+   "score": 5,
+   "terms": [
+    "multi-family"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Rezone Application"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Rezone Application"
+   ],
+   "snippets": [
+    "ilford, Utah. The purpose of the Public Hearing is to receive public comment regarding a Rezone Application requesting that the following parcels be rezoned to the MR-30 (Multi-Family) Zoning District: - Parcel Numbers 5-14-18, 5-14-48,",
+    "public comment regarding a Rezone Application requesting that the following parcels be rezoned to the MR-30 (Multi-Family) Zoning District: - Parcel Numbers 5-14-18, 5-14-48, 5-14-20, 5-14-16, 5-14-24",
+    "public comment regarding a Rezone Application requesting that the following parcels be rezoned to the MR-30 (Multi-Family) Zoning District: • Parcel Numbers 5-14-18, 5-14-48, 5-14-20, 5-14-16, 5-14-24"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "ba0211fdacbba5ca",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Washington City",
+   "title": "Public Hearing - Conditional Use Permit C-26-12 - Nutex Health",
+   "meetingDate": "2027-01-13",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133293.html",
+   "files": [],
+   "score": 4,
+   "terms": [
+    "conditional use"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Nicholas Derby"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Nicholas Derby",
+    "Community Development"
+   ],
+   "snippets": [
+    "Health - Southern Utah Emergency Hospital located at 350 W Buena Vista Blvd. Applicant: Nicholas Derby. For additional information regarding this item, please contact the Community Development Department at (435) 656-6325 or email zoni",
+    "s and Records Service 236 /pmn/sitemap/noticeemail/1133293.html Washington City City Council Public Hearing - Conditional Use Permit C-26-12 - Nutex Health Public Hearing - Conditional Use Permit C-26-12 - Nutex Health S",
+    "Washington City City Council Public Hearing - Conditional Use Permit C-26-12 - Nutex Health Public Hearing - Conditional Use Permit C-26-12 - Nutex Health Subscribe to Public Body General Information Government Type Mun",
+    "hington City Public Body City Council Notice Information Add Notice to Calendar Notice Title Public Hearing - Conditional Use Permit C-26-12 - Nutex Health Notice Type(s) Notice, Meeting, Hearing Ev",
+    "ngs.The Public Hearing is for the purpose of the following: Public Hearing for consideration to approve Conditional Use Permit C-26-12 for Nutex Health - Southern Utah Emergency Hospital located at 350 W Buena Vist"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "e18c105fa33f01fe",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Draper",
+   "title": "Notice of Public Hearing: Willow Building Land Use Map Amendment & Zoning Map Amendment Requests",
+   "meetingDate": "2027-01-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133387.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537853.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "commercial",
+    "industrial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Willow Building Land"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Willow Building Land",
+    "Willow Building"
+   ],
+   "snippets": [
+    "pmn/sitemap/noticeemail/1133387.html Draper Planning Commission Notice of Public Hearing: Willow Building Land Use Map Amendment & Zoning Map Amendment Requests Notice of Public Hearing: Willow Building Land Use Map Amendment & Zoning Map A",
+    "acturing, to Business and Light Manufacturing; and change the current zoning designation from CI (Interchange Commercial), to CBP (Business/manufacturing park). The hearing will be held at Draper City Hall in the City",
+    "ng , to Business and Light Manufacturing ; and change the current zoning designation from CI (Interchange Commercial), to CBP (Business/manufacturing park). The hearing will be held at Draper City Hall in the"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "01dc9019bdb23beb",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Draper",
+   "title": "Notice of Public Hearing: Lloyd Retail Center - Land Use Map Amendment and Zoning Map Amendment Requests",
+   "meetingDate": "2027-01-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133383.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537847.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "General Plan Land"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "General Plan Land"
+   ],
+   "snippets": [
+    "is located at approximately 13671 S. 150 E. The purpose of the requests is to change the General Plan Land Use Map to a Regional Commercial Designation, and the Zoning Map Zoning to the CR (Regional Commercial) zone regarding future develo",
+    "ximately 13671 S. 150 E. The purpose of the requests is to change the General Plan Land Use Map to a Regional Commercial Designation, and the Zoning Map Zoning to the CR (Regional Commercial) zone regarding future develo",
+    "General Plan Land Use Map to a Regional Commercial Designation, and the Zoning Map Zoning to the CR (Regional Commercial) zone regarding future development of the property as part of a commercial center. The hearing w",
+    "ing Map Zoning to the CR (Regional Commercial) zone regarding future development of the property as part of a commercial center. The hearing will be held at Draper City Hall in the City Council Chambers, on January 14",
+    "mately 13671 S. 150 E. The purpose of the requests is to change the General Plan Land Use Map to a Regional Commercial Designation, and the Zoning Map Zoning to the CR (Regional Commercial) zone rega rding future deve"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "8ae408be4922ab2e",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Draper",
+   "title": "Notice of Public Hearing: Kimballs Station Ph 1 Condominium Plat Amendments Request",
+   "meetingDate": "2027-01-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133381.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537845.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "condominium",
+    "lots",
+    "phase",
+    "units"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "n/sitemap/noticeemail/1133381.html Draper Planning Commission Notice of Public Hearing: Kimballs Station Ph 1 Condominium Plat Amendments Request Notice of Public Hearing: Kimballs Station Ph 1 Condominium Plat Amendment",
+    "ng: Kimballs Station Ph 1 Condominium Plat Amendments Request Notice of Public Hearing: Kimballs Station Ph 1 Condominium Plat Amendments Request Subscribe to Public Body General Information Government Type Municipality",
+    "ission Notice Information Add Notice to Calendar Notice Title Notice of Public Hearing: Kimballs Station Ph 1 Condominium Plat Amendments Request Notice Tags Other Notice Type(s) Notice, Hearing Event Start Da",
+    "and at Draper City Hall, 1020 E. Pioneer Road, Draper, UT NOTICE OF PUBLIC HEARING: Kimballs Station Ph 1 Condominium Plat Amendments Request Notice is hereby given that Draper City will hold a public hearing befo"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "252236818a8a0126",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Draper",
+   "title": "Notice of Public Hearing: Atypical Arms LLC. Home Occupation Conditional Use Permit Request",
+   "meetingDate": "2027-01-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133373.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537839.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "conditional use"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Atypical Arms LLC"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Atypical Arms LLC"
+   ],
+   "snippets": [
+    "pmn/sitemap/noticeemail/1133373.html Draper Planning Commission Notice of Public Hearing: Atypical Arms LLC. Home Occupation Conditional Use Permit Request Notice of Public Hearing: Atypical Arms LLC. Home Occupation Conditional Use Permit",
+    "iceemail/1133373.html Draper Planning Commission Notice of Public Hearing: Atypical Arms LLC. Home Occupation Conditional Use Permit Request Notice of Public Hearing: Atypical Arms LLC. Home Occupation Conditional Use Pe",
+    ". Home Occupation Conditional Use Permit Request Notice of Public Hearing: Atypical Arms LLC. Home Occupation Conditional Use Permit Request Subscribe to Public Body General Information Government Type Municipality Entit",
+    "Information Add Notice to Calendar Notice Title Notice of Public Hearing: Atypical Arms LLC. Home Occupation Conditional Use Permit Request Notice Tags Other Notice Type(s) Notice, Hearing Event Start Date &",
+    "r City Hall, 1020 E. Pioneer Road, Draper, UT NOTICE OF PUBLIC HEARING: Atypical Arms LLC. Home Occupation Conditional Use Permit Request Notice is hereby given that Draper City will hold a public Hearing before th"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "224d657946e4805e",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "West Jordan Entity Website https://www.westjordan.utah.gov/",
+   "title": "Planning Commission Meeting",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133359.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537823.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "design review"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Persons"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Persons"
+   ],
+   "snippets": [
+    "s and auxiliary communicative aids and services for all citizens in need of assistance. Persons requesting these accommodations for City-sponsored public meetings, services, programs, or events should call the Recorder’s Office at (801)",
+    "ppointed Commissioners b. Election of Chair and Vice Chair for 2027 c. Appointment of Commissioner to the Design Review Committee d. Appointment to the CDBG Committee 4.Public Hearings (with Recommendation to C",
+    "eappointed Commissioners b. Election of Chair and Vice Chair for 2027 c. Appointment of Commissioner to the Design Review Committee d. Appointment to the CDBG Committee 4. Public Hearings (with Recommendation to"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "effbe4b32f639303",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Elk Ridge",
+   "title": "Notice of Public Meeting",
+   "meetingDate": "2027-01-07",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133389.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537855.pdf",
+    "https://www.utah.gov/pmn/files/1537857.pdf",
+    "https://www.utah.gov/pmn/files/1537859.pdf",
+    "https://www.utah.gov/pmn/files/1537863.pdf"
+   ],
+   "score": 18,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "dwelling",
+    "final plat",
+    "lots",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Elk Ridge Development"
+    },
+    {
+     "role": "company",
+     "name": "AM Accessory Building"
+    },
+    {
+     "role": "company",
+     "name": "AM Land"
+    },
+    {
+     "role": "company",
+     "name": "AM Development"
+    },
+    {
+     "role": "company",
+     "name": "B. Prohibited Accessory Building"
+    },
+    {
+     "role": "company",
+     "name": "D. Accessory Building"
+    },
+    {
+     "role": "company",
+     "name": "E. Accessory Building"
+    },
+    {
+     "role": "company",
+     "name": "Setback From Principal Building"
+    },
+    {
+     "role": "company",
+     "name": "F. Accessory Building"
+    },
+    {
+     "role": "company",
+     "name": "G. Building"
+    }
+   ],
+   "sizes": [
+    "3 acre"
+   ],
+   "companies": [
+    "Elk Ridge Development",
+    "AM Accessory Building",
+    "AM Land",
+    "AM Development",
+    "B. Prohibited Accessory Building",
+    "D. Accessory Building",
+    "E. Accessory Building",
+    "Setback From Principal Building",
+    "F. Accessory Building",
+    "G. Building"
+   ],
+   "snippets": [
+    "w and Consideration for Approval: Riley Acres. 2. Action - Consideration and Approval of Elk Ridge Development Standards 02.08.068. 3. Discussion - Animal Code with Livestock Rights. 4. Discussion - Shipping Containers within Elk Ridge C",
+    "e Category Date Added PC2027-01-07 Agenda.pdf Public Information Handout 2026/12/30 09:28 AM Accessory Building Regulations (Shipping Containers).pdf Public Information Handout 2026/12/30 09:29 AM Land Use Animal Regulations.pdf Public Info",
+    "uilding Regulations (Shipping Containers).pdf Public Information Handout 2026/12/30 09:29 AM Land Use Animal Regulations.pdf Public Information Handout 2026/12/30 09:29 AM Development Standards 02.08.068.docx Public Information Handout 2026",
+    "2/30 09:29 AM Land Use Animal Regulations.pdf Public Information Handout 2026/12/30 09:29 AM Development Standards 02.08.068.docx Public Information Handout 2026/12/30 09:29 AM Riley Acres - 12-7-2026-FINAL PLAT.pdf Public Information Hando",
+    "the event public utilities need to do work within the public utility easement. 4. Setback From Principal Building: Accessory buildings which are located six feet (6') or less from the principal building shall be considered part of t",
+    "al, portable facilities for containing animals. FENCING: Unless otherwise authorized, shall mean a good grade commercial chain-link, carried on solid posts set in concrete; suggested minimum is 11-gauge wire, two inch (2",
+    "M Development Standards 02.08.068.docx Public Information Handout 2026/12/30 09:29 AM Riley Acres - 12-7-2026-FINAL PLAT.pdf Public Information Handout 2026/12/30 09:29 AM 2026-11-23 - Passive House Civil.pdf Public Info",
+    "7:00 PM PLANNING COMMISSION ITEMS 1. Public Hearing and Action - Subdivision Review and Consideration for Approval: Riley Acres. 2. Action - Consideration and Approval of Elk"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "cf4a345ee2c156eb",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Lindon",
+   "title": "City Council Meeting - 1.4.2027",
+   "meetingDate": "2027-01-04",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133323.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537765.pdf",
+    "https://www.utah.gov/pmn/files/1537767.pdf"
+   ],
+   "score": 15,
+   "terms": [
+    "apartment",
+    "hotel",
+    "site plan"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Persons"
+    },
+    {
+     "role": "company",
+     "name": "Lindon Community Development"
+    },
+    {
+     "role": "company",
+     "name": "U.S. Bank Trust Company"
+    },
+    {
+     "role": "company",
+     "name": "Amended Development"
+    },
+    {
+     "role": "company",
+     "name": "Ivory Development LLC"
+    },
+    {
+     "role": "company",
+     "name": "Ivory Homes"
+    }
+   ],
+   "sizes": [
+    "380 unit"
+   ],
+   "companies": [
+    "Persons",
+    "Lindon Community Development",
+    "U.S. Bank Trust Company",
+    "Amended Development",
+    "Ivory Development LLC",
+    "Ivory Homes",
+    "Community Development"
+   ],
+   "snippets": [
+    "d auxiliary communicative aids and services for all those citizens in need of assistance. Persons requesting these accommodations for City-sponsored public meetings, services programs or events should call Britni Laidler at 801-785-5043, gi",
+    "Zions Bancorporation, National Association BOND COUNSEL: Gilmore & Bell, P.C. TRUSTEE: U.S. Bank Trust Company, National Association DATED DATE: December 23, 2026 DELIVERY DATE (Closing): December 23, 2026, 9:00 am MT FINAL MATURITY",
+    "RIED UNANIMOUSLY. 14 Councilmember Hoyt arrived at 5:40 p.m. 16 9. Review & Action: Amended Development Agreement between Lindon City 18 and Ivory Development LLC; Ordinance #2026-24-O. The Council will review and consider an amendm",
+    "p.m. 16 9. Review & Action: Amended Development Agreement between Lindon City 18 and Ivory Development LLC; Ordinance #2026-24-O. The Council will review and consider an amendment to a development agreement transferring ownership 20",
+    "Administrator Cowie explained that, under the Anderson Farms development 24 agreement, Ivory Homes was required to construct the 1200 West roadway from Wheatgrass Lane to 700 North before finalizing its approved 380-unit apartment 26 c",
+    "to construct the 1200 West roadway from Wheatgrass Lane to 700 North before finalizing its approved 380-unit apartment 26 complex. Under the amendment, Ivory has committed to pay for the east half of the roadway and t",
+    "rformance payments, over four to five years, and that the 30 project is anticipated to generate about 10,000 hotel nights a year. She said a hotel owner had already expressed interest in building nearby. She emphasized",
+    "five years, and that the 30 project is anticipated to generate about 10,000 hotel nights a year. She said a hotel owner had already expressed interest in building nearby. She emphasized that the structure is 32 inten",
+    "ed on the most recent Planning Commission meeting, noting that a majority of the time was spent discussing a site plan 34 for a drone delivery operation at the Walmart site. He said the plan included 18 drone pads at"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "7ab4e64746070404",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Tremonton",
+   "title": "Notice of Public Hearing: The Church of Jesus Christ of Latter-day Saints Annexation - Zoning",
+   "meetingDate": "2027-01-12",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133313.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537757.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "church",
+    "mixed use"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Tremonton Community Development"
+    }
+   ],
+   "sizes": [
+    "5.01 acres"
+   ],
+   "companies": [
+    "Tremonton Community Development"
+   ],
+   "snippets": [
+    "2027, at 7:00 p.m. at City Hall. Additional information may be obtained by contacting Tremonton Community Development at 435-257-9504 Notice of Special Accommodations (ADA) Persons with disabilities needing special assistance to partici",
+    "cision - The Church of Jesus Christ of Latter-day Saints Annexation: Petition to apply the Tremonton City MU (Mixed Use) zoning designation to property proposed for annexation into Tremonton City. The property is approxi",
+    "ion – The Church of Jesus Christ of Latter -day Saints Annexation: Petition to apply the Tremonton City MU (Mixed Use) zoning designation to property proposed for annexation into Tremonton City. The property is approx"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "dfbfe76c763c4b9b",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Redevelopment Agency",
+   "entity": "Murray",
+   "title": "January 5, 2027 Redevelopment Agency of Murray City Board of Directors Notice of Meeting and Agenda",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133413.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537889.pdf"
+   ],
+   "score": 5,
+   "terms": [
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Rockworth Companies"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Rockworth Companies",
+    "Economic Development"
+   ],
+   "snippets": [
+    "vation - Elvon Farrell presenting 5. Update Item: Block One update. - Chad Wilkinson and Rockworth Companies presenting 6. Board Member Requests for Future Agenda Items Notice of Special Accommodations (ADA) Special accommodations for the",
+    "project proposal, or financing proposal related to the development of land owned by the state or a political subdivision Board Member Hock made a motion for the board to go into closed session, pursuant to Sections 2",
+    "project proposal, or financing proposal related to the development of land owned by the state or a political subdivision, because public discussion of the transaction would prevent the board from completing the transac"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "51584927384e4c68",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Brian Head Planning Commission",
+   "entity": "Brian Head",
+   "title": "Planning Commission Meeting",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133291.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537717.pdf"
+   ],
+   "score": 21,
+   "terms": [
+    "commercial",
+    "condominium",
+    "dwelling",
+    "lots",
+    "multi-family",
+    "phase",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "owner",
+     "name": "Occupied Units and Rental Units"
+    },
+    {
+     "role": "owner",
+     "name": "OCCUPIED UNIT I"
+    },
+    {
+     "role": "company",
+     "name": "Urban Development"
+    },
+    {
+     "role": "company",
+     "name": "Single-Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Medium Density Residential"
+    },
+    {
+     "role": "company",
+     "name": "Multi-Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Unit Tenure Type Per Unit Land"
+    },
+    {
+     "role": "company",
+     "name": "Type"
+    },
+    {
+     "role": "company",
+     "name": "Ammil Development LLC"
+    },
+    {
+     "role": "company",
+     "name": "Brian Head Development"
+    },
+    {
+     "role": "company",
+     "name": "Owner"
+    },
+    {
+     "role": "company",
+     "name": "Permitted Capital"
+    }
+   ],
+   "sizes": [
+    "400 sq. ft",
+    "600 sq. ft",
+    "800 sq. ft",
+    "1,200 sq. ft",
+    "1,400 sq. ft",
+    "9 units"
+   ],
+   "companies": [
+    "Occupied Units and Rental Units",
+    "OCCUPIED UNIT I",
+    "Urban Development",
+    "Single-Family Residential",
+    "Medium Density Residential",
+    "Multi-Family Residential",
+    "Unit Tenure Type Per Unit Land",
+    "Type",
+    "Ammil Development LLC",
+    "Brian Head Development",
+    "Owner",
+    "Permitted Capital",
+    "Owner. The Development",
+    "C. The Development",
+    "Unit. Ammil Development LLC",
+    "Town Building"
+   ],
+   "snippets": [
+    "Family Income based on housing size and determined by the US Department of Housing and Urban Development (HUD); or ii. For subdivisions or condominium projects of ten (10) lots/units or more, ten percent (10%) of the total dwelling uni",
+    "be allowed where the workforce housing provisions of this section are met. a. R1: Single-Family Residential – One (1) unit per one third (1/3) acre. b. R2: Medium Density Residential – Ten (10) units per acre. c. R3: Multi-F",
+    "a. R1: Single-Family Residential – One (1) unit per one third (1/3) acre. b. R2: Medium Density Residential – Ten (10) units per acre. c. R3: Multi-Family Residential – Twenty five (25) units per acre. 2. On-site Option:",
+    "d (1/3) acre. b. R2: Medium Density Residential – Ten (10) units per acre. c. R3: Multi-Family Residential – Twenty five (25) units per acre. 2. On-site Option: a. Any new residential or commercial project may increase the al",
+    "eting Planning Commission Meeting Subscribe to Public Body General Information Government Type Municipality Entity Brian Head Public Body Brian Head Planning Commission Notice Information Add Notice to Calendar Notice Title Planning Commiss",
+    "nds in retirement accounts that have an early withdrawal penalty. 1.6. “Owner” means Ammil Development LLC and every title owner of a Unit thereafter, including (i) any transferee receiving title to or a fee interest in the Unit (a) a",
+    "ord. 23-007, 8-8-2023, amd. ord. 24-014, 10-8-24) a. Sixty (60) acre feet of the Pool will be reserved for commercial subdivisions. b. Thirty-seven (37) acre feet of water will be reserved for R1, R2, and R3 subdiv",
+    "d instead require three tenths (0.3) acre feet per residential unit and one and one half (1.5) acre feet per commercial unit. D. Acquisition of Excess Water Rights: If at any time an owner is required to deed wate",
+    "lti-Family Residential – Twenty five (25) units per acre. 2. On-site Option: a. Any new residential or commercial project may increase the allowed base density, or building height, on a site pursuant to the zonin",
+    "deposited in the U.S. mail, certified or registered, postage prepaid, return receipt requested, (b) sent by commercial courier keeping records of deliveries and attempted deliveries, or (c) via hand delivery with sign"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "8ab26b2887bd1ac3",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Kaysville Planning Commission",
+   "entity": "Kaysville",
+   "title": "Public Hearing Notice",
+   "meetingDate": "2027-01-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133401.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537881.pdf"
+   ],
+   "score": 10,
+   "terms": [
+    "commercial",
+    "industrial"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "attending the public hearing in person or"
+    },
+    {
+     "role": "company",
+     "name": "Kaysville City Municipal Building"
+    },
+    {
+     "role": "company",
+     "name": "Kaysville City Community Development"
+    },
+    {
+     "role": "company",
+     "name": "Mindi Edstrom Community Development"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "attending the public hearing in person or",
+    "Kaysville City Municipal Building",
+    "Kaysville City Community Development",
+    "Mindi Edstrom Community Development"
+   ],
+   "snippets": [
+    "al uses and adjacent residential zones. Comments on this proposal may be submitted by attending the public hearing in person or through submitting comments through an online form at: https://www.kaysvillecity.com/435/Planning-Commission",
+    "Commission will hold a public hearing on Thursday, January 14, 2026, at 7:00 p.m., in the Kaysville City Municipal Building Council Chambers located at 23 East Center Street, Kaysville, to consider proposed amendments to Kaysville City Co",
+    "e webpage). Should you have any questions regarding this proposal you may contact the Kaysville City Community Development office at 801-546-1241. Notice of Special Accommodations (ADA) Kaysville City is dedicated to a policy of non-dis",
+    "cluding the enactment of a new section and amendments to existing sections, as follows: Enact: 17-31-12 - Commercial and Industrial Buffering Standards Amend: 17-17-7 - Health Care District Yard Requirements 17-18",
+    "December 30, 2026 10:30 AM Download Attachments Download Attachments File Name Category Date Added PHN Micro-Commercial & Industrial Buffers 12.30.26.pdf Other 2026/12/30 10:26 AM Show Notice Revision History Notice Rev",
+    "cluding the enactment of a new section and amendments to existing sections, as follows: Enact: 17-31-12 – Commercial and Industrial Buffering Standards Amend: 17-17-7 – Health Care District Yard Requirements 17-18"
+   ],
+   "foundAt": "2026-12-30"
+  },
+  {
+   "id": "bbbbf5d162d73f2c",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Wasatch County Planning Commission",
+   "entity": "Wasatch County",
+   "title": "Wasatch County Planning Commission",
+   "meetingDate": "2027-01-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133391.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1537867.pdf"
+   ],
+   "score": 9,
+   "terms": [
+    "conditional use",
+    "site plan"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Robert Huggins"
+    },
+    {
+     "role": "company",
+     "name": "Wasatch County Administration Building"
+    }
+   ],
+   "sizes": [
+    "8 bed",
+    "1 acre"
+   ],
+   "companies": [
+    "Robert Huggins",
+    "Wasatch County Administration Building"
+   ],
+   "snippets": [
+    "cultural 1 (RA-1) zone. (PLANCUP-RF-26-001; Doug Smith) 2. Porheang Ear, representing Robert Huggins, requests an amendment to the Final Site Plan approval for The Lodge at Stillwater (DEV-7080) to propose a new landscape plan to mitiga",
+    "regular session on Thursday, January 14, 2027 at 6:00 PM in the Council Chambers in the Wasatch County Administration Building, 25 North Main, Heber City, Utah. The public is welcome to attend and participate in this meeting real-time ei",
+    "UP-RF-26-001; Doug Smith) 2. Porheang Ear, representing Robert Huggins, requests an amendment to the Final Site Plan approval for The Lodge at Stillwater (DEV-7080) to propose a new landscape plan to mitigate the remo",
+    "P-RF-26-001) - Doug Smith 2. Porheang Ear, representing Robert Huggins, requests an amendment to the Final Site Plan approval for The Lodge at Stillwater (DEV-7080) to propose a new landscape plan to mitigate the rem"
+   ],
+   "foundAt": "2026-12-30"
+  }
+ ]
+}
