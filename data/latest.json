@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:17:02.891678Z",
+ "updated": "2027-01-01T18:31:58.612082Z",
  "report": {
   "arcgis:utah-county": {
    "items": 0,
@@ -9,7 +9,7 @@
   "pdf:orem": {
    "items": 0,
    "ok": false,
-   "error": "HTTP 404 https://orem.gov/building-permits/ | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permit-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permits-November-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/11/Building-Permit-Octobe"
+   "error": "HTTP 404 https://orem.gov/building-permits/ | HTTP 404 https://orem.gov/wp-content/uploads/2027/01/Building-Permit-December-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2027/01/Building-Permits-December-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permit-Novemb"
   },
   "pdf:riverton": {
    "items": 0,
@@ -29,12 +29,808 @@
    "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1 | blocked or unreachable: https://opendata.utah.gov/api/views.json"
   },
   "pmn": {
-   "items": 60,
+   "items": 15,
    "ok": true
   }
  },
- "newToday": 60,
+ "newToday": 15,
  "items": [
+  {
+   "id": "2e48326e62cd9993",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Millard County Commission",
+   "entity": "Millard County",
+   "title": "Millard County Commission Meeting",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133785.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538399.pdf"
+   ],
+   "score": 6,
+   "terms": [
+    "industrial"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Jaren L. Davis"
+    },
+    {
+     "role": "company",
+     "name": "Farms Property Holdings"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Jaren L. Davis",
+    "Farms Property Holdings"
+   ],
+   "snippets": [
+    "ely 7500 S State Highway 257 (Delta/Deseret) from Agriculture 20 (AG 20) to Heavy Industrial (HI) Disclosure Statements 10:15 A.M. Disclosure Statements Discussion and Possible"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "c20bd89750bbd85d",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Draper",
+   "title": "City Council Agenda",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133815.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538439.pdf",
+    "https://www.utah.gov/pmn/files/1538441.pdf"
+   ],
+   "score": 8,
+   "terms": [
+    "dwelling",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Official Land"
+    },
+    {
+     "role": "company",
+     "name": "Draper Moto United Land"
+    },
+    {
+     "role": "company",
+     "name": "Single-Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Single- Family Residential"
+    }
+   ],
+   "sizes": [
+    "8.75 acres",
+    "0.43 acres",
+    "13.10 acres",
+    "7.71 acres"
+   ],
+   "companies": [
+    "Official Land",
+    "Draper Moto United Land",
+    "Single-Family Residential",
+    "Single- Family Residential"
+   ],
+   "snippets": [
+    "ann DeHaven. 9.d Public Hearing: Ordinances #1755 and #1756 Ordinances amending the Official Land Use Map and Official Zoning Map of Draper City for approximately 13.10 acres of land at approximately 132 W. 13490 South, otherwise know",
+    "oximately 13.10 acres of land at approximately 132 W. 13490 South, otherwise known as the Draper Moto United Land Use Map and Zoning Map Amendments. Staff report by Maryann DeHaven. 9.e Public Hearing: Ordinances #1758 and #1759 Ordi",
+    "property from Residential Medium Density to Business & Light Manufacturing, and from R3 (Single-Family Residential) to CBP (Business/Manufacturing Park), located at Approximately 267 West 11915 South within Draper City, otherwise known as",
+    "the Land Use and Development Code (Title 9) of the Draper City Municipal Code relating to detached accessory dwelling units, political signs, and home-based micro-schools and micro-education entities, otherwise known as",
+    "the Land Use and Development Code (Title 9) of the Draper City Municipal Code relating to detached accessory dwelling units, political signs, and home-based micro-schools and micro- education entities, otherwise known a",
+    "Use and Development Code (Title 9) of the Draper City Municipal Code relating to detached accessory dwelling units, political signs, and home-based micro-schools and micro-education entities, otherwise known as the City",
+    "Use and Development Code (Title 9) of the Draper City Municipal Code relating to detached accessory dwelling units, political signs, and home-based micro-schools and micro- education entities, otherwise known as the Cit"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "39e691e977e80d33",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "White City Council",
+   "entity": "White City",
+   "title": "White City Council Meeting",
+   "meetingDate": "2027-01-07",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133883.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538519.pdf",
+    "https://www.utah.gov/pmn/files/1538521.pdf"
+   ],
+   "score": 8,
+   "terms": [
+    "commercial"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "White City"
+    },
+    {
+     "role": "applicant",
+     "name": "an organization or activity that benefits the"
+    },
+    {
+     "role": "company",
+     "name": "WFWRD Homes"
+    },
+    {
+     "role": "company",
+     "name": "Information WFWRD Services Overview Base Residential"
+    },
+    {
+     "role": "company",
+     "name": "Total Homes"
+    },
+    {
+     "role": "company",
+     "name": "MSD Board Tenative Capital"
+    },
+    {
+     "role": "company",
+     "name": "MSD Staff Post Capital"
+    },
+    {
+     "role": "company",
+     "name": "MSD Board Approve Final Final Capital"
+    },
+    {
+     "role": "company",
+     "name": "MSD Board Approve Final Capital"
+    },
+    {
+     "role": "company",
+     "name": "Municipal Building"
+    },
+    {
+     "role": "company",
+     "name": "Newman Construction"
+    },
+    {
+     "role": "company",
+     "name": "Peony"
+    }
+   ],
+   "sizes": [
+    "75,996 homes",
+    "6 homes"
+   ],
+   "companies": [
+    "White City",
+    "an organization or activity that benefits the",
+    "WFWRD Homes",
+    "Information WFWRD Services Overview Base Residential",
+    "Total Homes",
+    "MSD Board Tenative Capital",
+    "MSD Staff Post Capital",
+    "MSD Board Approve Final Final Capital",
+    "MSD Board Approve Final Capital",
+    "Municipal Building",
+    "Newman Construction",
+    "Peony",
+    "White City Municipal Building",
+    "Peony. Newman Construction"
+   ],
+   "snippets": [
+    "bsite Division of Archives and Records Service 5805 /pmn/sitemap/noticeemail/1133883.html White City White City Council White City Council Meeting White City Council Meeting Subscribe to Public Body General Information Government Type Munic",
+    "idual or institution, whether in financial contributions or by other means, on behalf of an organization or activity that benefits the 18 community. 2.07.203 Definitions The terms defined in this section shall have the following",
+    ",105 7,457 10,242 Containers Delivered per Day 62 59 62 85 Containers Delivered as a % of WFWRD Homes Serviced 9% 10% 9% 12% Total Tons Hauled 5,814 6,173 5,869 7,286 Tons per Container 0.78 0.87 0.79 0.71 1 Does not include leads/supervis",
+    "1,929 172,675 Total Homes Serviced & Cans per Service Area as of Dec 1, 2026 White City Service Area No. of Homes Serviced Trash Cans Combined Recycle Cans Combin",
+    "ts lists/priority January MSD Staff & Board Funding meeting Capital Projects January 27th MSD Board Tenative Capital projects lists to MSD Board March 24th MSD Staff Post Capital Projects Budget Notice and Hearing Date March 31st MSD Board",
+    "l Projects January 27th MSD Board Tenative Capital projects lists to MSD Board March 24th MSD Staff Post Capital Projects Budget Notice and Hearing Date March 31st MSD Board Approve Final Final Capital Projects Budget and Hearing April 28th",
+    "hibited On Public Property, 11.20.050 Parking Prohibited In Specified Areas, 11.20.060 Parking Of Trucks And Commercial Vehicles, 11.20.120 Obstructing Traffic Prohibited, 11.34.020 Duties Of Parents And Guardians, 11.",
+    "ing: \"Gifts\" means anything of value including a loan at a rate that is substantially less than a prevalent commercial rate, compensation for goods or services exceeding fair market value, goods or services provided f"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "cc9db9aec4733adc",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Development Review Committe",
+   "entity": "Orem",
+   "title": "0104.2027 Development Review Committee",
+   "meetingDate": "2027-01-04",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133855.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538491.pdf"
+   ],
+   "score": 13,
+   "terms": [
+    "final plat",
+    "site plan",
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Orem Development"
+    },
+    {
+     "role": "company",
+     "name": "Municipality Entity Orem Public Body Development"
+    }
+   ],
+   "sizes": [
+    "2027 room"
+   ],
+   "companies": [
+    "Orem Development",
+    "Municipality Entity Orem Public Body Development",
+    "Type Municipality Entity Orem Public Body Development"
+   ],
+   "snippets": [
+    "bsite Division of Archives and Records Service 7669 /pmn/sitemap/noticeemail/1133855.html Orem Development Review Committe 0104.2027 Development Review Committee 0104.2027 Development Review Committee Subscribe to Public Body General Inform",
+    "Development Review Committee Subscribe to Public Body General Information Government Type Municipality Entity Orem Public Body Development Review Committe Notice Information Add Notice to Calendar Notice Title 0104.2027 Development Review C",
+    "AM Description/Agenda 1. Administrative Site Plan - Lumen P.099017 - Located generally at 661 E 445 South 2. Final Plat - Payan Deep Lot Subdivision - Located generally at 440 N 300 West 3. Site Plan - Cole West Univer",
+    "Notice Type(s) Meeting Event Start Date & Time January 4, 2027 11:00 AM Description/Agenda 1. Administrative Site Plan - Lumen P.099017 - Located generally at 661 E 445 South 2. Final Plat - Payan Deep Lot Subdivision",
+    "ally at 661 E 445 South 2. Final Plat - Payan Deep Lot Subdivision - Located generally at 440 N 300 West 3. Site Plan - Cole West University Parkway - Located generally at 355 W University Parkway 4. Minutes - Approva",
+    "inistrative Site Plan - Lumen P.099017 - Located generally at 661 E 445 South 2. Final Plat - Payan Deep Lot Subdivision - Located generally at 440 N 300 West 3. Site Plan - Cole West University Parkway - Located gener"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "d31d931e70775f22",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Development Review Committe",
+   "entity": "Orem",
+   "title": "12.28.2026 Development Review Committee",
+   "meetingDate": "2026-12-28",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133851.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538485.pdf",
+    "https://www.utah.gov/pmn/files/1538487.pdf"
+   ],
+   "score": 10,
+   "terms": [
+    "multi-family",
+    "site plan"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Orem Development"
+    },
+    {
+     "role": "company",
+     "name": "Municipality Entity Orem Public Body Development"
+    }
+   ],
+   "sizes": [
+    "2026 room"
+   ],
+   "companies": [
+    "Orem Development",
+    "Municipality Entity Orem Public Body Development",
+    "Type Municipality Entity Orem Public Body Development"
+   ],
+   "snippets": [
+    "bsite Division of Archives and Records Service 7669 /pmn/sitemap/noticeemail/1133851.html Orem Development Review Committe 12.28.2026 Development Review Committee 12.28.2026 Development Review Committee Subscribe to Public Body General Info",
+    "Development Review Committee Subscribe to Public Body General Information Government Type Municipality Entity Orem Public Body Development Review Committe Notice Information Add Notice to Calendar Notice Title 12.28.2026 Development Review",
+    "December 28th, 2026 The following items are detailed in these minutes: 1. Site Plan – Orem Art Lofts, multi-family project located at approximately 841 S. State Street in the C-2 Zone. 2. Site Plan – Cole West",
+    "and Associate Planners Grace Bjarnson, Rebecca Gourley, and Emma Tenney. 1. Site Plan - Orem Art Lofts, multi-family project located at approximately 841 S. State Street in the C-2 Zone. Jared Hall introduced thi",
+    "iew Committee Notice Type(s) Meeting Event Start Date & Time December 28, 2026 11:00 AM Description/Agenda 1. Site Plan - Orem Art Lofts - Located generally at 841 S State Street 2. Site Plan - Cole West University Park",
+    "2026 11:00 AM Description/Agenda 1. Site Plan - Orem Art Lofts - Located generally at 841 S State Street 2. Site Plan - Cole West University Parkway - Located generally at 355 W University Parkway 3. Administrative Si"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "b971e48dcaf1dd17",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "St. George",
+   "title": "City Council Regular Meeting Agenda",
+   "meetingDate": "2027-01-07",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133833.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538459.pdf"
+   ],
+   "score": 19,
+   "terms": [
+    "commercial",
+    "lots",
+    "multifamily",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Grass Creek Construction"
+    },
+    {
+     "role": "company",
+     "name": "Planned Development Residential"
+    },
+    {
+     "role": "company",
+     "name": "Desert Canyons Development"
+    },
+    {
+     "role": "company",
+     "name": "Paseo Planned Development"
+    },
+    {
+     "role": "company",
+     "name": "Paseo Commercial Development"
+    },
+    {
+     "role": "company",
+     "name": "Atkinville Interchange Area Zone Planned Development"
+    }
+   ],
+   "sizes": [
+    "81 acres",
+    "37 unit",
+    "10,000 sq ft",
+    "232 acres",
+    "272 acres",
+    "0.54 acres"
+   ],
+   "companies": [
+    "Grass Creek Construction",
+    "Planned Development Residential",
+    "Desert Canyons Development",
+    "Paseo Planned Development",
+    "Paseo Commercial Development",
+    "Atkinville Interchange Area Zone Planned Development",
+    "Planned Development"
+   ],
+   "snippets": [
+    "ion obligation. Staff recommends approval. b. Consider approval of a change order with Grass Creek Construction for the Police Campus Project. Background and Recommendation: This item is for a change order to the contract with Grass C",
+    "ing the City Zoning Map by changing the zone from RCC (Residential Central City) to PD-R (Planned Development Residential) on approximately .81 acres generally located at 440 North 300 West. (Case No. 2026-ZC-022 - Dove Center) Backgroun",
+    "d in favor of the project. 8. Consider approval of Ordinance No. 2027-005 to amend the Desert Canyons Development Agreement by amending the definitions section, paragraph 7.5.1, Table 3.2, and Exhibit 'D'. (Case No. 2026-DAA-002 - Desert",
+    "ic comments were received. 9. Consider approval of Ordinance No. 2027-006 amending the Paseo Planned Development Commercial zone on approximately 0.54 acres located east of 3000 East and south of Merrill Road. (Case No. 2026-PDA-026 - Zi",
+    "k St. George Paseo) Background and Recommendation: The proposal is for new bank at the Paseo Commercial Development. The underlying general plan is COM (Commercial). At their meeting held on December 8, 2026, the Planning Commission hel",
+    "de at the public hearing. 11. Consider approval of Ordinance No. 2027-008 amending the Atkinville Interchange Area Zone Planned Development Commercial zone on approximately 1.25 acres located west of Pioneer Road and north of Sun River P",
+    "ments were received. 9. Consider approval of Ordinance No. 2027-006 amending the Paseo Planned Development Commercial zone on approximately 0.54 acres located east of 3000 East and south of Merrill Road. (Case No. 202",
+    "26 - Zions Bank St. George Paseo) Background and Recommendation: The proposal is for new bank at the Paseo Commercial Development. The underlying general plan is COM (Commercial). At their meeting held on December 8,",
+    "ation: The proposal is for new bank at the Paseo Commercial Development. The underlying general plan is COM (Commercial). At their meeting held on December 8, 2026, the Planning Commission held a public hearing. The Pla",
+    "10. Consider approval of Ordinance No. 2027-007 amending the Fields at Mall Drive PD-C (Planned Development Commercial) zone plan on approximately 0.96 acres generally located north of Mall Drive and west of 2780 East."
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "b76c17613eafe8c2",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Ogden",
+   "title": "Meeting Agenda",
+   "meetingDate": "2027-01-06",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133801.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538417.pdf"
+   ],
+   "score": 19,
+   "terms": [
+    "conditional use",
+    "condominium",
+    "dwelling",
+    "mixed-use",
+    "site plan",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Municipal Building"
+    },
+    {
+     "role": "company",
+     "name": "Downtown Design"
+    },
+    {
+     "role": "company",
+     "name": "Preliminary Group"
+    }
+   ],
+   "sizes": [
+    "30 dwelling units"
+   ],
+   "companies": [
+    "Municipal Building",
+    "Downtown Design",
+    "Preliminary Group"
+   ],
+   "snippets": [
+    "Commission members are invited to attend a work session field trip which will leave the Municipal Building parking lot at 4:00p.m. The following items will be discussed during the work session as well as in the regular meeting. However, f",
+    "2026, December 16, 2026 b. Condominium Plat, Midtown Village mixed-use building 3. Downtown Design Standards Exception, DaVinci Academy Entrance Addition, 215 22nd St 4. Conditional Use Permit, Hazardous material storage,",
+    "nd St 4. Conditional Use Permit, Hazardous material storage, 760 W Exchange Rd 5. Preliminary Group Dwelling, Cooperstowne Townhomes, 30 dwelling units, 1514 N Washington Blvd 6. Conditional Use Permit Amendment and Site Plan",
+    "perstowne Townhomes, 30 dwelling units, 1514 N Washington Blvd 6. Conditional Use Permit Amendment and Site Plan Review, McKay Dee Hospital Emergency Department Expansion, 4401 Harrison Blvd 7. Public"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "b88f6da49c1a7f7a",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Bountiful",
+   "title": "Planning Commission Agenda",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133837.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538463.pdf"
+   ],
+   "score": 13,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "final plat",
+    "phase",
+    "pud",
+    "site plan"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "s - November 17, 2026 o Review and Action 3. Preliminary and Final Plat Review - Renaissance Towne Centre Commercial PUD Phase 1, Plat 2, Amendment 1 at 1512 South Renaissance Towne Drive o Review and Recommendation",
+    "d Election of Vice-Chair 2. Meeting Minutes - November 17, 2026 o Review and Action 3. Preliminary and Final Plat Review - Renaissance Towne Centre Commercial PUD Phase 1, Plat 2, Amendment 1 at 1512 South Renaiss",
+    "ter Street Lofts at 92 West Center Street o Review, Public Hearing, and Action 5. Final Architectural and Site Plan Review - Center Street Lofts at 92 West Center Street o Review and Recommendation to the City Counc"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "181bda5c8e42ec82",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Eagle Mountain",
+   "title": "Public Meeting",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133823.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538449.pdf"
+   ],
+   "score": 4,
+   "terms": [
+    "phase",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "project proposal, or financing proposal related to the development of land owned by the state or a political subdivision; and/or the deployment of security personnel, devices, or systems, pursuant to Section 52-4-205(1)",
+    "project proposal, or financing proposal related to the development of land owned by the state or a political subdivision; and/or the deployment of security personnel, devices, or systems, pursuant to Section 52-4-205(1"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "f3aa01274cb1c882",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Fruit Heights Board/Committee",
+   "title": "City Council Meeting 1.5.27 Work Session 6 pm Regular Meeting @ 7 pm",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133871.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538511.pdf"
+   ],
+   "score": 8,
+   "terms": [
+    "church",
+    "commercial",
+    "multi-family"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Multi-Family Residential"
+    }
+   ],
+   "sizes": [
+    "0.701 acres",
+    "0.255 acres"
+   ],
+   "companies": [
+    "Multi-Family Residential"
+   ],
+   "snippets": [
+    "mily Residential) and approximately 0.255 acres from C-2 (Commercial) to R-3 (Multi-Family Residential). Properties located at 1207 South Main Street (Tabled on 8.4.26) 8.2 LRB Cemetery Financial Proposal (Tabled on 8.18.26)",
+    "(Residential-Suburban) to R-3 (Multi-Family Residential) and approximately 0.255 acres from C-2 (Commercial) to R-3 (Multi-Family Residential). Properties located at 1207 South Main Street (Tabled on 8.4.26)",
+    "(Residential-Suburban) to R-3 (Multi-Family Residential) and approximately 0.255 acres from C-2 (Commercial) to R-3 (Multi-Family Residential). Properties located at 1207 South Main Street (Tabled on 8.4.26",
+    "be dropped indefinitely. 8.1 Rezone approximately 0.701 acres from R-S-12 (Residential-Suburban) to R-3 (Multi-Family Residential) and approximately 0.255 acres from C-2 (Commercial) to R-3 (Multi-Family",
+    "an) to R-3 (Multi-Family Residential) and approximately 0.255 acres from C-2 (Commercial) to R-3 (Multi-Family Residential). Properties located at 1207 South Main Street (Tabled on 8.4.26) 8.2 LRB Cemetery"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "1d49b6fe585e129c",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Orem",
+   "title": "01.06.2027 Planning Commission",
+   "meetingDate": "2027-01-06",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133861.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538499.pdf",
+    "https://www.utah.gov/pmn/files/1538501.pdf"
+   ],
+   "score": 10,
+   "terms": [
+    "plat amendment",
+    "preliminary plat",
+    "site plan",
+    "subdivision"
+   ],
+   "parties": [],
+   "sizes": [],
+   "companies": [],
+   "snippets": [
+    "Commission Meeting 4. ACTION ITEMS 4.1 Election of Planning Commission Chair and Vice Chair for 2027 4.2 Preliminary Plat - Payan Deep Lot Subdivision - Located generally at 440 N 300 West 4.3 Site Plan - Cole Wes",
+    "4. ACTION ITEMS 4.1 Election of Planning Commission Chair and Vice Chair for 2027 4.2 Preliminary Plat - Payan Deep Lot Subdivision - Located generally at 440 N 300 West 4.3 Site Pl",
+    "Chair for 2027 4.2 Preliminary Plat - Payan Deep Lot Subdivision - Located generally at 440 N 300 West 4.3 Site Plan - Cole West University Parkway - Located generally at 355 W University Parkway 4.4 Amended Site Pl",
+    "t 4.3 Site Plan - Cole West University Parkway - Located generally at 355 W University Parkway 4.4 Amended Site Plan - Sierra and HomeGoods Renovations at University Crossing - Located generally at 336 E University P"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "ec63169d635ca616",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "Santaquin",
+   "title": "Santaquin City Council Regular Meeting",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133869.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538509.pdf"
+   ],
+   "score": 32,
+   "terms": [
+    "clinic",
+    "commercial",
+    "conditional use",
+    "hotel",
+    "industrial",
+    "lots",
+    "master plan",
+    "medical",
+    "multi-family",
+    "phase",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "calling"
+    },
+    {
+     "role": "applicant",
+     "name": "Franchisee under this Agreement. 5"
+    },
+    {
+     "role": "applicant",
+     "name": "a third party"
+    },
+    {
+     "role": "company",
+     "name": "Commerce Report Building"
+    },
+    {
+     "role": "company",
+     "name": "Rec Building"
+    },
+    {
+     "role": "company",
+     "name": "ISRAEL GONZALEZ DBA IGN SERVICES"
+    },
+    {
+     "role": "company",
+     "name": "W-New Rec Building"
+    },
+    {
+     "role": "company",
+     "name": "Epic Engineering"
+    },
+    {
+     "role": "company",
+     "name": "ACCOUNTS RECEIVABLE FORENSIC NURSING SERVICES LLC"
+    },
+    {
+     "role": "company",
+     "name": "Recreation Building"
+    },
+    {
+     "role": "company",
+     "name": "SHIELD-SAFETY UT LLC"
+    },
+    {
+     "role": "company",
+     "name": "DBA LIFT AND LEVEL CONCRETE LLC"
+    }
+   ],
+   "sizes": [
+    "3 acres",
+    "10 acres"
+   ],
+   "companies": [
+    "calling",
+    "Franchisee under this Agreement. 5",
+    "a third party",
+    "Commerce Report Building",
+    "Rec Building",
+    "ISRAEL GONZALEZ DBA IGN SERVICES",
+    "W-New Rec Building",
+    "Epic Engineering",
+    "ACCOUNTS RECEIVABLE FORENSIC NURSING SERVICES LLC",
+    "Recreation Building",
+    "SHIELD-SAFETY UT LLC",
+    "DBA LIFT AND LEVEL CONCRETE LLC",
+    "ANTONIO ISRAEL GONZALEZ DBA IGN SERVICES. LLC",
+    "PALMER DBA LIFT AND LEVEL CONCRETE LLC",
+    "REPLACE TRILOGY MEDWASTE WEST LLC",
+    "WHITESTAR HOMES LLC",
+    "ACCOUNTS RECEIVABLE WHITESTAR HOMES LLC",
+    "Archetype Group",
+    "Adobe Inc",
+    "South Recreation Building",
+    "North Building",
+    "South Building",
+    "North Recreation Building",
+    "RAP TAX South Building",
+    "Santaquin City Engineering"
+   ],
+   "snippets": [
+    "the State of Utah's Public Notice Website . A copy of the notice may also be requested by calling (801)754-1904. By: ________________________________ Stephanie Christensen, City Recorder Notice of Special Accommodations (ADA) If you are pl",
+    "d against the indemnified party by a competent tribunal in any legal proceeding filed by a third party for property damage, personal injury, or death to the extent caused by the negligence, gross negligence or willful misconduct of Franc",
+    "ustice Court 1042310 - PROFESSIONAL & TECHNICAL AKON, LLC 12/17/2026 $194.34 Shipping for Rec Building Curtain 6640720 - RAP TAX EXPENSE AMES, PAT 12/17/2026 $19.54 Refund: 505806 - AMES, PAT 5113110 - ACCOUNTS RECEIVABLE ANTONIO ISRAEL GON",
+    "S, PAT 12/17/2026 $19.54 Refund: 505806 - AMES, PAT 5113110 - ACCOUNTS RECEIVABLE ANTONIO ISRAEL GONZALEZ DBA IGN SERVICES. LLC 12/31/2026 $1,596.00 Interpreter Services - July - Dec 2026 1042310 - PROFESSIONAL & TECHNICAL AT&T MOBILITY 12/",
+    "3.83 1205 N Center 1051270 - UTILITIES ENBRIDGE GAS UT WY ID 12/31/2026 $132.60 198 S 400 W-New Rec Building 1051270 - UTILITIES $5,428.12 EPIC ENGINEERING 12/17/2026 $288.00 Epic Engineering Testing for Cortland Townhomes 1022451-011.01 -",
+    "400 W-New Rec Building 1051270 - UTILITIES $5,428.12 EPIC ENGINEERING 12/17/2026 $288.00 Epic Engineering Testing for Cortland Townhomes 1022451-011.01 - (INSP&TESTING)Cortland Park Phase A EPIC ENGINEERING 12/17/2026 $898.00 Epic Engineer",
+    "ee shall at all times have in full force and effect a policy of liability insurance in the minimum amount of commercial general liability of $1,000,000 per occurrence and $2,000.0000 commercial general liability in the",
+    "nsurance in the minimum amount of commercial general liability of $1,000,000 per occurrence and $2,000.0000 commercial general liability in the aggregate, including$500,000.00 for property damage per occurrence., stat",
+    "g of Trench Sub-section C. Laying of Conduit Sub-section D. Bedding DIVISION 18: RESIDENTIAL & SMALL COMMERCIAL PUMP SYSTEMS Section 18.01 GENERAL ..............................................................",
+    "November Luncheon 1043240 - SUPPLIES ZIONS BANK-SANTAQUIN-CC 12/18/2026 $147.27 Holiday Inn Exp Brigham City- Hotel for Jason Bond for 2026 Fall UCMA Conference 1043230 - EDUCATION, TRAINING & TRAVEL ZIONS BANK-SANTAQUIN"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "ae88364c39269eb0",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning and Zoning Commission",
+   "entity": "Murray",
+   "title": "January 7, 2027 Murray City Planning Commission Notice of Meeting and Agenda",
+   "meetingDate": "2027-01-07",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133811.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538435.pdf"
+   ],
+   "score": 5,
+   "terms": [
+    "subdivision"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "B&B Carwash Residential"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "B&B Carwash Residential"
+   ],
+   "snippets": [
+    "tes a. December 3, 2026 2. Conflict(s) of interest 3. Approval of Findings of Fact a. B&B Carwash Residential - CUP MAJOR HOME OCCUPATION REVIEW(S)-ADMINISTRATIVE ACTION 4. Juandy Man Project #26-112 548 W 5900 S Request for approva",
+    "6-112 548 W 5900 S Request for approval to operate a handyman services from a residence in the R-1-8 zone. SUBDIVISION REVIEW(S)-ADMINISTRATIVE ACTION 5. Browns Flag Lot Project #26-111 5615 S 700 W Request for app",
+    "112 548 W 5900 S Request for approval to operate a handyman services from a residence in the R-1-8 zone. SUBDIVISION REVIEW(S)-ADMINISTRATIVE ACTION 5. Browns Flag Lot"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "401f7c2ddea7359a",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Planning Commission",
+   "entity": "Pleasant Grove",
+   "title": "Planning Commission Public Hearing Notice",
+   "meetingDate": "2027-01-14",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133777.html",
+   "files": [],
+   "score": 4,
+   "terms": [
+    "conditional use"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Court Building"
+    }
+   ],
+   "sizes": [],
+   "companies": [
+    "Court Building",
+    "Community Development"
+   ],
+   "snippets": [
+    "aring on Thursday, January 14, 2027, at 7:00 p.m. in the Community Room at the Police and Court Building located at 108 S 100 East, Pleasant Grove, Utah, FOR THE FOLLOWING: Public Hearing: Conditional Use Permit - Located at 1366 W 50 N",
+    "ice and Court Building located at 108 S 100 East, Pleasant Grove, Utah, FOR THE FOLLOWING: Public Hearing: Conditional Use Permit - Located at 1366 W 50 N (Sam White's Lane Neighborhood) Public Hearing to consider t",
+    "t 1366 W 50 N (Sam White's Lane Neighborhood) Public Hearing to consider the request of Kaylyn Brewer for a Conditional Use Permit for a major home occupation at 1366 W 50 N in The Grove Mixed Housing Subdistrict. (Adm"
+   ],
+   "foundAt": "2027-01-01"
+  },
+  {
+   "id": "243bb0532ca35b94",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "Leeds Planning Commission",
+   "entity": "Leeds Board/Committee",
+   "title": "2027.01.06 Leeds Planning Commission Meeting",
+   "meetingDate": "2027-01-06",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133783.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538389.pdf",
+    "https://www.utah.gov/pmn/files/1538391.pdf",
+    "https://www.utah.gov/pmn/files/1538393.pdf"
+   ],
+   "score": 28,
+   "terms": [
+    "commercial",
+    "conditional use",
+    "final plat",
+    "hotel",
+    "lots",
+    "plat amendment",
+    "preliminary plat",
+    "site plan",
+    "subdivision",
+    "units"
+   ],
+   "parties": [
+    {
+     "role": "applicant",
+     "name": "Persons"
+    },
+    {
+     "role": "company",
+     "name": "Leeds Land"
+    },
+    {
+     "role": "company",
+     "name": "Sunrise Engineering"
+    }
+   ],
+   "sizes": [
+    "2.01 acres",
+    "35 acres",
+    "14 lots",
+    "25 lot",
+    "25 lots",
+    "11 lots"
+   ],
+   "companies": [
+    "Persons",
+    "Leeds Land",
+    "Sunrise Engineering"
+   ],
+   "snippets": [
+    "able accommodation for persons needing assistance to participate in this public meeting. Persons requesting assistance are asked to call the Leeds Town Hall at 435-879-2447 at least 24 hours prior to the meeting. The Town of Leeds is an e",
+    "is the fourth working session dedicated to finalizing the document for Chapter 24 of the Leeds Land Use. All previously requested changes and correctios have been incorporated into an updated draft. The document must undergo formal legal",
+    "d. If this resort is held to the same standard that our property was by Joe Phillips of Sunrise Engineering, then it would not have been approved. As of 2025 we have a new Hillside Ordinance with a method of slope calculation. You shou",
+    "eakfast b. Tabled Item: Zone Change on Parcel L-78-D-1 for Brian Hansen from Residential Rural 20(R-R-20) to Commercial (C) on approximately 2.01 acres 8. Staff Reports 9. Adjournment The Town of Leeds will provi",
+    "eakfast b. Tabled Item: Zone Change on Parcel L-78-D-1 for Brian Hansen from Residential Rural 20(R-R-20) to Commercial (C) on approximately 2.01 acres 8. Staff Reports 9. Adjournment The Town of Leeds will prov",
+    "IE SULLIVAN X COMMISSIONER: ALAN ROBERTS X 6. Public Hearing – Zone Change from R-R-20 to Commercial Hansen Residence Motion to go into public hearing made by Commissioner Sullivan, 2nd by Commissio",
+    "d always not good for Leeds. I believe this proposed zoning change presents an opportunity for responsible commercial development that could contribute to the local economy, support business growth, and provide addit"
+   ],
+   "foundAt": "2027-01-01"
+  },
   {
    "id": "715e3ffb0bade474",
    "source": "pmn",
@@ -39891,1063 +40687,6 @@
     "FORM & SAFETY EQUIPMENT CITY PAYS ALL OR PART PAID VACATION MINIMUM REQUIREMENTS: U.S. CITIZENSHIP; HIGH SCHOOL DIPLOMA, GED OR EQUIVALENT; ENGLISH PROFICIENT; CDL LICENSE; PRE-EMPLOYMENT MEDICAL EVALUATION; PASS A"
    ],
    "foundAt": "2026-11-17"
-  },
-  {
-   "id": "82a0c50eb92c218a",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Providence City Council",
-   "entity": "Providence",
-   "title": "Agenda 11-18-26",
-   "meetingDate": "2026-11-18",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123509.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517055.pdf"
-   ],
-   "score": 8,
-   "terms": [
-    "office building"
-   ],
-   "parties": [
-    {
-     "role": "applicant",
-     "name": "Providence City Manager and"
-    },
-    {
-     "role": "company",
-     "name": "PM Providence City Office Building"
-    },
-    {
-     "role": "company",
-     "name": "AmSource Flex Building"
-    }
-   ],
-   "sizes": [],
-   "companies": [
-    "Providence City Manager and",
-    "PM Providence City Office Building",
-    "AmSource Flex Building",
-    "Meetings Act. The Providence City Office Building"
-   ],
-   "snippets": [
-    "dencecityutah@gmail.com, and by text 435-752-9441. Staff Reports: Items presented by Providence City Manager and/or Staff will be presented as information only. Executive Session Notice: The Providence City Council may enter in",
-    "reements, Contracts, Bid Awards: None Plans and Other Business: Item No. 5 AmSource Flex Building Updated Condition Request/Approval: City Council will review, discuss and may take action on a request from AmSource and the Ci",
-    "ption/Agenda PROVIDENCE CITY COUNCIL MEETING AGENDA Wednesday November 18th, 2026, 6:00 PM Providence City Office Building, 164 North Gateway Drive, Providence UT Comments: The City Council accepts comments: in-pe",
-    "be in accordance with Utah Code Ann. §§ 52-4-207 et. seq., Open and Public Meetings Act. The Providence City Office Building, 164 N. Gateway Dr. is the anchor location; if otherwise determined by the Mayor in accordance",
-    "CITY PROVIDENCE CITY COUNCIL MEETING AGENDA Wednesday November 18th, 2026, 6:00 PM Providence City Office Building, 164 North Gateway Drive, Providence UT Comments: The City Council accepts comments: in-pe",
-    "e in accordance with Utah Code Ann. §§ 52 -4-207 et. seq., Open and Public Meetings Act. The Providence City Office Building, 164 N. Gateway Dr. is the anchor location; if otherwise determined by the Mayor in accordanc"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "94666349b6f8f496",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Kearns Council",
-   "entity": "Kearns",
-   "title": "Kearns City Council Special Meeting",
-   "meetingDate": "2026-11-16",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123447.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1516985.pdf",
-    "https://www.utah.gov/pmn/files/1516987.pdf"
-   ],
-   "score": 3,
-   "terms": [
-    "subdivision"
-   ],
-   "parties": [],
-   "sizes": [],
-   "companies": [],
-   "snippets": [
-    "OR THE CITY OF KEARNS RECITALS WHEREAS, the City of Kearns (“ Kearns”) is a municipality and political subdivision of the state of Utah; and WHEREAS, the Kearns City Council (“Council”) is authorized under Sec"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "360ad391dd9dc005",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Planning and Zoning Commission",
-   "entity": "Sevier County",
-   "title": "Work Session",
-   "meetingDate": "2026-12-02",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123649.html",
-   "files": [],
-   "score": 5,
-   "terms": [
-    "data center"
-   ],
-   "parties": [
-    {
-     "role": "company",
-     "name": "Sevier County Administration Building"
-    }
-   ],
-   "sizes": [],
-   "companies": [
-    "Sevier County Administration Building"
-   ],
-   "snippets": [
-    "a work session Wednesday, December 2, 2026 at 6:00 p.m. in the Commission Chambers of the Sevier County Administration Building, 250 North Main Street, Richfield, to review the first draft of the Data Center Ordinance. Published in the R",
-    "the Sevier County Administration Building, 250 North Main Street, Richfield, to review the first draft of the Data Center Ordinance. Published in the Richfield Reaper November 25th and December 1, 2026 Notice of Speci"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "b1ff1b144c89a5cb",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "City Council",
-   "entity": "Farr West",
-   "title": "City Council Meeting",
-   "meetingDate": "2026-11-19",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123691.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517431.pdf"
-   ],
-   "score": 6,
-   "terms": [
-    "site plan",
-    "subdivision"
-   ],
-   "parties": [],
-   "sizes": [],
-   "companies": [],
-   "snippets": [
-    "der approval of bills dated November 18, 2026 4. Business Items a. Consideration of the Longhorn Steakhouse site plan located on lot 10 of the Farr West Landing Subdivision b. Consideration of the Olive Garden site pl",
-    "khouse site plan located on lot 10 of the Farr West Landing Subdivision b. Consideration of the Olive Garden site plan located on lot 11 of the Farr West Landing Subdivision c. Consideration of Resolution No. 2026-10,",
-    "sider approval of bills dated November 18, 2026 4. Business Items a. Consideration of the Longhorn Steakhouse site plan located on lot 10 of the Farr West Landing Subdivision b. Consideration of the Olive Garden site pla",
-    "akhouse site plan located on lot 10 of the Farr West Landing Subdivision b. Consideration of the Olive Garden site plan located on lot 11 of the Farr West Landing Subdivision c. Consideration of Resolution No. 2026-10, d"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "112f3adcd7fbe4d4",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "City Council",
-   "entity": "Enoch",
-   "title": "Enoch City Council Meeting",
-   "meetingDate": "2026-11-18",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123689.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517427.pdf",
-    "https://www.utah.gov/pmn/files/1517429.pdf"
-   ],
-   "score": 18,
-   "terms": [
-    "commercial",
-    "dwelling",
-    "final plat",
-    "lots",
-    "school",
-    "subdivision",
-    "units"
-   ],
-   "parties": [
-    {
-     "role": "petitioner",
-     "name": "Enoch City Staff ACTION REQUESTED BY PETITIONER"
-    },
-    {
-     "role": "petitioner",
-     "name": "Consider"
-    },
-    {
-     "role": "applicant",
-     "name": "PETITIONER"
-    },
-    {
-     "role": "company",
-     "name": "Enoch City Engineering"
-    },
-    {
-     "role": "company",
-     "name": "Pidding LLC"
-    },
-    {
-     "role": "company",
-     "name": "Pidding Development"
-    },
-    {
-     "role": "company",
-     "name": "Sunrise Engineering"
-    },
-    {
-     "role": "company",
-     "name": "Iron County Economic Development"
-    }
-   ],
-   "sizes": [
-    "677.34 acres",
-    "11,000 square feet",
-    "300 acre",
-    "1,500 acre",
-    "43 acres",
-    "40 acres"
-   ],
-   "companies": [
-    "Enoch City Staff ACTION REQUESTED BY PETITIONER",
-    "Consider",
-    "PETITIONER",
-    "Enoch City Engineering",
-    "Pidding LLC",
-    "Pidding Development",
-    "Sunrise Engineering",
-    "Iron County Economic Development",
-    "THE ANNEXATION PETITION OF PIDDING LLC"
-   ],
-   "snippets": [
-    "vember 18, 2026 PETITIONER: Enoch City Staff ACTION REQUESTED BY PETITIONER: Consider approval of an amendment to Section 9.C of the Enoch City Code establishing a fee for locating private sewer",
-    "Code Section 9. C Wastewater Fees FOR CONSIDERATION ON: November 18, 2026 PETITIONER: Enoch City Staff ACTION REQUESTED BY PETITIONER: Consider approval of an amendment to Section 9.C of the Enoch Ci",
-    "cil Member Harris moved to approve Ordinance No. 2026-11-06-A, The Annexation Petition of Pidding LLC. Council Member Miner seconded. Roll call vote: Council Member Stoor, yay; Council Member Harris, yay; Council Member Ley, yay; Council M",
-    "Member Miner moved to adopt Resolution No. 2026-11-04-C, a development agreement for the Pidding Development, with the changes discussed. The motion was seconded by Council Member Harris. Roll call vote: Council Member Stoor, Yay; Council",
-    "minder on the prior agenda. Council Member Miner. Council Member Miner reported that the Iron County Economic Development Advisory Board allocated $80,000 (up from $60,000) in small business grants to six businesses, pending county commi",
-    "r bonding and insurance requirements. 9.C Wastewater Monthly User Fee: Class I Residential $29.00 Commercial $43.00 Residential Connection Outside city limits $36.00 RV Parks $25 up to 5 connections and $7 pe",
-    "that the park, about 43 acres, was sized to accommodate a drainage basin on its east finger for the adjacent commercial area. The developer will coordinate the location with the city, and impact fees on homes will stil",
-    "was excited about the project, including about 40 acres for a park and sports complex and the potential for commercial property and sales tax. He expressed reservations about the price the city is paying for the well,",
-    "iting the tier to lots of 11,000 square feet or smaller, accepting only senior water rights, and requiring a final plat acknowledgment. The Council spent considerable time on the secondary water exception, which would n"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "3bb51cf3d577c140",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "City Council",
-   "entity": "Cedar City Entity Website www.cedarcity.org",
-   "title": "CITY COUNCIL WORK MEETING",
-   "meetingDate": "2026-11-18",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123673.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517397.pdf"
-   ],
-   "score": 9,
-   "terms": [
-    "subdivision"
-   ],
-   "parties": [
-    {
-     "role": "company",
-     "name": "IMPAC Theatre Company"
-    },
-    {
-     "role": "company",
-     "name": "Cedar City Corporation"
-    },
-    {
-     "role": "company",
-     "name": "Ray City Recorder Cedar City Corporation"
-    }
-   ],
-   "sizes": [
-    "6339 lot"
-   ],
-   "companies": [
-    "IMPAC Theatre Company",
-    "Cedar City Corporation",
-    "Ray City Recorder Cedar City Corporation"
-   ],
-   "snippets": [
-    "II. Agenda Order Approval III. Business Agenda Public 1. Consider contract with IMPAC Theatre Company for Downtown Lighting Ceremony. Randall McUne / Brandon Burk Staff 2. Consider purchase of snowplow in the amount of $136,1",
-    "Amber Ray City Recorder Notice of Special Accommodations (ADA) Cedar City Corporation does not discriminate on the basis of race, color, national origin, sex, religion, age or disability in employment or the provi",
-    "ntered into on the ____ day of ______________, 2026, by and between Cedar City Corporation, a Utah political subdivision and municipal corporation, hereinafter referred to as “City”; and IMPAC Theatre Company , a Utah"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "c39eb527467ad237",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "City Council",
-   "entity": "Cedar City Entity Website www.cedarcity.org",
-   "title": "City Council Action Meeting",
-   "meetingDate": "2026-11-18",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123669.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517393.pdf"
-   ],
-   "score": 28,
-   "terms": [
-    "apartment",
-    "church",
-    "commercial",
-    "industrial",
-    "lots",
-    "master plan",
-    "medical",
-    "mixed use",
-    "phase",
-    "pud",
-    "school",
-    "subdivision"
-   ],
-   "parties": [
-    {
-     "role": "company",
-     "name": "Cedar City Corporation"
-    },
-    {
-     "role": "company",
-     "name": "Ray City Recorder Cedar City Corporation"
-    },
-    {
-     "role": "company",
-     "name": "Stratum Real Estate Group"
-    },
-    {
-     "role": "company",
-     "name": "Rock Solid Builders"
-    },
-    {
-     "role": "company",
-     "name": "HEI Security LLC"
-    },
-    {
-     "role": "company",
-     "name": "Matrix Consulting Group"
-    },
-    {
-     "role": "company",
-     "name": "Leavitt Group"
-    },
-    {
-     "role": "company",
-     "name": "TEUTONIC HOLDINGS LLC TEUTONIC HOLDINGS LLC"
-    },
-    {
-     "role": "company",
-     "name": "AIRPORT ONE LLC"
-    },
-    {
-     "role": "company",
-     "name": "Number TEUTONIC HOLDINGS LLC"
-    },
-    {
-     "role": "company",
-     "name": "TEUTONIC HOLDINGS LLC TEUTONIC HOLOINGS LLC"
-    },
-    {
-     "role": "company",
-     "name": "IC HOLDINGS LLC TEUTONIC HOLDINGS LLC"
-    }
-   ],
-   "sizes": [
-    "18 lots"
-   ],
-   "companies": [
-    "Cedar City Corporation",
-    "Ray City Recorder Cedar City Corporation",
-    "Stratum Real Estate Group",
-    "Rock Solid Builders",
-    "HEI Security LLC",
-    "Matrix Consulting Group",
-    "Leavitt Group",
-    "TEUTONIC HOLDINGS LLC TEUTONIC HOLDINGS LLC",
-    "AIRPORT ONE LLC",
-    "Number TEUTONIC HOLDINGS LLC",
-    "TEUTONIC HOLDINGS LLC TEUTONIC HOLOINGS LLC",
-    "IC HOLDINGS LLC TEUTONIC HOLDINGS LLC",
-    "Number TEUTONIC HOLDINGS LLC TEUTONIC HOLDINGS LLC",
-    "TEUTONIC HOLOINGS LLC",
-    "GS LLC TEUTONIC HOLDINGS LLC",
-    "TEUTONIC HOLDINGS LLC",
-    "INNTELEX LLC",
-    "MICROMARKETING LLC MICROMARXETING LLC MICROMARKEIING LLC",
-    "IARKETING LLC MICROMARKETING LLC",
-    "PLAYAWAY PRODUCTS LLC",
-    "RHINEHART OIL COMPANY LLC",
-    "TEAVES LLC",
-    "DEER LLC",
-    "ACOUSTICS AMERICA LLC"
-   ],
-   "snippets": [
-    "Amber Ray City Recorder Notice of Special Accommodations (ADA) Cedar City Corporation does not discriminate on the basis of race, color, national origin, sex, religion, age or disability in employment or the provi",
-    "an owner in it or an agent representing it. Jesse: I am an owner. Mayor: Jesse works for Stratum Real Estate Group, which I am an owner of. In the discussions that happened, I recused myself from those and left. I'm assuming it would prob",
-    "use they're not being affected by the contract. Jesse: K&D, Full Scale, Two Bananas, and Rock Solid Builders. We don't have anything else under contract currently. Jonathan: The other owner is Cedar 106 LLC. So there's five different owne",
-    "system to do by the end of the month, and we received two bids on that project, one from HEI Security LLC, and one from DSI National. This would actually take over the upgraded system that we had installed last year. It's a Honeywell Pro",
-    "542 90 $40,760 ClearSource Financial Consulting 508 85 $53,300 LRB Finance 478 80 $37,400 Matrix Consulting Group 476 79 $49,800 MGT 456 76 $124,500 Revenue & Cost Specialists 442 74 $38,400 Zion Public Finance 373 62 $84,975 Willdan receiv",
-    "ree weeks of parental leave and three weeks of postpartum leave for the birthing parent. Leavitt Group provides six weeks of maternity leave and two weeks of paternity leave. These organizations maintain leave policies that are generally",
-    "low, you've got residential housing. The fires are being built right around here. They could be down to this apartment complex in a matter of moments. The fire I went through, it was the Santa Ana wind conditions. It a",
-    "areas. I am scared that something is going to ignite and it's going to be down into the communities and the commercial area in no time. I would like this council to consider taking mitigation actions to restrict acces",
-    "was tested. They explained how they do it, but it doesn't give a resident any confirm answers, until I saw a commercial water tanker fill up, so I knew the thing worked. The water department told me everything gets che",
-    "VE BEEHIVE BEEHIVE BEEHIVE COtit$/lERCLAL REPAI COii.lr,lERCIAL REPAI COIi,STERCIAL REPAI COIi,SIERCLAL REPAI COMMERCIAL REPAI CC LBRY HVAC i,tAlltT FALL P CC BM. PiI STATION I CC BM - Pi,! STATION 2 CC BM. PU STATION 3"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "6978c1c2974f1223",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "City Council",
-   "entity": "Gunnison",
-   "title": "City Council Regular Meeting",
-   "meetingDate": "2026-11-18",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123493.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517019.pdf"
-   ],
-   "score": 17,
-   "terms": [
-    "commercial",
-    "design review",
-    "phase",
-    "site plan",
-    "subdivision"
-   ],
-   "parties": [
-    {
-     "role": "applicant",
-     "name": "CLIENT"
-    },
-    {
-     "role": "company",
-     "name": "Gunnison City Sports Courts Sunrise Engineering"
-    },
-    {
-     "role": "company",
-     "name": "Engineering Design"
-    },
-    {
-     "role": "company",
-     "name": "Civil Design"
-    },
-    {
-     "role": "company",
-     "name": "Structural Design"
-    },
-    {
-     "role": "company",
-     "name": "International Building"
-    },
-    {
-     "role": "company",
-     "name": "Minimum Design"
-    },
-    {
-     "role": "company",
-     "name": "Electrical Design"
-    },
-    {
-     "role": "company",
-     "name": "Trenton Brown Sunrise Engineering"
-    },
-    {
-     "role": "company",
-     "name": "Sunrise Engineering"
-    },
-    {
-     "role": "company",
-     "name": "Agreement"
-    },
-    {
-     "role": "company",
-     "name": "South Main Street Development"
-    }
-   ],
-   "sizes": [],
-   "companies": [
-    "CLIENT",
-    "Gunnison City Sports Courts Sunrise Engineering",
-    "Engineering Design",
-    "Civil Design",
-    "Structural Design",
-    "International Building",
-    "Minimum Design",
-    "Electrical Design",
-    "Trenton Brown Sunrise Engineering",
-    "Sunrise Engineering",
-    "Agreement",
-    "South Main Street Development",
-    "Exhibit A Sunrise Engineering"
-   ],
-   "snippets": [
-    "greement to provide professional services for Gunnison City (hereinafter referred to as “CLIENT”). SE agrees to perform the services identified below in accordance with the attached Terms and Conditions upon receipt of your acceptance of",
-    "ble for scheduling utility blue staking for the investigation. 3. Design Services a. Engineering Design Services - SE will perform necessary design to show the character and scope of the work to be performed by contractors on the proj",
-    "ing in person in Gunnison with the CLIENT to identify requirements for the project. ii. Civil Design - Provide civil design for the site improvements related to the courts, restrooms and playground area. The civil design will include t",
-    "ns related to the restroom building. 4. Grading plan 5. Associated civil details iii. Structural Design The structural design will include pickleball courts and basketball courts as shown in the attached Exhibit C. Both courts will be",
-    "The structural design will be performed in accordance with the following codes: a. 2024 International Building Code (IBC) and all other applicable codes related to the contained therein. b. ASCE 7-22 “Minimum Design Loads for Building a",
-    "de (IBC) and all other applicable codes related to the contained therein. b. ASCE 7-22 “Minimum Design Loads for Building and Other Structures” c. ACI 318-19 “Building Code Requirements for Structural Concrete” d. PTI DC10.1 “Design o",
-    "lity Insurance – $1,000,000; c) Automobile Liability – Combined single limits per accident, $1,000,000; d) Commercial General Liability Insurance – Combined single limits per occurrence, $1,000,000; e) Professional",
-    "owing the demolition of the existing courts and surface site improvements related to the restroom area. 2. Site plan showing the surface improvements related to the courts, restroom sidewalks and playground expansion",
-    "rty. Their property has 39.3’ feet of frontage on that right-of-way based on county plat data. Through the subdivision process they would provide an appropriate turnaround area to make the property legal. Note: The",
-    "ght is asking for the Council’s opinion about entering into an improvement agreement before he starts on the subdivision process. 5 6 November 13, 2026 Gunnison City Attn: Dennis Marker City Manager"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "7addafa3b2b1e85e",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Planning Commission",
-   "entity": "Hyde Park",
-   "title": "Regular Meeting of the Hyde Park City Planning Commission",
-   "meetingDate": "2026-11-18",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123565.html",
-   "files": [],
-   "score": 13,
-   "terms": [
-    "industrial",
-    "lots",
-    "plat amendment",
-    "preliminary plat",
-    "site plan",
-    "subdivision"
-   ],
-   "parties": [],
-   "sizes": [
-    "2 lots"
-   ],
-   "companies": [],
-   "snippets": [
-    "Administrative Items: a. Reeder Plat amendment-combining 2 lots in the Lone Cedar Subdivision b. Riverbend Preliminary Plat c. Copper Creek Preliminary Plat 7. Legislative Items: None 8. Discussion Items: a.",
-    "Plat amendment-combining 2 lots in the Lone Cedar Subdivision b. Riverbend Preliminary Plat c. Copper Creek Preliminary Plat 7. Legislative Items: None 8. Discussion Items: a. Light Industrial Zone Ordinance b",
-    "City Planner, Machael Layton a. Meeting with local business owners and developers b. Update on Bonneville site plan status 6. Administrative Items: a. Reeder Plat amendment-combining 2 lots in the",
-    "rt 2 c. Business License Ordinance d. Subdivision Ordinance e. Planning Commission Ordinance revisions f. Site Plan and Land Use Authority Ordinance revisions 9. Future Items: a. Next meeting December 2, 2026."
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "0ddea12711af2c52",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Planning and Zoning Commission",
-   "entity": "Delta",
-   "title": "Planning & Zoning Commission Meeting",
-   "meetingDate": "2026-11-18",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123483.html",
-   "files": [],
-   "score": 3,
-   "terms": [
-    "data center"
-   ],
-   "parties": [],
-   "sizes": [],
-   "companies": [],
-   "snippets": [
-    "4, Paybacks and Pioneering Agreement Action: Discussion/Consideration for Approval 4. Chair Tamara Stewart; Data Center Zone/Overlay Action: Discussion/Consideration for Approval 5. Chair Tamara Stewart; Energy Zone/"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "886a56291cb4491b",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "City Council",
-   "entity": "Payson",
-   "title": "Payson City Council Meeting",
-   "meetingDate": "2026-11-18",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123517.html",
-   "files": [],
-   "score": 5,
-   "terms": [
-    "subdivision"
-   ],
-   "parties": [
-    {
-     "role": "company",
-     "name": "White Horse Land"
-    }
-   ],
-   "sizes": [],
-   "companies": [
-    "White Horse Land"
-   ],
-   "snippets": [
-    "endment to the Development Agreement for Sunset Ranch Subdivision between Payson City and White Horse Land, LLC; approving a revised lot size distribution and updated concept plan; and authorizing execution of the amendment. F. WORK SESSIO",
-    "Public Hearing 2. Resolution - Approving the first amendment to the Development Agreement for Sunset Ranch Subdivision between Payson City and White Horse Land, LLC; approving a revised lot size distribution and updat"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "5188eff54a302dbd",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "City Council",
-   "entity": "Garland",
-   "title": "City Council 11/18/26",
-   "meetingDate": "2026-11-18",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123593.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517185.pdf"
-   ],
-   "score": 11,
-   "terms": [
-    "clinic",
-    "site plan"
-   ],
-   "parties": [
-    {
-     "role": "company",
-     "name": "Garland City Building"
-    },
-    {
-     "role": "company",
-     "name": "Garland City Corporation"
-    },
-    {
-     "role": "company",
-     "name": "Single Family Residential"
-    },
-    {
-     "role": "company",
-     "name": "LeGrande Construction"
-    }
-   ],
-   "sizes": [],
-   "companies": [
-    "Garland City Building",
-    "Garland City Corporation",
-    "Single Family Residential",
-    "LeGrande Construction"
-   ],
-   "snippets": [
-    "City Council meeting at 7:00 p.m. or thereafter on the 18th day of November 2026, at the Garland City Building. The Mayor reserves the right to modify the sequence of agenda items in order to facilitate special needs. The agenda shall be",
-    "______________________________________________ The undersigned, duly acting Recorder for Garland City Corporation, hereby certifies that the foregoing is a true and correct copy of the minutes for the Work Session Meeting held on the abov",
-    "657 West Factory Street (Parcel No. 06-064-0053) from the Ag (Agricultural) to the R-1 (Single Family Residential) Zone. Mayor Austin stated that this Ordinance is in writing what was discussed last City Council. Councilmember Johnsen",
-    "d by road repairs and aging infrastructure. He recognized Jordan Fox with Core and Main, LeGrande Construction, Cody Wolverton, Dillon Munns, Tremonton City Public Works Department, and Tremonton- Garland Police Department for their assis",
-    "Ordinance passes b. Discussion and Possible Action on the Adequacy Determination associated with the CAPSA Site Plan Application. Councilmember Hall moved to pass the Public Adequacy Determination associated with",
-    "plication. Councilmember Hall moved to pass the Public Adequacy Determination associated with the CAPSA Site Plan Application. Councilmember Johnsen seconded the motion. All voted in Favor. c. Discussion and"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "45ac5903a83db5dc",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Planning Commission (Midvale)",
-   "entity": "Midvale",
-   "title": "Midvale City Planning Commission Agenda and Packet",
-   "meetingDate": "2026-11-18",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123511.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517057.pdf",
-    "https://www.utah.gov/pmn/files/1517059.pdf"
-   ],
-   "score": 21,
-   "terms": [
-    "conditional use",
-    "dwelling",
-    "lots",
-    "master plan",
-    "multifamily",
-    "site plan",
-    "townhome",
-    "units"
-   ],
-   "parties": [
-    {
-     "role": "applicant",
-     "name": "John Semnani"
-    },
-    {
-     "role": "applicant",
-     "name": "No Comment"
-    },
-    {
-     "role": "applicant",
-     "name": "Jonathan Anderson"
-    },
-    {
-     "role": "applicant",
-     "name": "Bruno Mendes Vieira"
-    },
-    {
-     "role": "applicant",
-     "name": "Bruno Vieira"
-    },
-    {
-     "role": "applicant",
-     "name": "17-3-4"
-    },
-    {
-     "role": "applicant",
-     "name": "SUBJECT Bruno Vieira"
-    },
-    {
-     "role": "applicant",
-     "name": "Petitioner"
-    },
-    {
-     "role": "company",
-     "name": "Single Family Residential"
-    },
-    {
-     "role": "company",
-     "name": "Multifamily Residential"
-    },
-    {
-     "role": "company",
-     "name": "Signature Development"
-    },
-    {
-     "role": "company",
-     "name": "Limited Building"
-    }
-   ],
-   "sizes": [
-    "27 unit"
-   ],
-   "companies": [
-    "John Semnani",
-    "No Comment",
-    "Jonathan Anderson",
-    "Bruno Mendes Vieira",
-    "Bruno Vieira",
-    "17-3-4",
-    "SUBJECT Bruno Vieira",
-    "Petitioner",
-    "Single Family Residential",
-    "Multifamily Residential",
-    "Signature Development",
-    "Limited Building",
-    "Community Development",
-    "Signature Homes",
-    "Modular Home Homes",
-    "Manufactured Homes",
-    "Mobile Homes",
-    "Modular Homes"
-   ],
-   "snippets": [
-    "*** Commissioner Pipkin Arrived at 6:02 p.m. *** PUBLIC HEARINGS 1. John Semnani requests amendments to the previously approved Small Scale Master Plan for a 27-unit townhome development located at 7444 S State St in",
-    "been reduced by several inches in the proposed amendment. *** PUBLIC HEARING: No Comment. *** MOTION: Vice Chair Liedtke MOVED to close the public hearing. The motion was SECONDED by Commissioner Pipkin. Chair Edwar",
-    "800 S in the Single Family Residential-1 Zone to add an HVAC condenser sound enclosure. [Jonathan Anderson, Senior Planner] b. **Bruno Vieira requests a zoning code text amendment to Section 17-7-1.4(A)(3) in the Single Family Residentia",
-    "lication as required by law. TEXT AMENDMENT APPLICATION — CRITERIA STATEMENT Submitted by Bruno Mendes Vieira | 7572 South Parkway Drive, Midvale, UT 84047 Proposed Amendment to Midvale Municipal Code Section 17-7-1.4(A)(3) and Section 17-7",
-    "Zone to add an HVAC condenser sound enclosure. [Jonathan Anderson, Senior Planner] b. **Bruno Vieira requests a zoning code text amendment to Section 17-7-1.4(A)(3) in the Single Family Residential-1 Zone and Section 17-7-2.4(A)(3) in th",
-    "zoning code text amendment is to amend language in Sections 17- 3-1, 17-3-2, 17-3-3, and 17-3-4 to clarify various review and approval processes for land use applications. In 17-3-1, staff proposes adding a 5th zoning code text amendm",
-    "iously approved Small Scale Master Plan for a 27-unit townhome development located at 7444 S State St in the Multifamily Residential – Medium to High Density (RM-25) Zone, to be in compliance with the amended developm",
-    "with Signature Homes stated that the building heights reflected in the approved Small-Scale Master Plan and Site Plan have been reduced by several inches in the proposed amendment. *** PUBLIC HEARING: No Com",
-    "S 1. John Semnani requests amendments to the previously approved Small Scale Master Plan for a 27-unit townhome development located at 7444 S State St in the Multifamily Residential – Medium to High Density (RM-2"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "6a2967429b4615ae",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Redevelopment Agency",
-   "entity": "Midvale",
-   "title": "Midvale City Redevelopment Agency Meeting",
-   "meetingDate": "2026-11-17",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123679.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517407.pdf",
-    "https://www.utah.gov/pmn/files/1517409.pdf"
-   ],
-   "score": 18,
-   "terms": [
-    "commercial",
-    "condominium",
-    "lots",
-    "phase",
-    "school",
-    "subdivision",
-    "units"
-   ],
-   "parties": [
-    {
-     "role": "applicant",
-     "name": "Salt Lake County"
-    },
-    {
-     "role": "applicant",
-     "name": "2025 Midvale City"
-    },
-    {
-     "role": "applicant",
-     "name": "Waiver"
-    },
-    {
-     "role": "company",
-     "name": "Urban Development"
-    },
-    {
-     "role": "company",
-     "name": "A.M. Best Company"
-    },
-    {
-     "role": "company",
-     "name": "Historic Properties"
-    },
-    {
-     "role": "company",
-     "name": "Minority Business Enterprises"
-    },
-    {
-     "role": "company",
-     "name": "Minority Business Enterprise Development"
-    },
-    {
-     "role": "company",
-     "name": "Midvale City Community Development"
-    },
-    {
-     "role": "company",
-     "name": "Main Street Community Development"
-    },
-    {
-     "role": "company",
-     "name": "Supporting Construction"
-    }
-   ],
-   "sizes": [],
-   "companies": [
-    "Salt Lake County",
-    "2025 Midvale City",
-    "Waiver",
-    "Urban Development",
-    "A.M. Best Company",
-    "Historic Properties",
-    "Minority Business Enterprises",
-    "Minority Business Enterprise Development",
-    "Midvale City Community Development",
-    "Main Street Community Development",
-    "Supporting Construction",
-    "Economic Development",
-    "Community Development"
-   ],
-   "snippets": [
-    "City has been awarded $100,000 in Community Development Block Grant (CDBG) funding from Salt Lake County for the Redevelopment Agency’s Home Repair Loan Program (HRLP) for PY2026 (July 1, 2026 – June 30, 2027). Resolution No. 2026-27RDA",
-    "A CDBG SUBRECIPIENT PASS-THROUGH AGREEMENT WITH MIDVALE CITY WHEREAS, in November, 2025 Midvale City applied for a Community Development Block Grant (CDBG) through Salt Lake County to support the Redevelopment Agency’s (RDA) Home R",
-    "tions on the format, contents, and supporting materials required for any waiver request. Waiver requests are subject to public comment periods of no less than fifteen (15) days and must be reviewed by the Made in America Office. G. Un",
-    "lock Grant Program (“CDBG”) grant money from the Unites States Department of Housing and Urban Development by Salt Lake County to supplement the Midvale City Home Repair Loan Program (“the Project”); and WHEREAS, the City and the Coun",
-    "ensed to do business in the State of Utah and either (1) currently rated A- or better by A.M. Best Company or (1) listed in the United States Treasury Department’s current listing of Approved Sureties (Department Circular 570), as amende",
-    "36 CFR Part 800, Advisory Council on Historic Preservation Procedures for Protection of Historic Properties, insofar as they apply to the performance of this Agreement. In general, this requires concurrence from the State Historic Prese",
-    "(Salt Lake County is not to be an additional insured under the RDA’s workers’ compensation insurance.) b. Commercial general liability insurance, on an occurrence form, naming Salt Lake County as an additional insur",
-    "currence. (Salt Lake County is not to be an additional insured for professional liability insurance). d. Commercial automobile liability insurance that provides coverage for owned, hired, and non-owned automobiles,",
-    "nding for a commission, percentage, brokerage or contingent fee, other than bona fide employees of bona fide commercial agencies established for the purpose of securing business; (c) breached any of the ethical standa",
-    "Main Street Sign Grant Program in the amount of $______________, for signage improvements to the following commercial structure. These improvements (the “work”) include: (1) Installing [#] new openings on [please pr"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "f5520a67c14c211e",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "City Council",
-   "entity": "Marriott-Slaterville",
-   "title": "City Council Agenda",
-   "meetingDate": "2026-11-19",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123567.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517143.pdf"
-   ],
-   "score": 7,
-   "terms": [
-    "commercial",
-    "site plan"
-   ],
-   "parties": [
-    {
-     "role": "company",
-     "name": "Capital Investments"
-    }
-   ],
-   "sizes": [],
-   "companies": [
-    "Capital Investments",
-    "Community Development"
-   ],
-   "snippets": [
-    "evelopment Block Grant (CDBG) - First Public Hearing. 6. Discussion/action on the 2026 Capital Investments Plan. 7. Storm Water: a. Public Hearing on the 2026 Storm Water Management Plan. b. Discussion/action on 2026 Storm Water M",
-    "9. Discussion/action on Ordinance amending Architecture and Site Plan regulations for the Manufacturing and Commercial development standards. 10. Officer reports and legislative oversight. a. Community Events.",
-    "9. Discussion/action on Ordinance amending Archit ecture and Site Plan regulations for the Manufacturing and Commercial development standards. 10. Officer reports and legislative oversight. a. Community Events. b. Allot",
-    "cal agreement with Weber County for elections. 9. Discussion/action on Ordinance amending Architecture and Site Plan regulations for the Manufacturing and Commercial development standards. 10. Officer reports and l",
-    "local agreement with Weber County for elections. 9. Discussion/action on Ordinance amending Archit ecture and Site Plan regulations for the Manufacturing and Commercial development standards. 10. Officer reports and legi"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "498c00e3f1e7bbdf",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Planning Commission",
-   "entity": "Marriott-Slaterville",
-   "title": "Planning Commission Agenda",
-   "meetingDate": "2026-11-17",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123551.html",
-   "files": [],
-   "score": 10,
-   "terms": [
-    "conditional use",
-    "design review",
-    "school",
-    "site plan"
-   ],
-   "parties": [
-    {
-     "role": "company",
-     "name": "Wasatch View Ranch LLC"
-    }
-   ],
-   "sizes": [],
-   "companies": [
-    "Wasatch View Ranch LLC"
-   ],
-   "snippets": [
-    "ction on public hearing. 5. Review/discussion/action on Conditional Use Permit 2021-03 Wasatch View Ranch LLC. 6. Discussion/action on Site Plan for Weber School District Catalyst Center located at approximately 905 W 12th St. 7. Co",
-    "Call to Order/Pledge of Allegiance. 2. Discussion/action on minutes. 3. Public Hearing: Ordinance amending Site Plan and Design Review Standards to include Color Palate. 4. Discussion/action on public hearing.",
-    ". Review/discussion/action on Conditional Use Permit 2021-03 Wasatch View Ranch LLC. 6. Discussion/action on Site Plan for Weber School District Catalyst Center located at approximately 905 W 12th St. 7. Commission"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "7a6d2d7607d9cd8c",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Beaver County Commission",
-   "entity": "Beaver County",
-   "title": "Beaver County Commission Meeting",
-   "meetingDate": "2026-11-17",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123503.html",
-   "files": [],
-   "score": 9,
-   "terms": [
-    "data center"
-   ],
-   "parties": [
-    {
-     "role": "company",
-     "name": "Beaver County Administration Building"
-    },
-    {
-     "role": "company",
-     "name": "Prism Performance LLC"
-    },
-    {
-     "role": "company",
-     "name": "Cobalt Critical Infrastructure LLC"
-    }
-   ],
-   "sizes": [],
-   "companies": [
-    "Beaver County Administration Building",
-    "Prism Performance LLC",
-    "Cobalt Critical Infrastructure LLC"
-   ],
-   "snippets": [
-    "et forth below to consider the agenda item(s) hereinafter set forth. MEETING PLACE: Beaver County Administration Building 105 East Center Street, Beaver, Utah. MEETING TIME: 10:00 AM 10:00 AM Open Meeting Commissioner Hollingshea",
-    "oard of Equalization, Reconvene as Beaver County Commission 12:20: CUP 2026-18 Prism Performance LLC- Google Data Center 12:50: CUP 2026-17 Cobalt Critical Infrastructure LLC- Pinnacle Data Center Campus 1:20: CUP 202",
-    "12:20: CUP 2026-18 Prism Performance LLC- Google Data Center 12:50: CUP 2026-17 Cobalt Critical Infrastructure LLC- Pinnacle Data Center Campus 1:20: CUP 2026-16 Cobalt Critical Infrastructure LLC- Skyline Data Center Campus",
-    "ualization, Reconvene as Beaver County Commission 12:20: CUP 2026-18 Prism Performance LLC- Google Data Center 12:50: CUP 2026-17 Cobalt Critical Infrastructure LLC- Pinnacle Data Center Campus 1:2",
-    "ism Performance LLC- Google Data Center 12:50: CUP 2026-17 Cobalt Critical Infrastructure LLC- Pinnacle Data Center Campus 1:20: CUP 2026-16 Cobalt Critical Infrastructure LLC- Skyline Data Center Campus",
-    "tructure LLC- Pinnacle Data Center Campus 1:20: CUP 2026-16 Cobalt Critical Infrastructure LLC- Skyline Data Center Campus 1:50: Closed Session for Purpose of Discussing Contract Negotiations 2:20 Adjour"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "041d6bed56056327",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Planning Commission",
-   "entity": "Francis",
-   "title": "Planning Commission",
-   "meetingDate": "2026-11-19",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123639.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517297.pdf"
-   ],
-   "score": 3,
-   "terms": [
-    "subdivision"
-   ],
-   "parties": [],
-   "sizes": [],
-   "companies": [],
-   "snippets": [
-    "g to Order 2. Public Hearing - Code Text Amendment, Slaughterhouse Overlay Zone 3. Arzy Acres Preliminary Subdivision 4. Frontier Acres Preliminary Subdivision 5. Atkinson Acres West Preliminary Subdivision 6.",
-    "mendment, Slaughterhouse Overlay Zone 3. Arzy Acres Preliminary Subdivision 4. Frontier Acres Preliminary Subdivision 5. Atkinson Acres West Preliminary Subdivision 6. Approval of Minutes from September 17, 2026",
-    "cres Preliminary Subdivision 4. Frontier Acres Preliminary Subdivision 5. Atkinson Acres West Preliminary Subdivision 6. Approval of Minutes from September 17, 2026 7. Staff Updates 8. Adjourn Notice of Special",
-    "ing to Order 2. Public Hearing – Code Text Amendment, Slaughterhouse Overlay Zone 3. Arzy Acres Preliminary Subdivision 4. Frontier Acres Preliminary Subdivision 5. Atkinson Acres West Preliminary Subdivision 6. App"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "90faf8fa8479b8b1",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Daggett County Commission",
-   "entity": "Daggett County",
-   "title": "Daggett County Commission",
-   "meetingDate": "2026-12-08",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123537.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517093.pdf"
-   ],
-   "score": 12,
-   "terms": [
-    "commercial",
-    "conditional use",
-    "industrial"
-   ],
-   "parties": [
-    {
-     "role": "company",
-     "name": "Conditional Use Changes In All Residential"
-    },
-    {
-     "role": "company",
-     "name": "Multiple Residential"
-    },
-    {
-     "role": "company",
-     "name": "Rural Residential"
-    },
-    {
-     "role": "company",
-     "name": "Date Added Public Hearing Notice Residential"
-    },
-    {
-     "role": "company",
-     "name": "Multi Residential"
-    }
-   ],
-   "sizes": [],
-   "companies": [
-    "Conditional Use Changes In All Residential",
-    "Multiple Residential",
-    "Rural Residential",
-    "Date Added Public Hearing Notice Residential",
-    "Multi Residential"
-   ],
-   "snippets": [
-    ":30 AM Description/Agenda PUBLIC HEARING Discussion and Consideration Of Permitted or Conditional Use Changes In All Residential, Multiple Residential, Rural Residential, Multiple Use and Agricultural Zones Ordinance The Daggett",
-    "ation Of Permitted or Conditional Use Changes In All Residential, Multiple Residential, Rural Residential, Multiple Use and Agricultural Zones Ordinance The Daggett County Commissioners will hold a Public Hearing to seek input for",
-    "n November 16, 2026 08:57 AM Download Attachments Download Attachments File Name Category Date Added Public Hearing Notice Residential, Multi Residential, Rural, Agricutlural.pdf Public Information Handout 2026/11/16 08:57 AM Board/Committe",
-    "nts Download Attachments File Name Category Date Added Public Hearing Notice Residential, Multi Residential, Rural, Agricutlural.pdf Public Information Handout 2026/11/16 08:57 AM Board/Committee Contacts Board/Committee Contacts Member Ema",
-    "Daggett County Commissioners will hold a Public Hearing to seek input for their consideration of a proposed Commercial and Industrial Use Zone Changes Ordinance. The Public Hearing is on Tuesday, December 8, 2026, at",
-    "ners will hold a Public Hearing to seek input for their consideration of a proposed Commercial and Industrial Use Zone Changes Ordinance. The Public Hearing is on Tuesday,"
-   ],
-   "foundAt": "2026-11-16"
-  },
-  {
-   "id": "cde126417709a086",
-   "source": "pmn",
-   "kind": "agenda",
-   "body": "Daggett County Commission",
-   "entity": "Daggett County",
-   "title": "Daggett County Commission",
-   "meetingDate": "2026-12-08",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123533.html",
-   "files": [
-    "https://www.utah.gov/pmn/files/1517089.pdf"
-   ],
-   "score": 4,
-   "terms": [
-    "commercial",
-    "industrial"
-   ],
-   "parties": [],
-   "sizes": [],
-   "companies": [],
-   "snippets": [
-    "nd Date & Time December 8, 2026 11:30 AM Description/Agenda PUBLIC HEARING Discussion and Consideration Of Commercial And Industrial Use Zone Changes Ordinance The Daggett County Commissioners will hold a Public He",
-    "Daggett County Commissioners will hold a Public Hearing to seek input for their consideration of a proposed Commercial and Industrial Use Zone Changes Ordinance. The Public Hearing is on Tuesday, December 8, 2026, at",
-    ", 2026 08:56 AM Download Attachments Download Attachments File Name Category Date Added Public Hearing Notice Commercial and Industrial Use Zone Changes.pdf Public Information Handout 2026/11/16 08:56 AM Board/Committee",
-    "cess and Management Act ( Utah Code § 63G-2-201 ). PUBLIC HEARING Discussion and Consideration Of Commercial And Industrial Use Zone Changes Ordinance The Daggett County Commissioners will ho"
-   ],
-   "foundAt": "2026-11-16"
   }
  ]
 }
