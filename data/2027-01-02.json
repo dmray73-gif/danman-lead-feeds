@@ -1,0 +1,159 @@
+{
+ "report": {
+  "arcgis:utah-county": {
+   "items": 0,
+   "ok": false,
+   "error": "no layers in service https://maps.utahcounty.gov/arcgis/rest/services/CommunityDev-Fire/Building_Permits/MapServer keys: tables,layers,mapName,serviceDescription layers: [] tables: "
+  },
+  "pdf:orem": {
+   "items": 0,
+   "ok": false,
+   "error": "HTTP 404 https://orem.gov/building-permits/ | HTTP 404 https://orem.gov/wp-content/uploads/2027/01/Building-Permit-December-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2027/01/Building-Permits-December-2026.pdf | HTTP 404 https://orem.gov/wp-content/uploads/2026/12/Building-Permit-Novemb"
+  },
+  "pdf:riverton": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:summit-county": {
+   "items": 0,
+   "ok": true
+  },
+  "pdf:ogden": {
+   "items": 0,
+   "ok": true
+  },
+  "socrata:salt-lake-city": {
+   "items": 0,
+   "ok": false,
+   "error": "robots.txt HTTP 400 https://opendata.utah.gov | blocked or unreachable: https://opendata.utah.gov/api/catalog/v1 | HTTP 404 https://api.us.socrata.com/api/catalog/v1 | blocked or unreachable: https://opendata.utah.gov/api/views.json"
+  },
+  "pmn": {
+   "items": 1,
+   "ok": true
+  }
+ },
+ "items": [
+  {
+   "id": "5b10c48f5c334919",
+   "source": "pmn",
+   "kind": "agenda",
+   "body": "City Council",
+   "entity": "South Jordan",
+   "title": "City Council Meeting",
+   "meetingDate": "2027-01-05",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133903.html",
+   "files": [
+    "https://www.utah.gov/pmn/files/1538545.pdf",
+    "https://www.utah.gov/pmn/files/1538547.pdf"
+   ],
+   "score": 35,
+   "terms": [
+    "church",
+    "commercial",
+    "dwelling",
+    "final plat",
+    "industrial",
+    "lots",
+    "master plan",
+    "phase",
+    "planned unit development",
+    "pud",
+    "school",
+    "site plan",
+    "subdivision",
+    "townhome",
+    "units",
+    "warehouse"
+   ],
+   "parties": [
+    {
+     "role": "company",
+     "name": "Larry H. Miller Company"
+    },
+    {
+     "role": "company",
+     "name": "Single-Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Planned Unit Development"
+    },
+    {
+     "role": "company",
+     "name": "Ivory Homes"
+    },
+    {
+     "role": "company",
+     "name": "Acres Recorded Subdivision Unplatted Land"
+    },
+    {
+     "role": "company",
+     "name": "Family Residential"
+    },
+    {
+     "role": "company",
+     "name": "Current Land"
+    },
+    {
+     "role": "company",
+     "name": "Neighboring Properties Zone Current Land"
+    },
+    {
+     "role": "company",
+     "name": "RE PORT ANALYSIS Development"
+    },
+    {
+     "role": "company",
+     "name": "Focus Engineering"
+    },
+    {
+     "role": "company",
+     "name": "Access Design"
+    },
+    {
+     "role": "company",
+     "name": "Bach Land"
+    }
+   ],
+   "sizes": [
+    "2,000 square feet",
+    "90,000 square feet",
+    "15 acre",
+    "50 acres",
+    "3 lot",
+    "0.7 acres"
+   ],
+   "companies": [
+    "Larry H. Miller Company",
+    "Single-Family Residential",
+    "Planned Unit Development",
+    "Ivory Homes",
+    "Acres Recorded Subdivision Unplatted Land",
+    "Family Residential",
+    "Current Land",
+    "Neighboring Properties Zone Current Land",
+    "RE PORT ANALYSIS Development",
+    "Focus Engineering",
+    "Access Design",
+    "Bach Land",
+    "Economic Development",
+    "Neighboring Properties",
+    "Development LLC",
+    "Notary Public BACH LAND AND DEVELOPMENT LLC"
+   ],
+   "snippets": [
+    "uncil members to attend their upcoming holiday party. Council Member McGuire thanked the Larry H. Miller Company for its continued investment in Downtown Daybreak. He referenced the ice-skating rink, stadium light displays, Giving Machine",
+    "1. Zoning Ordinance 2026-07-Z, Rezoning property located at 2929 W. 11400 S. from R-1.8 (Single-Family Residential) Zone to R-3 (Single-Family Residential) Zone. Val Y Brown (applicant). (By Director of Planning & Economic Development, B",
+    "ossing subdivision, which contains similarly sized lots but was developed under previous Planned Unit Development (PUD) regulations that allowed smaller lots in exchange for common open space and amenities while maintaining the overall d",
+    "ak itself began its explosive growth. Closer to my home, the Church farm gave way to the Ivory Homes subdivision that was discussed. Today, we are surrounded by subdivisions and change. When the street in front of our house could no long",
+    "ng Ordinance 2026-07-Z, Rezoning property located at 2929 W. 11400 S. from R-1.8 (Single-Family Residential) Zone to R-3 (Single-Family Residential) Zone. Val Y Brown (applicant). (By Director of Planning & Economic Development, Brian Pr",
+    "Residential) Current Land Use SN (Stable Neighborhood) Neighboring Properties Zone Current Land Use North A - 1 Agricultural Preservation East P - O Economic Infill Opportunity South R - 2.5 Stable Neighborhood West R - 2",
+    "grave concerns regarding activity on a residential property in the R -1.8 zone, specifically concerning a commercial business, traffic flow, and now the completed construction of an accessory building that glaringly",
+    "on of an accessory building that glaringly violates zoning ordinances. While I have a deep concern about the commercial activity, my main purpose tonight is to address the det ached warehouse built on the property. Th",
+    "26 the new Sandy Transfer Station, which began operating in 2025. He described its separate residential, commercial, and heavy-haul access routes, enclosed operations, air filtration, efficient trailer loading, and",
+    "the existing public convenience center and household hazardous waste services would remain accessible, with commercial and residential traffic separated as much as practicable. The new transfer station was being desig"
+   ],
+   "foundAt": "2027-01-02"
+  }
+ ]
+}

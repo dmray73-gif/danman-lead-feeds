@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:31:58.687066Z",
+ "updated": "2027-01-02T17:12:36.252177Z",
  "windowDays": 21,
  "count": 60,
  "about": "Real company names from the last 21 days of Utah planning agendas and permits. Public records only.",
@@ -517,6 +517,14 @@
    "units": 380,
    "score": 75,
    "projects": [
+    {
+     "what": "City Council Meeting",
+     "where": "South Jordan",
+     "date": "2027-01-05",
+     "size": "2,000 square feet, 90,000 square feet, 15 acre",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1133903.html"
+    },
     {
      "what": "City Council Meeting - 1.4.2027",
      "where": "Lindon",
@@ -1148,25 +1156,6 @@
    ]
   },
   {
-   "key": "cfp capital",
-   "company": "CFP Capital",
-   "roles": [
-    "company"
-   ],
-   "units": 800,
-   "score": 60,
-   "projects": [
-    {
-     "what": "Planning Commission Meeting",
-     "where": "Gunnison",
-     "date": "2026-12-09",
-     "size": "800 bed, 1 acre",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/sitemap/notice/1130261.html"
-    }
-   ]
-  },
-  {
    "key": "care assisted living",
    "company": "Care Assisted Living",
    "roles": [
@@ -1304,6 +1293,25 @@
      "size": "3 lot",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/sitemap/notice/1129923.html"
+    }
+   ]
+  },
+  {
+   "key": "re port analysis development",
+   "company": "RE PORT ANALYSIS Development",
+   "roles": [
+    "company"
+   ],
+   "units": 3,
+   "score": 60,
+   "projects": [
+    {
+     "what": "City Council Meeting",
+     "where": "South Jordan",
+     "date": "2027-01-05",
+     "size": "2,000 square feet, 90,000 square feet, 15 acre",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/sitemap/notice/1133903.html"
     }
    ]
   }
